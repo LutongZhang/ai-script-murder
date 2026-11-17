@@ -87,8 +87,8 @@ class Game:
         raise GameError("请选择本局中的角色。", 400)
 
     def evidence(self, ids: set[str] | list[str]) -> list[dict[str, Any]]:
-        return [{key: item[key] for key in ("id", "title", "summary", "detail")}
-                | {"kind": item.get("kind", "material")}
+        return [{**{key: item[key] for key in ("id", "title", "summary", "detail")},
+                 "kind": item.get("kind", "material")}
                 for item in self.case.get("evidence", []) if item["id"] in ids]
 
     def host(self, data: dict[str, Any], text: str) -> None:
@@ -132,8 +132,8 @@ class Game:
                 "board": data["board"],
                 "hand": self.evidence(data["hands"].get(player_id, set())),
                 "publicEvidence": self.evidence(data["public"]),
-                "locations": [{key: location[key] for key in ("id", "name", "description")}
-                              | {"searched": location["id"] in data["searched"],
+                "locations": [{**{key: location[key] for key in ("id", "name", "description")},
+                                 "searched": location["id"] in data["searched"],
                                  "available": "search" in config["actions"] and
                                     ("phases" not in location or config["id"] in location["phases"])}
                               for location in self.locations],
