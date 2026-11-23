@@ -1,0 +1,1928 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    
+    <title>Kit de murder party à imprimer — 3 scénarios et 21 fiches de rôles — Your Scenario</title>
+    
+    
+    
+    
+    
+    
+    <meta name="description" content="Kit de murder party gratuit à imprimer : 3 scénarios complets dont un huis clos d&#39;Halloween, 21 fiches de rôles prêtes à découper, feuille du maître du jeu et chronologie. Sans inscription.">
+    <meta property="og:title" content="Kit de murder party à imprimer — 3 scénarios et 21 fiches de rôles — Your Scenario">
+    <meta property="og:description" content="Kit de murder party gratuit à imprimer : 3 scénarios complets dont un huis clos d&#39;Halloween, 21 fiches de rôles prêtes à découper, feuille du maître du jeu et chronologie. Sans inscription.">
+    <meta property="og:type" content="website">
+    
+    <meta property="og:locale" content="fr_FR">
+    
+    <meta property="og:locale:alternate" content="en_US">
+    
+    <meta property="og:locale:alternate" content="es_ES">
+    
+    
+    <meta property="og:image" content="https://www.your-scenario.com/images/hero-banner-dark.jpg">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    
+    
+    
+    
+    <link rel="canonical" href="https://www.your-scenario.com/scenario-murder-party/kit">
+        
+    <link rel="alternate" hreflang="fr" href="https://www.your-scenario.com/scenario-murder-party/kit">
+        
+    <link rel="alternate" hreflang="x-default" href="https://www.your-scenario.com/scenario-murder-party/kit">
+    
+    
+    <link rel="stylesheet" href="/css/shared.css?v=e46379a5">
+    
+    
+    <link rel="stylesheet" href="/css/landing.css?v=cc7442cf">
+    
+    <link rel="stylesheet" href="/css/seo-landing.css?v=f9d4e6e7">
+    
+    <link rel="stylesheet" href="/css/murder-party-kit.css?v=ea503620">
+    
+    
+    <script src="/js/error-reporter.js?v=4130950a"></script>
+</head>
+<body>
+    <div class="stars"></div>
+    <div id="auth-modal-overlay" class="auth-modal-overlay" style="display:none;" role="dialog" aria-modal="true" aria-label="Connexion ou inscription">
+    <div class="auth-modal">
+        <h2>Bienvenue</h2>
+        
+        <div class="auth-notice" id="auth-notice" hidden></div>
+        <div class="auth-tabs">
+            <button class="auth-tab active" onclick="switchAuthTab('login')">Connexion</button>
+            <button class="auth-tab" onclick="switchAuthTab('register')">Inscription</button>
+        </div>
+        <div id="auth-login-form">
+            <div class="form-group">
+                <label>Nom d&#39;utilisateur</label>
+                <input type="text" id="login-username" autocomplete="username">
+            </div>
+            <div class="form-group">
+                <label>Mot de passe</label>
+                <input type="password" id="login-password" autocomplete="current-password">
+            </div>
+            <button class="btn" onclick="doLogin()">Se connecter</button>
+            <div class="forgot-password-link">
+                <a onclick="switchAuthTab('forgot')">Mot de passe oublié ?</a>
+            </div>
+        </div>
+        <div id="auth-forgot-form" style="display:none;">
+            <p style="color:var(--text-secondary);font-size:0.9em;margin-bottom:16px;">Entrez votre email pour recevoir un lien de réinitialisation.</p>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="forgot-email" autocomplete="email">
+            </div>
+            <button class="btn" onclick="doForgotPassword()">Envoyer le lien</button>
+            <div class="forgot-password-link">
+                <a onclick="switchAuthTab('login')">Retour à la connexion</a>
+            </div>
+        </div>
+        <div id="auth-register-form" style="display:none;">
+            <div class="form-group">
+                <label>Nom d&#39;utilisateur</label>
+                <input type="text" id="register-username" autocomplete="username">
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="register-email" autocomplete="email">
+                <p class="field-hint">🔒 Votre email reste privé. Il ne sera jamais partagé avec les autres scénaristes ni affiché publiquement.</p>
+            </div>
+            <div class="form-group">
+                <label>Mot de passe</label>
+                <input type="password" id="register-password" autocomplete="new-password">
+            </div>
+            <div class="form-group">
+                <label>Date de naissance</label>
+                <input type="date" id="register-birthdate" autocomplete="bday">
+                <p class="field-hint">Nécessaire pour adapter le contenu à votre âge.</p>
+            </div>
+            <button class="btn" onclick="doRegister()">Créer un compte</button>
+        </div>
+        <div class="auth-error" id="auth-error"></div>
+        <div class="auth-divider">ou</div>
+        <button class="btn-google" onclick="startGoogleAuth()">
+            <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Continuer avec Google
+        </button>
+        <div class="auth-skip">
+            <a onclick="closeAuthModal()">Continuer sans compte</a>
+        </div>
+    </div>
+</div>
+
+    <div id="age-gate-overlay" class="auth-modal-overlay" style="display:none;" role="dialog" aria-modal="true" aria-label="Date de naissance requise">
+    <div class="auth-modal">
+        <h2>Une dernière chose</h2>
+        <p style="color:var(--text-secondary);font-size:0.9em;margin-bottom:16px;">Indiquez votre date de naissance pour finaliser votre compte. Elle nous sert à adapter le contenu à votre âge.</p>
+        <div class="form-group">
+            <label>Date de naissance</label>
+            <input type="date" id="age-gate-birthdate" autocomplete="bday">
+        </div>
+        <button class="btn" onclick="submitAgeGate()">Valider</button>
+        <div class="auth-error" id="age-gate-error"></div>
+    </div>
+</div>
+
+    <div id="pricing-modal-overlay" class="auth-modal-overlay" style="display:none;" role="dialog" aria-modal="true" aria-label="Choisir un plan">
+    <div class="auth-modal pricing-modal-card">
+        <div id="pricing-loader" class="pricing-loader" hidden>
+            <div class="loading-spinner"></div>
+            <div class="pricing-loader-text">Connexion à Stripe…</div>
+        </div>
+        <h2>Choisir un plan</h2>
+        <p class="pricing-subtitle">Débloquez des histoires plus longues et plus immersives</p>
+        <div class="pricing-interval-toggle" role="tablist" aria-label="Période de facturation">
+            <button type="button" role="tab" data-interval="year" class="active" onclick="setPricingInterval('year')">
+                Annuel <span class="pricing-interval-save">2 mois offerts</span>
+            </button>
+            <button type="button" role="tab" data-interval="month" onclick="setPricingInterval('month')">
+                Mensuel
+            </button>
+        </div>
+        <div id="pricing-grid" class="pricing-grid"></div>
+        <div class="pricing-social-proof">
+            <span class="social-proof-dot"></span>
+            <span id="social-proof-text">+200 lecteurs nous ont rejoint ce mois-ci</span>
+        </div>
+        <div class="pricing-urgency" id="pricing-urgency"></div>
+        <div class="pricing-trust">
+            <div class="trust-badges">
+                <span class="trust-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    Paiement sécurisé SSL
+                </span>
+                <span class="trust-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    Certifié PCI DSS
+                </span>
+                <span class="trust-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    Annulez à tout moment
+                </span>
+            </div>
+            <p class="trust-text">Vos données bancaires ne transitent jamais par nos serveurs.<br>Paiement traité par <strong>Stripe</strong>, leader mondial du paiement en ligne.</p>
+        </div>
+        <div style="text-align:center; margin-top:12px;">
+            <span id="manage-sub-link" style="display:none;">
+                <a onclick="openBillingPortal()" style="color:var(--text-muted);cursor:pointer;font-size:0.85em;text-decoration:underline;">Gérer mon abonnement</a>
+            </span>
+        </div>
+        <div class="auth-skip">
+            <a onclick="closePricingModal()">Fermer</a>
+        </div>
+    </div>
+</div>
+
+    <div id="credits-detail-modal-overlay" class="auth-modal-overlay" style="display:none;" role="dialog" aria-modal="true" aria-label="Détails de vos crédits">
+    <div class="auth-modal" style="max-width:440px;">
+        <h2>Vos crédits</h2>
+        <div id="credits-detail-content"></div>
+        <div class="auth-skip">
+            <a onclick="closeCreditsDetailModal()">Fermer</a>
+        </div>
+    </div>
+</div>
+
+    
+
+    
+
+    
+
+    
+
+    <div id="sub-ending-banner" class="site-banner site-banner--warning" hidden>
+        <span id="sub-ending-banner-text"></span>
+        <button type="button" id="sub-ending-banner-cta" class="site-banner__btn">Réactiver</button>
+        <button type="button" id="sub-ending-banner-close" class="site-banner__close" aria-label="Fermer">×</button>
+    </div>
+
+    <div id="payment-issue-banner" class="site-banner site-banner--danger" hidden>
+        <span id="payment-issue-banner-text"></span>
+        <button type="button" id="payment-issue-banner-cta" class="site-banner__btn">Mettre à jour le paiement</button>
+    </div>
+
+    <div class="container container--landing">
+        <header>
+    <nav class="site-nav">
+        
+        
+        
+        
+        <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="primary-nav-links" aria-label="Ouvrir la navigation" data-open-label="Ouvrir la navigation" data-close-label="Fermer la navigation" onclick="toggleMobileNav(this)">
+            <span class="mobile-nav-current">Accueil</span>
+            <span class="mobile-nav-word">Menu</span>
+            <span class="mobile-nav-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <div class="nav-links" id="primary-nav-links">
+            <a href="/">Accueil</a>
+            <a href="/app">Scénarios</a>
+            
+            
+            
+        </div>
+        <div class="nav-right" id="user-bar" style="display:none">
+            <span id="quota-badge" class="quota-badge" onclick="showCreditsDetailModal()"></span>
+            <a href="/account" id="user-display" class="user-display-link"></a>
+            
+            <div class="nav-actions">
+                
+                
+                <button onclick="doLogout()">Déconnexion</button>
+                
+            </div>
+        </div>
+        <div class="nav-right" id="login-bar" style="">
+            <a class="nav-login" onclick="showAuthModal()">Se connecter</a>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="Changer le thème" aria-label="Changer le thème clair/sombre"></button>
+    </nav>
+    
+    
+    
+    <div class="header-page-heading">Your Scenario</div>
+    <p>Vos histoires prennent vie, un choix à la fois</p>
+    
+</header>
+
+        
+
+<section class="kit-intro">
+    <h1 class="kit-title">Kit de murder party à imprimer</h1>
+    <p class="kit-lede">Trois scénarios complets, dont un huis clos d&#39;Halloween, vingt et une fiches de rôles prêtes à découper et la feuille du maître du jeu. Gratuit, sans inscription : imprimez, distribuez, jouez.</p>
+    <div class="kit-actions">
+        
+        <a href="/kits/kit-murder-party-your-scenario.pdf" class="btn btn-hero" download data-track-cta="kit-pdf">Télécharger le PDF (29 pages)</a>
+        <button type="button" class="btn btn-hero btn-outline" id="kit-print" data-track-cta="kit-print">Imprimer</button>
+        <a href="/scenario-murder-party" class="btn btn-hero btn-outline" data-track-cta="kit-back">Revenir aux scénarios</a>
+    </div>
+    <p class="kit-hint">Le PDF contient les trois scénarios, les vingt et une fiches de rôles et les feuilles du maître du jeu — une fiche par page, prête à découper. Gratuit, sans inscription.</p>
+    
+    
+    
+    <p class="kit-hint kit-hint--split">
+        Ou un seul scénario :
+        <a href="/scenario-murder-party/kit?scenario=ferdinand">Le testament de l&#39;oncle Ferdinand</a> (7 joueurs) · <a href="/scenario-murder-party/kit?scenario=grand-hotel">Dernier service au Grand Hôtel</a> (6 joueurs) · <a href="/scenario-murder-party/kit?scenario=halloween">La dernière séance du manoir Ravenel</a> (6 à 8 joueurs)
+    </p>
+    
+</section>
+
+<section class="kit-sheet kit-sheet--howto">
+    <h2 class="kit-sheet-title">Avant de commencer</h2>
+    <ol class="kit-howto">
+        
+        <li>Imprimez ce kit, puis découpez : chaque joueur ne doit lire QUE sa fiche. Distribuez-les quelques jours avant la soirée — un joueur qui connaît son personnage ose davantage.</li>
+        
+        <li>La fiche du coupable comporte une section supplémentaire. Pliez toutes les fiches de la même façon avant de les distribuer, sinon l&#39;épaisseur trahit le coupable.</li>
+        
+        <li>Le maître du jeu garde pour lui la dernière feuille de chaque scénario (solution, indices, chronologie) et ne joue pas de suspect.</li>
+        
+        <li>Déroulé en trois actes : découverte du crime et présentations (20 min), interrogatoires croisés (1 h à 1 h 30), accusations et révélation (20 min). Annoncez l&#39;heure de la révélation dès le début, sinon les interrogatoires s&#39;étirent sans conclure.</li>
+        
+    </ol>
+    <p class="kit-source"><a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com/scenario-murder-party</a></p>
+</section>
+
+
+
+
+<section class="kit-sheet kit-sheet--cover">
+    <p class="kit-eyebrow">Scénario</p>
+    <h2 class="kit-sheet-title">Le testament de l&#39;oncle Ferdinand</h2>
+    <p class="kit-meta">7 joueurs &middot; 2 h 30</p>
+    <div class="kit-opening">
+        <p class="kit-opening-label">À lire à voix haute pour ouvrir la soirée</p>
+        
+        <p>Ce soir, l&#39;orage a coupé la route du manoir Delatour. Personne n&#39;entre, personne ne sort.</p>
+        
+        <p>Ferdinand Delatour, collectionneur, quatre-vingt-un ans, avait convoqué sa famille pour la lecture d&#39;un nouveau testament — un testament dont on murmure qu&#39;il déshéritait presque tout le monde. À vingt et une heures, on l&#39;a retrouvé mort dans sa bibliothèque, la porte close de l&#39;intérieur, une page arrachée au registre de ses comptes.</p>
+        
+        <p>Vous êtes sept à avoir dîné sous son toit. L&#39;un de vous l&#39;a tué. Vous avez la nuit pour découvrir lequel.</p>
+        
+    </div>
+    <p class="kit-source"><a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com/scenario-murder-party</a></p>
+</section>
+
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+        
+        <h3 class="kit-role-name">Camille Delatour</h3>
+        <p class="kit-role-part">la nièce</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Vous êtes la nièce de Ferdinand, la seule qui lui rendait visite sans y être obligée. Vous avez grandi dans ce manoir les étés d&#39;enfance, et vous vous considérez — à raison, pensiez-vous — comme son héritière naturelle.</p>
+        
+        <p>Vous dirigez une petite maison d&#39;édition qui perd de l&#39;argent depuis trois ans. L&#39;héritage n&#39;était pas un espoir : c&#39;était votre plan.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Il y a quinze jours, vous avez lu le nouveau testament en cachette, dans le bureau de Ferdinand, pendant qu&#39;il faisait sa sieste. Vous y êtes déshéritée au profit d&#39;une fondation. Vous n&#39;en avez parlé à personne — et vous êtes bien la dernière à vouloir que cette lecture ait lieu.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez vu Maître Renaud sortir du bureau de Ferdinand un après-midi où votre oncle était en ville. Il vous a dit « vérifier un inventaire » ; il avait l&#39;air pressé.</li>
+            
+            <li>Vous savez qu&#39;Hélène dort dans la chambre bleue, à l&#39;autre bout du couloir, et plus dans celle de votre oncle. Depuis des mois.</li>
+            
+            <li>Théo vous a demandé de l&#39;argent le mois dernier. Vous avez refusé.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Empêcher qu&#39;on apprenne que vous connaissiez le contenu du testament.</li>
+            
+            <li>Faire porter les soupçons sur quelqu&#39;un qui avait un mobile financier — il n&#39;en manque pas.</li>
+            
+            <li>Découvrir si le testament que vous avez lu est bien le dernier.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Rappelez que vous êtes la seule à lui avoir rendu visite ces dernières années, et demandez à voix haute pourquoi vous auriez tué l&#39;homme qui vous avait toujours protégée. Si l&#39;on vous parle du testament, feignez la surprise : « déshéritée ? moi ? »</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+        
+        <h3 class="kit-role-name">Blaise Ferrand</h3>
+        <p class="kit-role-part">le majordome</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Trente et un ans de service. Vous connaissez cette maison mieux que ceux qui portent son nom : les pas dans l&#39;escalier, les habitudes, les dettes, les mensonges.</p>
+        
+        <p>Ferdinand vous traitait tantôt en meuble, tantôt en confident. Vous l&#39;avez veillé lors de sa dernière pneumonie.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous figurez dans le nouveau testament, pour une somme qui vous permettrait de ne plus jamais servir personne. Ferdinand vous l&#39;a dit lui-même, il y a un mois. Personne d&#39;autre ne le sait — et si cela se savait ce soir, vous deviendriez le suspect idéal.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez servi le porto dans la bibliothèque à 20 h 40. Ferdinand était vivant, agacé, et il attendait quelqu&#39;un.</li>
+            
+            <li>Vous savez que Maître Renaud a demandé deux fois à reporter la lecture du testament. Ferdinand a refusé les deux fois, sèchement.</li>
+            
+            <li>Vous avez remarqué que Victor évite depuis des mois la galerie du premier étage — celle où sont accrochés les tableaux qu&#39;il a vendus à votre maître.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Tenir votre rang : vous ne mentez pas, mais vous ne dites que ce qu&#39;on vous demande.</li>
+            
+            <li>Protéger la mémoire de Ferdinand, y compris de sa propre famille.</li>
+            
+            <li>Éviter que l&#39;on découvre votre part dans le testament avant la fin de la soirée.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous ne vous défendez pas avec chaleur — ce serait indigne. Énumérez posément vos allées et venues, que trois personnes peuvent confirmer, et laissez le silence travailler pour vous.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+        
+        <h3 class="kit-role-name">Maître Renaud</h3>
+        <p class="kit-role-part">le notaire</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Notaire de la famille Delatour depuis dix-neuf ans. Vous avez rédigé le premier testament de Ferdinand, géré ses acquisitions, ses ventes, ses comptes de succession.</p>
+        
+        <p>Vous êtes un homme respectable. Vous l&#39;avez été, en tout cas, jusqu&#39;aux tables de jeu de Deauville.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous devez cent quarante mille francs à des gens qui ne prennent pas les chèques. Depuis deux ans, vous vous servez discrètement dans les comptes de la succession Delatour, en maquillant les écritures du registre.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous savez que Madame Hélène consultait un avocat parisien — vous avez vu le courrier passer.</li>
+            
+            <li>Vous savez que Théo a été refusé par toutes les banques de la région.</li>
+            
+            <li>Vous savez que Ferdinand avait demandé un audit des comptes de la succession, à effectuer lundi.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que la nuit passe sans que personne n&#39;ouvre le registre des comptes.</li>
+            
+            <li>Orienter les soupçons vers ceux que le testament lésait : ils sont nombreux et bruyants.</li>
+            
+            <li>Récupérer, si l&#39;occasion se présente, la page arrachée — elle est encore dans la bibliothèque.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Prenez de la hauteur : un officier ministériel, une carrière sans tache, dix-neuf ans de confiance. Puis rappelez que le nouveau testament vous ôtait tout pouvoir sur la succession — donc, dites-vous, tout mobile.</p>
+    </div>
+
+    
+    
+    <div class="kit-block kit-block--culprit">
+        <h4>Vous êtes le coupable</h4>
+        
+        <p>C&#39;est vous. Ferdinand avait découvert les détournements : le nouveau testament confiait la succession à une fondation, avec un audit des comptes prévu lundi. Vous étiez perdu.</p>
+        
+        <p>À 20 h 50, vous êtes entré dans la bibliothèque pour le convaincre une dernière fois de renoncer à l&#39;audit. Il vous a ri au nez et a tendu la main vers le registre. Vous avez pris le tisonnier.</p>
+        
+        <p>Vous avez arraché la page compromettante du registre et l&#39;avez glissée dans la doublure de votre veste — elle y est toujours. Puis vous êtes ressorti par la porte-fenêtre en la refermant derrière vous, ce qui a laissé croire à une pièce close de l&#39;intérieur.</p>
+        
+        <p>Votre alibi : « je préparais la lecture au salon ». Marguerite peut le contredire, elle vous a vu dans le couloir. Sachez-le, et arrangez-vous avec elle — ou discréditez-la.</p>
+        
+    </div>
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+        
+        <h3 class="kit-role-name">Hélène Delatour</h3>
+        <p class="kit-role-part">la seconde épouse</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Vous avez épousé Ferdinand il y a huit ans. On a dit ce qu&#39;on dit toujours dans ces cas-là : l&#39;écart d&#39;âge, la fortune, le calcul. Vous avez cessé de vous en défendre.</p>
+        
+        <p>Vous avez tenu cette maison, ses migraines, ses colères et ses collections. Vous en avez assez.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous avez consulté un avocat à Paris pour engager une procédure de divorce. Les papiers sont prêts, dans votre secrétaire. Ferdinand n&#39;en savait rien — et un divorce vous laissait beaucoup moins qu&#39;un veuvage.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez entendu une dispute dans la bibliothèque en début de soirée. Deux voix d&#39;hommes. Vous n&#39;avez pas reconnu la seconde.</li>
+            
+            <li>Vous savez que Camille est venue au manoir un après-midi où Ferdinand dormait, et qu&#39;elle est restée seule dans le bureau.</li>
+            
+            <li>Vous savez que Rose — pardon, que Marguerite — a pleuré en cuisine avant le dîner, sans vouloir dire pourquoi.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que la procédure de divorce reste secrète : elle fait de vous un mobile ambulant.</li>
+            
+            <li>Savoir ce que le nouveau testament vous laissait, exactement.</li>
+            
+            <li>Ne pas passer, une fois de plus, pour l&#39;étrangère de cette famille.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Ne vous justifiez pas trop : demandez plutôt qui, dans cette pièce, avait vraiment besoin d&#39;argent cette semaine. Vous connaissez les comptes de chacun mieux qu&#39;ils ne le croient.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+        
+        <h3 class="kit-role-name">Théo Delatour</h3>
+        <p class="kit-role-part">le neveu artiste</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Peintre. Trente-quatre ans, deux expositions, aucune vendue. Vous préparez depuis deux ans l&#39;ouverture d&#39;une galerie qui, jurez-vous, changera tout.</p>
+        
+        <p>Ferdinand finançait vos études, vos ateliers, vos loyers. Jusqu&#39;à il y a quinze jours.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Ferdinand a refusé de financer la galerie — définitivement, avec des mots que vous n&#39;oublierez pas. Vous avez signé un bail que vous ne pouvez pas payer, et l&#39;agence vous a donné jusqu&#39;à la fin du mois.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez croisé Maître Renaud dans le couloir de l&#39;aile ouest vers 20 h 45. Il vous a semblé pressé et il ne vous a pas salué.</li>
+            
+            <li>Vous savez que Victor a vendu à votre oncle des tableaux « d&#39;école italienne » dont vous avez toujours pensé, en tant que peintre, qu&#39;ils étaient faux.</li>
+            
+            <li>Vous savez que Camille a refusé de vous prêter de l&#39;argent le mois dernier.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Obtenir de savoir si le nouveau testament vous laisse quoi que ce soit.</li>
+            
+            <li>Cacher l&#39;état réel de vos finances — ou en faire un argument : un homme désespéré ne tue pas la poule aux œufs d&#39;or.</li>
+            
+            <li>Faire parler Victor des tableaux : cela détournerait utilement l&#39;attention.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous vous emportez, c&#39;est votre nature. Puis vous marquez un point : tuer Ferdinand avant la lecture du testament, c&#39;était perdre toute chance qu&#39;il change d&#39;avis.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+        
+        <h3 class="kit-role-name">Marguerite Aubin</h3>
+        <p class="kit-role-part">la gouvernante</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Vous tenez cette maison depuis vingt-deux ans. Rien ne s&#39;y range, ne s&#39;y lave ni ne s&#39;y jette sans passer entre vos mains.</p>
+        
+        <p>Vous avez élevé Théo autant que sa mère. Vous avez vu Ferdinand vieillir, devenir dur, puis méfiant.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous avez vu Maître Renaud sortir du couloir de la bibliothèque vers 20 h 55, très pâle. Vous vous êtes tue — parce qu&#39;il y a douze ans, Renaud a réglé une affaire de dettes pour votre fils, sans jamais rien demander en retour. Vous vous croyez son obligée.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous savez que le porto a été servi à 20 h 40 et que Ferdinand attendait quelqu&#39;un.</li>
+            
+            <li>Vous savez que Blaise a été convoqué par Ferdinand il y a un mois et qu&#39;il en est ressorti bouleversé, sans rien dire.</li>
+            
+            <li>Vous savez que la porte-fenêtre de la bibliothèque ferme mal et qu&#39;on peut la rabattre de l&#39;extérieur.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Ne pas trahir Renaud — du moins, pas tout de suite.</li>
+            
+            <li>Protéger Théo, qui vous paraît en danger de se faire accuser par sa propre famille.</li>
+            
+            <li>Si l&#39;on vous pousse dans vos retranchements : dire la vérité. Vous ne savez pas mentir longtemps.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous êtes blessée qu&#39;on ose. Rappelez vos vingt-deux ans de service — et laissez échapper, si l&#39;on insiste vraiment, que vous avez vu quelqu&#39;un dans le couloir.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+        
+        <h3 class="kit-role-name">Victor Lasalle</h3>
+        <p class="kit-role-part">l&#39;ami d&#39;enfance</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Marchand d&#39;art, ami de Ferdinand depuis le lycée. Vous êtes le seul ici à l&#39;avoir connu jeune, drôle et sans un sou.</p>
+        
+        <p>Vous lui avez vendu la moitié de sa collection. C&#39;est votre fierté et votre cauchemar.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Au moins six tableaux que vous lui avez vendus sont des faux — de bons faux, mais des faux. Ferdinand commençait à s&#39;en douter : il avait fait venir un expert, attendu la semaine prochaine.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous savez que Ferdinand avait demandé un audit de ses comptes de succession pour lundi. Il vous en a parlé au dîner, avec une satisfaction inquiétante.</li>
+            
+            <li>Vous savez qu&#39;Hélène a fait venir un serrurier pour son secrétaire il y a quinze jours.</li>
+            
+            <li>Vous savez que Renaud a perdu gros à Deauville l&#39;été dernier : vous y étiez.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que l&#39;expertise des tableaux n&#39;ait jamais lieu, ou du moins qu&#39;on n&#39;en parle pas ce soir.</li>
+            
+            <li>Utiliser ce que vous savez sur Renaud sans révéler d&#39;où vous le tenez.</li>
+            
+            <li>Passer pour ce que vous êtes aussi : le vieil ami sincèrement effondré.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous jouez l&#39;émotion, et elle n&#39;est pas feinte : quarante ans d&#39;amitié. Puis vous demandez, très calmement, qui avait rendez-vous avec Ferdinand ce soir-là — parce que vous, non.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+
+
+<section class="kit-sheet kit-sheet--gm">
+    <p class="kit-eyebrow">Le testament de l&#39;oncle Ferdinand</p>
+    <h3 class="kit-sheet-title">Feuille du maître du jeu</h3>
+    <p class="kit-warning">Cette page ne se distribue pas.</p>
+
+    <div class="kit-block">
+        <h4>La solution</h4>
+        
+        <p>Le coupable est Maître Renaud, le notaire.</p>
+        
+        <p>Depuis deux ans, il détourne les fonds de la succession Delatour pour éponger ses dettes de jeu. Ferdinand l&#39;a découvert : le nouveau testament confiait tout à une fondation et prévoyait un audit des comptes le lundi suivant.</p>
+        
+        <p>À 20 h 50, Renaud entre dans la bibliothèque pour obtenir un report. Ferdinand refuse et tend la main vers le registre. Renaud le frappe avec le tisonnier, arrache la page compromettante du registre, la glisse dans la doublure de sa veste, puis ressort par la porte-fenêtre qu&#39;il rabat derrière lui — d&#39;où l&#39;illusion d&#39;une pièce close de l&#39;intérieur.</p>
+        
+    </div>
+
+    <div class="kit-block">
+        <h4>Les indices à semer</h4>
+        <ul>
+            
+            <li>La page arrachée du registre des comptes : à révéler dès le premier acte, c&#39;est le fil de toute l&#39;enquête. Elle est dans la doublure de la veste de Renaud (fouille possible au troisième acte si les joueurs y pensent).</li>
+            
+            <li>L&#39;alibi de Renaud (« je préparais la lecture au salon ») est contredit par Marguerite, qui l&#39;a vu dans le couloir à 20 h 55. Elle ne le dira que si on la presse — c&#39;est le pivot de la soirée.</li>
+            
+            <li>Renaud a demandé deux fois le report de la lecture : Blaise le sait, Ferdinand avait refusé sèchement.</li>
+            
+            <li>La porte-fenêtre de la bibliothèque ferme mal et se rabat de l&#39;extérieur : Marguerite le sait. Sans cet indice, les joueurs s&#39;enferment sur l&#39;énigme de la chambre close.</li>
+            
+            <li>Fausses pistes utiles : le divorce d&#39;Hélène, les faux tableaux de Victor, la ruine de Théo, la part de Blaise au testament. Chacune est un vrai secret — aucune n&#39;est le meurtre.</li>
+            
+        </ul>
+    </div>
+
+    
+
+    <div class="kit-block">
+        <h4>Chronologie de la soirée</h4>
+        <dl class="kit-timeline">
+            
+            <dt>20 h 15</dt>
+            <dd>Fin du dîner. Ferdinand annonce que la lecture aura lieu à 21 h 30, sans report possible.</dd>
+            
+            <dt>20 h 40</dt>
+            <dd>Blaise sert le porto dans la bibliothèque. Ferdinand est vivant et attend quelqu&#39;un.</dd>
+            
+            <dt>20 h 45</dt>
+            <dd>Théo croise Renaud dans le couloir de l&#39;aile ouest. Renaud ne le salue pas.</dd>
+            
+            <dt>20 h 50</dt>
+            <dd>Renaud entre dans la bibliothèque. Dispute — Hélène entend deux voix d&#39;hommes.</dd>
+            
+            <dt>20 h 55</dt>
+            <dd>Marguerite voit Renaud sortir du couloir, très pâle. Elle se tait.</dd>
+            
+            <dt>21 h 00</dt>
+            <dd>Blaise découvre le corps en venant reprendre le plateau. L&#39;orage a coupé la route.</dd>
+            
+        </dl>
+    </div>
+
+    <p class="kit-source"><a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com/scenario-murder-party</a></p>
+</section>
+
+
+
+
+<section class="kit-sheet kit-sheet--cover">
+    <p class="kit-eyebrow">Scénario</p>
+    <h2 class="kit-sheet-title">Dernier service au Grand Hôtel</h2>
+    <p class="kit-meta">6 joueurs &middot; 2 h</p>
+    <div class="kit-opening">
+        <p class="kit-opening-label">À lire à voix haute pour ouvrir la soirée</p>
+        
+        <p>Réveillon 1926. Le Grand Hôtel affiche complet, l&#39;orchestre joue depuis huit heures et la salle attend le plat de la nuit.</p>
+        
+        <p>En cuisine, Auguste Brun — tyran, génie, candidat à sa troisième étoile — s&#39;effondre au milieu du coup de feu. Le médecin de garde est formel : poison.</p>
+        
+        <p>La police boucle les issues jusqu&#39;au matin. Vous êtes six à avoir approché ce service. L&#39;un de vous l&#39;a tué.</p>
+        
+    </div>
+    <p class="kit-source"><a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com/scenario-murder-party</a></p>
+</section>
+
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Dernier service au Grand Hôtel</p>
+        
+        <h3 class="kit-role-name">Lucien Marchand</h3>
+        <p class="kit-role-part">le second de cuisine</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Douze ans derrière Auguste, dont huit à exécuter ses idées sans jamais voir son nom sur une carte.</p>
+        
+        <p>Vous êtes meilleur que lui sur le poisson, et tout le monde en cuisine le sait, sauf la salle.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Le plat qui devait décrocher la troisième étoile est le vôtre, inventé un dimanche de repos. Auguste s&#39;apprêtait à le présenter au guide sous son seul nom — vous l&#39;avez appris avant-hier.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez vu Madame Berthe en cuisine pendant le coup de feu, ce qui n&#39;arrive jamais.</li>
+            
+            <li>Vous savez qu&#39;Auguste avait reçu une proposition d&#39;un palace de Nice et qu&#39;il comptait l&#39;accepter.</li>
+            
+            <li>Vous savez que Janek, le plongeur, a paniqué quand la police a parlé de vérifier les papiers.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Faire reconnaître devant témoins que la recette est de vous — ce soir, avant que le guide ne tranche.</li>
+            
+            <li>Cacher que vous vous êtes disputé avec Auguste avant-hier, devant deux commis.</li>
+            
+            <li>Comprendre ce que Berthe faisait en cuisine.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous répondez par le métier : douze ans de service sans un jour d&#39;absence. Puis vous faites remarquer qu&#39;un cuisinier qui veut sa recette a besoin d&#39;un chef vivant pour la lui rendre.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Dernier service au Grand Hôtel</p>
+        
+        <h3 class="kit-role-name">Rose Villard</h3>
+        <p class="kit-role-part">la sommelière</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Première femme sommelière de cet établissement, et vous l&#39;avez payé cher en remarques et en sourires.</p>
+        
+        <p>Vous connaissez chaque bouteille de la cave et chaque secret qui s&#39;y est murmuré.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous étiez la maîtresse d&#39;Auguste depuis deux ans. Il y a mis fin la semaine dernière, brutalement, en vous laissant entendre que votre place ici en dépendait.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez servi Auguste en apéritif à 22 h 10 : un verre de vin jaune, comme chaque service. Il était nerveux.</li>
+            
+            <li>Vous savez qu&#39;Edmond, le critique, a exigé de parler à Auguste en privé avant le service.</li>
+            
+            <li>Vous savez que la cave communique avec l&#39;arrière-cuisine par un escalier que personne n&#39;utilise.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que la liaison ne sorte pas : elle vous désigne autant qu&#39;elle vous humilie.</li>
+            
+            <li>Savoir si Auguste comptait vraiment vous faire renvoyer.</li>
+            
+            <li>Détourner l&#39;attention vers Edmond, dont la conversation privée vous intrigue.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous ne niez pas la douleur, vous niez le geste : « si je devais empoisonner tous les hommes qui m&#39;ont congédiée, cette maison serait vide. » Puis vous rappelez que le vin, lui, était intact — vous l&#39;avez goûté.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Dernier service au Grand Hôtel</p>
+        
+        <h3 class="kit-role-name">Edmond Pallier</h3>
+        <p class="kit-role-part">le critique gastronomique</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Votre plume fait et défait les maisons depuis vingt ans. On vous craint, on vous invite, on vous déteste.</p>
+        
+        <p>Vous étiez là ce soir pour un dernier repas avant de rendre votre verdict sur la troisième étoile.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Auguste vous faisait chanter. Il avait la preuve que trois de vos critiques les plus élogieuses ont été achetées — dont celle qui a lancé sa propre maison, dix ans plus tôt.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez parlé à Auguste en privé avant le service. Il vous a réclamé une dernière faveur, et vous avez cédé.</li>
+            
+            <li>Vous savez que l&#39;hôtel est en difficulté : votre éditeur a eu vent d&#39;une hypothèque.</li>
+            
+            <li>Vous savez qu&#39;une femme de la suite 12 a demandé au concierge où trouver « le chef, en privé ».</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que le chantage n&#39;apparaisse jamais : votre carrière n&#39;y survivrait pas.</li>
+            
+            <li>Récupérer, si possible, ce qu&#39;Auguste gardait sur vous — probablement dans son bureau.</li>
+            
+            <li>Rester le plus longtemps possible l&#39;observateur extérieur, celui qu&#39;on n&#39;interroge pas.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous ironisez, c&#39;est votre arme : un critique qui tue le cuisinier dont il doit parler demain, quel gâchis éditorial. Puis vous rappelez que vous n&#39;avez pas mis un pied en cuisine.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Dernier service au Grand Hôtel</p>
+        
+        <h3 class="kit-role-name">Madame Berthe</h3>
+        <p class="kit-role-part">la propriétaire de l&#39;hôtel</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Vous tenez le Grand Hôtel depuis la mort de votre mari, et vous le tenez bien : c&#39;est ce que tout le monde croit.</p>
+        
+        <p>Vous connaissez la valeur exacte de chaque chose ici, y compris celle des hommes.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>L&#39;hôtel est hypothéqué jusqu&#39;au toit. Vous avez trois mois devant vous, pas davantage. Personne ne le sait, pas même votre comptable.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous savez qu&#39;Auguste partait pour un palace de Nice — il vous l&#39;a annoncé il y a huit jours, sans préavis.</li>
+            
+            <li>Vous savez que Rose et Auguste ont eu une liaison, et qu&#39;elle est terminée.</li>
+            
+            <li>Vous savez que le plongeur travaille sous un faux nom : vous l&#39;avez embauché en connaissance de cause, pour moins cher.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que personne n&#39;ouvre les comptes de l&#39;hôtel, ni ce soir ni jamais.</li>
+            
+            <li>Que l&#39;affaire soit classée en accident ou en règlement de comptes de cuisine.</li>
+            
+            <li>Orienter la conversation vers la vie privée d&#39;Auguste — elle est riche et elle occupe.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous prenez de la hauteur : sans son chef, cette maison perd son étoile, sa clientèle et sa saison. « J&#39;ai tout perdu ce soir », dites-vous — et c&#39;est le seul mensonge parfaitement vrai de la soirée.</p>
+    </div>
+
+    
+    
+    <div class="kit-block kit-block--culprit">
+        <h4>Vous êtes le coupable</h4>
+        
+        <p>C&#39;est vous. L&#39;hôtel est hypothéqué et vous ne passerez pas l&#39;hiver. Vous avez souscrit une assurance sur la vie d&#39;Auguste — homme-clé de l&#39;établissement — qui vaut plus qu&#39;une année de recettes.</p>
+        
+        <p>Quand il vous a annoncé son départ pour Nice, votre dernière planche a cédé : un chef qui part n&#39;est pas un chef qui meurt, et l&#39;assurance ne paie pas les démissions.</p>
+        
+        <p>La semaine dernière, vous avez acheté de la mort-aux-rats « pour les caves » — l&#39;achat est au registre du droguiste. Ce soir, pendant le coup de feu, vous êtes descendue en cuisine, ce que vous ne faites jamais, et vous avez versé la dose dans le bouillon de service d&#39;Auguste, celui que lui seul goûte.</p>
+        
+        <p>Lucien vous a vue. Janek aussi, peut-être. Trouvez une raison d&#39;avoir été là — une commande, un client mécontent, n&#39;importe quoi de vérifiable.</p>
+        
+    </div>
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Dernier service au Grand Hôtel</p>
+        
+        <h3 class="kit-role-name">Janek</h3>
+        <p class="kit-role-part">le plongeur</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Vous lavez cent couverts à l&#39;heure depuis onze mois, et vous ne parlez presque à personne.</p>
+        
+        <p>Vous avez quitté votre pays sans rien, et vous avez pris le nom d&#39;un cousin pour être embauché.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous travaillez sous une fausse identité. Auguste l&#39;avait découvert le mois dernier et s&#39;en servait — heures supplémentaires non payées, corvées, menaces à demi-mot. Si la police vérifie vos papiers cette nuit, tout est fini pour vous.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez vu Madame Berthe près du piano de cuisson pendant le coup de feu. Elle n&#39;y va jamais.</li>
+            
+            <li>Vous savez qu&#39;Auguste gardait un carnet dans la poche de sa veste et qu&#39;il y notait ce qu&#39;il savait des gens.</li>
+            
+            <li>Vous savez que la porte de l&#39;arrière-cuisine reste ouverte pendant le service, malgré le règlement.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Ne pas attirer l&#39;attention de la police sur vos papiers.</li>
+            
+            <li>Dire ce que vous avez vu — mais seulement si quelqu&#39;un vous protège en échange.</li>
+            
+            <li>Récupérer le carnet d&#39;Auguste avant qu&#39;on ne le lise.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous vous défendez mal, en cherchant vos mots, et cela vous dessert. Votre meilleure carte est ce que vous avez vu : jouez-la au bon moment, pas avant.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">Dernier service au Grand Hôtel</p>
+        
+        <h3 class="kit-role-name">Célestine Brun</h3>
+        <p class="kit-role-part">la cliente de la suite 12</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Vous êtes descendue ici sous votre nom de femme mariée, et personne dans cette maison ne vous connaît.</p>
+        
+        <p>Vous voyagez seule, vous payez comptant, vous observez beaucoup.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous êtes la sœur cadette d&#39;Auguste. Il ne vous a pas adressé la parole depuis onze ans, depuis qu&#39;il a refusé d&#39;aider votre mère mourante. Vous êtes venue lui demander des comptes — et vous n&#39;avez pas eu le temps.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vous avez demandé au concierge où trouver le chef en privé : il vous a vue, il s&#39;en souviendra.</li>
+            
+            <li>Vous savez qu&#39;Auguste avait de l&#39;argent de côté, beaucoup, et qu&#39;il n&#39;avait pas d&#39;héritier déclaré.</li>
+            
+            <li>Vous avez vu Edmond sortir du bureau du chef avant le service, l&#39;air défait.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Décider si vous révélez votre identité — la cacher fait de vous une inconnue suspecte, l&#39;avouer fait de vous une héritière.</li>
+            
+            <li>Comprendre qui, dans cette maison, avait le plus à perdre du départ d&#39;Auguste pour Nice.</li>
+            
+            <li>Ne pas pleurer devant ces gens.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous révélez qui vous êtes, si ce n&#39;est pas déjà fait, et vous demandez à l&#39;assemblée quel genre de femme traverse la France pour empoisonner un frère qu&#39;elle voulait d&#39;abord entendre s&#39;excuser.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+
+
+<section class="kit-sheet kit-sheet--gm">
+    <p class="kit-eyebrow">Dernier service au Grand Hôtel</p>
+    <h3 class="kit-sheet-title">Feuille du maître du jeu</h3>
+    <p class="kit-warning">Cette page ne se distribue pas.</p>
+
+    <div class="kit-block">
+        <h4>La solution</h4>
+        
+        <p>La coupable est Madame Berthe, la propriétaire.</p>
+        
+        <p>L&#39;hôtel est hypothéqué et il ne passera pas l&#39;hiver. Berthe a souscrit une assurance « homme-clé » sur la vie d&#39;Auguste, qui vaut plus qu&#39;une année d&#39;exploitation. Quand Auguste lui a annoncé son départ pour un palace de Nice, elle a compris que l&#39;assurance ne couvrirait jamais une démission.</p>
+        
+        <p>Pendant le coup de feu, elle est descendue en cuisine — ce qu&#39;elle ne fait jamais — et a versé de la mort-aux-rats dans le bouillon de service que le chef seul goûtait.</p>
+        
+    </div>
+
+    <div class="kit-block">
+        <h4>Les indices à semer</h4>
+        <ul>
+            
+            <li>Le contrat d&#39;assurance, dans le coffre de la réception : à faire découvrir au deuxième acte. Sans lui, le mobile de Berthe reste invisible.</li>
+            
+            <li>Le registre du droguiste : mort-aux-rats achetée « pour les caves » la semaine précédente, au nom de l&#39;hôtel.</li>
+            
+            <li>La présence de Berthe au piano de cuisson pendant le service : Lucien et Janek l&#39;ont vue. Janek ne parlera que si on lui promet quelque chose.</li>
+            
+            <li>Le carnet d&#39;Auguste (poche de veste) : il y notait ce qu&#39;il savait de chacun — il révèle le chantage sur Edmond et la fausse identité de Janek. Deux fausses pistes solides.</li>
+            
+            <li>Fausses pistes utiles : la recette volée à Lucien, la liaison rompue de Rose, le chantage sur Edmond, les papiers de Janek, l&#39;héritage pour Célestine. Cinq mobiles authentiques, aucun meurtrier.</li>
+            
+        </ul>
+    </div>
+
+    
+
+    <div class="kit-block">
+        <h4>Chronologie de la soirée</h4>
+        <dl class="kit-timeline">
+            
+            <dt>21 h 30</dt>
+            <dd>Edmond obtient un entretien privé avec Auguste. Il en ressort défait.</dd>
+            
+            <dt>22 h 10</dt>
+            <dd>Rose sert le vin jaune de l&#39;apéritif. Auguste est nerveux mais bien portant.</dd>
+            
+            <dt>22 h 40</dt>
+            <dd>Début du coup de feu. Célestine demande au concierge où trouver le chef.</dd>
+            
+            <dt>22 h 55</dt>
+            <dd>Berthe descend en cuisine. Lucien et Janek la remarquent tous les deux.</dd>
+            
+            <dt>23 h 10</dt>
+            <dd>Auguste goûte le bouillon de service, comme à chaque plat.</dd>
+            
+            <dt>23 h 25</dt>
+            <dd>Il s&#39;effondre devant la brigade. Le médecin de garde parle de poison ; la police boucle les issues.</dd>
+            
+        </dl>
+    </div>
+
+    <p class="kit-source"><a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com/scenario-murder-party</a></p>
+</section>
+
+
+
+
+<section class="kit-sheet kit-sheet--cover">
+    <p class="kit-eyebrow">Scénario</p>
+    <h2 class="kit-sheet-title">La dernière séance du manoir Ravenel</h2>
+    <p class="kit-meta">6 à 8 joueurs &middot; 2 h 30</p>
+    <div class="kit-opening">
+        <p class="kit-opening-label">À lire à voix haute pour ouvrir la soirée</p>
+        
+        <p>Nuit du 31 octobre 1926. Comme chaque année depuis son retour d&#39;Irlande, Aurélien Ravenel donne au manoir son bal masqué de la Toussaint : lanternes creusées dans les courges, costumes de rigueur, et à minuit, une séance de spiritisme autour du vieux guéridon de la tour.</p>
+        
+        <p>Ce soir, Aurélien avait promis davantage. Au dîner, il a levé son verre : « À minuit, les morts parleront. Et quand ils auront parlé, j&#39;aurai moi-même quelque chose à vous dire. » À minuit, il a bu seul la coupe des esprits, comme le veut son rituel. À minuit cinq, les lumières se sont éteintes. Quand on les a rallumées, Aurélien Ravenel était mort, la tête posée sur le guéridon.</p>
+        
+        <p>Le brouillard a noyé la route, la police ne viendra qu&#39;à l&#39;aube. Vous êtes tous encore masqués. L&#39;un de vous l&#39;a tué. Vous avez jusqu&#39;au lever du jour pour découvrir qui se cache sous le masque.</p>
+        
+    </div>
+    <p class="kit-source"><a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com/scenario-murder-party</a></p>
+</section>
+
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <h3 class="kit-role-name">Madame Irma Solovieff</h3>
+        <p class="kit-role-part">la médium</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Médium, voyante, « comtesse russe » selon vos cartes de visite. On vous invite dans les salons pour faire tourner les tables, et vous les faites tourner avec un talent que personne n&#39;a jamais pris en défaut.</p>
+        
+        <p>Aurélien Ravenel vous a engagée pour mener la séance de minuit. Il vous a reçue deux fois dans son cabinet, portes closes, pour « préparer les esprits ».</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous n&#39;avez jamais parlé à aucun mort. Vous êtes une ancienne actrice de music-hall, née Irène Sauvage à Belleville. Aurélien vous a payé cinq mille francs pour réciter, pendant la séance, un message qu&#39;il avait écrit lui-même — censé venir de Mathilde, sa première épouse, morte il y a vingt ans. Le texte est encore dans votre réticule.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>À 23 h 30, vous avez préparé la tour selon les instructions d&#39;Aurélien : bougies, guéridon, et la coupe des esprits, du vin chaud aux épices qu&#39;il devait boire seul à minuit. Vous avez laissé la porte ouverte en allant vous repoudrer.</li>
+            
+            <li>En revenant, vers 23 h 40, vous avez vu un médecin de peste — long manteau noir, masque à bec — sortir de la tour. Il tenait une canne à pommeau d&#39;argent. Il y avait deux médecins de peste au bal ce soir : Gaspard et le docteur Lestrade.</li>
+            
+            <li>Le message que vous deviez réciter disait : « Celui qui a signé mon dernier sommeil est parmi vous. » Aurélien voulait que la phrase tombe juste avant son annonce. Vous n&#39;avez jamais su de qui il parlait.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que personne ne découvre que vous êtes une fraude : votre carrière n&#39;y survivrait pas.</li>
+            
+            <li>Récupérer — ou faire disparaître — le texte du message, qui prouve que la séance était truquée.</li>
+            
+            <li>Comprendre qui visait la phrase d&#39;Aurélien : vous commencez à croire qu&#39;elle l&#39;a tué.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous avez préparé la coupe, c&#39;est vrai, et vous êtes la suspecte idéale. Rappelez-le vous-même, avec aplomb : « Si j&#39;avais voulu l&#39;empoisonner, l&#39;aurais-je fait avec la seule coupe que j&#39;étais la seule à toucher ? » Puis parlez du médecin de peste que vous avez vu sortir de la tour.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <h3 class="kit-role-name">Gaspard Ravenel</h3>
+        <p class="kit-role-part">l&#39;héritier</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Fils unique d&#39;Aurélien et de sa première épouse, Mathilde. Vous aviez huit ans quand votre mère est morte, et vous avez grandi dans une maison où l&#39;on ne prononçait plus son nom.</p>
+        
+        <p>Vous êtes venu costumé en médecin de peste — pour vous moquer du docteur Lestrade, qui vous a toujours traité en enfant. Il a eu la même idée que vous, ce qui a beaucoup fait rire la galerie.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous êtes criblé de dettes. Ce soir, vers 23 h 40, vous avez retrouvé Victoire Marchal, l&#39;antiquaire, dans l&#39;orangerie pour lui vendre en cachette la pendule astronomique du grand salon — un bien de famille qui n&#39;est pas à vous. Si votre père l&#39;avait appris, il vous aurait déshérité.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Votre père était obsédé depuis un mois par la mort de votre mère. Il passait ses nuits au grenier, dans les malles de Mathilde, et il vous a dit : « On m&#39;a menti, Gaspard. On nous a menti à tous les deux. »</li>
+            
+            <li>Vous avez vu Basile, le jardinier, se disputer avec votre père dans l&#39;après-midi. Votre père criait qu&#39;il le mettrait dehors, lui et sa mère.</li>
+            
+            <li>Vous savez qu&#39;Éléonore, votre belle-mère, a fait descendre une malle bouclée dans le vestibule ce matin. Elle a dit que c&#39;étaient des costumes.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Cacher à tout prix votre rendez-vous dans l&#39;orangerie : il vous donnerait un alibi, mais il vous ruinerait.</li>
+            
+            <li>Découvrir ce que votre père voulait annoncer à minuit — et ce qu&#39;il avait trouvé au grenier.</li>
+            
+            <li>Prouver que ce n&#39;est pas vous que l&#39;on a vu près de la tour : on vous confond avec l&#39;autre médecin de peste.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>On va vous dire qu&#39;un médecin de peste est entré dans la tour à 23 h 40. Niez sans expliquer où vous étiez, aussi longtemps que vous le pouvez. Si l&#39;étau se resserre, avouez l&#39;orangerie — Victoire peut confirmer — et demandez où était l&#39;autre médecin de peste à la même heure.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <h3 class="kit-role-name">Éléonore Ravenel</h3>
+        <p class="kit-role-part">la veuve</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Seconde épouse d&#39;Aurélien depuis douze ans. Vous avez épousé un homme charmant ; vous avez vécu avec un collectionneur de fantômes, qui préférait les morts aux vivants et la tour au lit conjugal.</p>
+        
+        <p>Ce soir, vous êtes veuve. Vous ne savez pas encore si c&#39;est un chagrin ou une délivrance, et vous avez peur que cela se voie.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Vous alliez partir. Vos bijoux sont vendus, votre malle est bouclée dans le vestibule, et vous avez un billet pour le train de Paris du 1er novembre. Aurélien n&#39;en savait rien. Personne ne doit croire que vous aviez une raison de ne pas attendre le train.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Il y a trois semaines, Aurélien vous a montré ce qu&#39;il avait trouvé au grenier : une vieille ordonnance au nom de Mathilde, signée « Dr A. Lestrade », quelques jours avant sa mort. En marge, de la main d&#39;Aurélien : « Mathilde ne s&#39;est pas éteinte seule. »</li>
+            
+            <li>Vous savez que c&#39;est le docteur Lestrade qui a constaté le décès de Mathilde il y a vingt ans et signé le certificat : « arrêt du cœur ». C&#39;est lui aussi qui soignait le cœur d&#39;Aurélien.</li>
+            
+            <li>Vous avez vu Victoire Marchal et Gaspard échanger des regards pendant le dîner, comme deux personnes qui ont un rendez-vous.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que votre départ reste secret : une épouse sur le point de fuir fait une coupable parfaite.</li>
+            
+            <li>Comprendre ce que l&#39;ordonnance voulait dire, maintenant qu&#39;Aurélien est mort avant d&#39;avoir parlé.</li>
+            
+            <li>Ne rien laisser voir de ce que vous ressentez — ni chagrin, ni soulagement.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Rappelez qu&#39;à minuit vous étiez assise à la droite d&#39;Aurélien, les mains posées sur le guéridon comme tout le monde. Puis demandez, froidement, pourquoi le docteur a déclaré « crise cardiaque » avant même d&#39;avoir pris son pouls.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <h3 class="kit-role-name">Docteur Armand Lestrade</h3>
+        <p class="kit-role-part">le docteur</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Médecin de la famille Ravenel depuis vingt-cinq ans : vous avez mis Gaspard au monde et soigné le cœur fatigué d&#39;Aurélien.</p>
+        
+        <p>Vous êtes venu en médecin de peste, avec une vraie canne d&#39;époque à pommeau d&#39;argent. Le fils Ravenel a eu la même idée ; vous n&#39;avez pas trouvé ça drôle.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Il y a vingt ans, c&#39;est vous qui avez signé le certificat de décès de Mathilde Ravenel : arrêt du cœur. Personne ne se souvient de votre nom au bas de ce papier, et vous préférez qu&#39;il en reste ainsi.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Aurélien a menacé ce matin de chasser Basile, le jardinier, et sa vieille mère qui vit à la loge.</li>
+            
+            <li>Madame Irma n&#39;est pas plus russe que vous : vous l&#39;avez vue jouer au Casino de Paris, sous un autre nom.</li>
+            
+            <li>Ophélie Darcourt prenait des notes sous la table au dîner : elle écrit sur cette famille.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que l&#39;on conclue à une crise cardiaque : le cœur d&#39;Aurélien était fragile, vous le dites depuis des années.</li>
+            
+            <li>Orienter les soupçons vers Irma, qui a préparé la coupe, ou vers Gaspard, qui porte votre costume.</li>
+            
+            <li>Récupérer l&#39;ordonnance qu&#39;Aurélien a trouvée au grenier, si elle existe encore.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Restez le médecin : calme, précis, un peu condescendant. Rappelez qu&#39;il y avait deux médecins de peste ce soir, et que l&#39;autre avait tout à gagner à la mort de son père.</p>
+    </div>
+
+    
+    
+    <div class="kit-block kit-block--culprit">
+        <h4>Vous êtes le coupable</h4>
+        
+        <p>C&#39;est vous. Il y a vingt ans, un soir d&#39;ivresse, vous avez prescrit à Mathilde une dose de digitaline dix fois trop forte. Vous avez signé « arrêt du cœur » et bâti votre carrière sur ce silence.</p>
+        
+        <p>Aurélien a retrouvé l&#39;ordonnance : son « annonce » de minuit vous aurait perdu. À 21 h, dans le noir, vous avez cueilli de l&#39;aconit (casque de Jupiter) dans la bordure sous la terrasse. À 23 h 40, vous avez versé les feuilles hachées dans la coupe des esprits, dans la tour restée ouverte.</p>
+        
+        <p>Irma vous a vu ressortir sans savoir lequel des deux médecins de peste elle voyait — mais votre canne vous distingue : Gaspard n&#39;en a pas. Vous avez déclaré « crise cardiaque » aussitôt, comme il y a vingt ans. Faites-y croire, ou faites accuser Gaspard.</p>
+        
+    </div>
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <h3 class="kit-role-name">Basile Coste</h3>
+        <p class="kit-role-part">le jardinier</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Jardinier du manoir depuis l&#39;enfance, comme votre père avant vous. Vous vivez à la loge avec votre mère, qui ne se lève plus. Vous connaissez chaque plante du parc, et lesquelles tuent.</p>
+        
+        <p>Ce soir, Aurélien vous a demandé de servir en costume de fossoyeur, pour « l&#39;ambiance ». Vous avez obéi, comme toujours.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Depuis deux ans, vous revendez en douce le vin de la cave pour payer le médecin de votre mère. Aurélien l&#39;a découvert hier et vous a donné jusqu&#39;au 1er novembre pour quitter la loge. Vous l&#39;avez maudit devant témoins cet après-midi.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vers 21 h, en allumant les lanternes de la terrasse, vous avez vu un médecin de peste accroupi près de la bordure, sous la terrasse, dans le noir. Vous n&#39;avez pas pu voir lequel des deux. Il est reparti vers la maison.</li>
+            
+            <li>Plus tard, en passant, vous avez remarqué que plusieurs tiges de casque de Jupiter — l&#39;aconit, une plante mortelle — avaient été coupées net dans cette bordure. Personne d&#39;autre que vous ne sait qu&#39;il en pousse là.</li>
+            
+            <li>Vous avez vu Madame Éléonore payer le cocher pour qu&#39;il revienne le 1er novembre à l&#39;aube, « sans en parler à Monsieur ».</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Que personne n&#39;apprenne le vin revendu : volé à l&#39;homme qu&#39;on vient de tuer, le voleur fait un coupable commode.</li>
+            
+            <li>Faire savoir, au bon moment, qu&#39;on a coupé de l&#39;aconit dans le parc — même si cela attire l&#39;attention sur vous, qui connaissez les plantes.</li>
+            
+            <li>Protéger votre mère : quoi qu&#39;il arrive, elle doit pouvoir rester à la loge.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous parlez peu, et mal, devant ces gens-là. Dites simplement que si vous aviez voulu empoisonner le maître, vous n&#39;auriez pas eu besoin d&#39;un bal pour le faire — et que l&#39;homme de la bordure portait un masque à bec, pas une pelle de fossoyeur.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <h3 class="kit-role-name">Victoire Marchal</h3>
+        <p class="kit-role-part">l&#39;antiquaire</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Antiquaire rue Jacob, spécialiste des objets « de curiosité » : masques vénitiens, planchettes de spiritisme, reliquaires. Aurélien était votre meilleur client depuis dix ans ; la moitié de sa tour vient de votre boutique.</p>
+        
+        <p>Vous êtes venue en Colombine, masque blanc et tricorne. Vous aimez les soirées où tout le monde se cache : on y fait de bonnes affaires.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>À 23 h 40, vous étiez dans l&#39;orangerie avec Gaspard Ravenel pour lui racheter en cachette la pendule astronomique du grand salon, un bien de famille qu&#39;il n&#39;a aucun droit de vendre. Vous saviez que c&#39;était du recel. Vous comptiez la revendre le double à un Américain.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Depuis l&#39;orangerie, à travers la verrière, vous avez vu un médecin de peste traverser la galerie vers l&#39;escalier de la tour, vers 23 h 40 — au moment précis où Gaspard, dans son propre costume de médecin de peste, était assis en face de vous. Il marchait avec une canne.</li>
+            
+            <li>Vous savez qu&#39;Aurélien avait demandé à Madame Irma une séance « très particulière » : il vous a acheté la semaine dernière une planchette ayant appartenu, dit-on, à une médium de Dublin, « pour faire parler Mathilde ».</li>
+            
+            <li>Vous savez qu&#39;Ophélie Darcourt vous a demandé ce soir le prix de certaines pièces de la tour, comme si elle faisait un inventaire.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Garder secrète la vente de la pendule : elle vous coûterait votre réputation et peut-être votre boutique.</li>
+            
+            <li>Mais comprendre qui était l&#39;autre médecin de peste : ce que vous avez vu innocente Gaspard, et vous seule le savez.</li>
+            
+            <li>Repartir demain avec la pendule, si c&#39;est encore possible.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Vous n&#39;aviez aucun intérêt à la mort de votre meilleur client — rappelez-le, chiffres à l&#39;appui. Si l&#39;on vous presse, lâchez ce que vous avez vu depuis l&#39;orangerie, quitte à devoir expliquer ce que vous y faisiez.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <p class="kit-optional">Rôle optionnel · 7e-8e joueur</p>
+        
+        <h3 class="kit-role-name">Ophélie Darcourt</h3>
+        <p class="kit-role-part">la romancière gothique</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Romancière. Vos livres de spectres et de manoirs se vendent dans toutes les gares, et la critique vous méprise. Vous êtes une vieille amie d&#39;Éléonore, qui vous invite chaque année au bal.</p>
+        
+        <p>Vous êtes venue en Dame blanche, voile et chandelier. Vous observez tout ; c&#39;est votre métier.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>Votre prochain roman, « Les Morts de Ravenel », raconte à peine déguisée l&#39;histoire de cette famille. Aurélien a lu les épreuves la semaine dernière : il vous a promis un procès qui vous ruinerait si le livre paraissait.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Au dîner, le docteur Lestrade vous a demandé, l&#39;air de rien, où Aurélien gardait sa « fameuse coupe des esprits » et à quelle heure la tour serait préparée.</li>
+            
+            <li>Vous avez vu Madame Irma répéter à mi-voix un texte dans le couloir, un papier à la main, comme une actrice avant d&#39;entrer en scène.</li>
+            
+            <li>Vous savez que Gaspard doit de l&#39;argent à des gens peu recommandables : l&#39;un d&#39;eux est venu le chercher jusqu&#39;à Paris, chez votre éditeur.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Empêcher que votre procès annoncé devienne un mobile aux yeux de tous.</li>
+            
+            <li>Tirer de cette nuit la matière d&#39;un livre — sans en devenir le personnage principal.</li>
+            
+            <li>Savoir si la séance était truquée : vous en êtes presque sûre.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Rappelez qu&#39;une romancière a besoin de ses modèles vivants : un procès fait vendre, un meurtre fait saisir le livre. Et racontez la question que le docteur vous a posée au dîner.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+<section class="kit-sheet kit-sheet--role">
+    
+    <div class="kit-role-head">
+        <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+        
+        <p class="kit-optional">Rôle optionnel · 7e-8e joueur</p>
+        
+        <h3 class="kit-role-name">Oscar Ravenel</h3>
+        <p class="kit-role-part">le neveu farceur</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Qui vous êtes</h4>
+        
+        <p>Neveu d&#39;Aurélien, vingt-deux ans, étudiant en droit à Paris quand vous avez le temps. On vous invite parce que vous êtes de la famille ; on vous surveille parce que vous êtes vous.</p>
+        
+        <p>Vous êtes venu en squelette, peinture phosphorescente comprise. Halloween, c&#39;est votre soirée.</p>
+        
+    </div>
+
+    <div class="kit-block kit-block--secret">
+        <h4>Votre secret</h4>
+        <p>C&#39;est vous qui avez éteint les lumières à minuit cinq : vous aviez retiré le fusible de la tour pour faire une farce à la séance. Vous n&#39;aviez aucune idée de ce qui allait se passer, et depuis, vous avez peur qu&#39;on croie que la coupure faisait partie du meurtre.</p>
+    </div>
+
+    <div class="kit-block">
+        <h4>Ce que vous savez</h4>
+        <ul>
+            
+            <li>Vers 21 h 15, en guettant la tour pour préparer votre farce, vous avez vu le docteur Lestrade rentrer du jardin par la porte de la terrasse. Il retirait ses gants, et ils étaient pleins de terre.</li>
+            
+            <li>Vous savez que votre oncle avait fait venir son notaire pour le 2 novembre : il voulait « mettre de l&#39;ordre dans ses affaires ».</li>
+            
+            <li>Vous avez entendu Éléonore dire au téléphone : « Après-demain. Oui. Pour de bon. »</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Vos objectifs ce soir</h4>
+        <ul>
+            
+            <li>Avouer la farce du fusible — mais seulement quand vous aurez prouvé qu&#39;elle n&#39;a rien à voir avec la mort de votre oncle.</li>
+            
+            <li>Faire parler le docteur : ses gants terreux ne vous sortent pas de la tête.</li>
+            
+            <li>Ne pas pleurer devant Gaspard.</li>
+            
+        </ul>
+    </div>
+
+    <div class="kit-block">
+        <h4>Si l&#39;on vous accuse</h4>
+        <p>Oui, c&#39;est vous qui avez coupé la lumière. Mais la coupure a eu lieu à minuit cinq, APRÈS qu&#39;Aurélien a bu la coupe : ce n&#39;est pas dans le noir qu&#39;on l&#39;a tué. Demandez plutôt ce que le docteur faisait au jardin à 21 h.</p>
+    </div>
+
+    
+
+    <p class="kit-source">Ne montrez cette fiche à personne &middot; <a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com</a></p>
+</section>
+
+
+
+<section class="kit-sheet kit-sheet--gm">
+    <p class="kit-eyebrow">La dernière séance du manoir Ravenel</p>
+    <h3 class="kit-sheet-title">Feuille du maître du jeu</h3>
+    <p class="kit-warning">Cette page ne se distribue pas.</p>
+
+    <div class="kit-block">
+        <h4>La solution</h4>
+        
+        <p>Le coupable est le docteur Armand Lestrade.</p>
+        
+        <p>Il y a vingt ans, Lestrade a tué Mathilde Ravenel par erreur, avec une dose de digitaline dix fois trop forte, et signé « arrêt du cœur ». Aurélien a retrouvé l&#39;ordonnance au grenier et comptait le dénoncer à minuit, juste après le message de « Mathilde » récité par Irma : « Celui qui a signé mon dernier sommeil est parmi vous. »</p>
+        
+        <p>À 21 h, Lestrade a cueilli de l&#39;aconit (casque de Jupiter) dans la bordure sous la terrasse. À 23 h 40, profitant de la tour laissée ouverte par Irma et de son costume identique à celui de Gaspard, il a versé les feuilles hachées dans la coupe qu&#39;Aurélien devait boire seul à minuit. La coupure de minuit cinq est une farce sans lien avec le crime.</p>
+        
+    </div>
+
+    <div class="kit-block">
+        <h4>Les indices à semer</h4>
+        <ul>
+            
+            <li>Le fond de la coupe des esprits : des fragments de feuilles vertes découpées. Basile les identifie comme du casque de Jupiter s&#39;il les voit. À faire découvrir au deuxième acte.</li>
+            
+            <li>Les deux médecins de peste : Irma a vu celui de 23 h 40 avec une canne à pommeau d&#39;argent (seul Lestrade en a une), et Victoire était avec Gaspard à cette heure-là. Ensemble, elles innocentent Gaspard et désignent Lestrade.</li>
+            
+            <li>L&#39;ordonnance du grenier, signée « Dr A. Lestrade » : Éléonore la connaît. Elle est dans la tour, glissée dans le coffret de la planchette (à faire trouver au deuxième acte si personne n&#39;en parle). Elle éclaire le message de la séance.</li>
+            
+            <li>Le diagnostic trop rapide : Lestrade a dit « crise cardiaque » avant même de prendre le pouls. Éléonore l&#39;a remarqué.</li>
+            
+            <li>Fausses pistes utiles : la coupe préparée par Irma (qui est une fraude), le médecin de peste confondu avec Gaspard (qui a vendu la pendule), le renvoi de Basile (qui connaît l&#39;aconit), la malle d&#39;Éléonore (sur le point de fuir), le procès d&#39;Ophélie, la coupure de lumière d&#39;Oscar. Six mobiles ou comportements suspects, aucun meurtrier.</li>
+            
+        </ul>
+    </div>
+
+    
+    <div class="kit-block">
+        <h4>À 6 ou 7 joueurs</h4>
+        
+        <p>À 7 joueurs, retirez Ophélie. À 6 joueurs, retirez aussi Oscar. Aucun indice décisif ne dépend d&#39;eux.</p>
+        
+        <p>Sans Oscar : au deuxième acte, annoncez qu&#39;on a retrouvé le fusible de la tour posé sur le compteur, avec un mot griffonné « Bouh ! — O. » — Oscar, le neveu, est reparti avant minuit. La coupure devient une farce sans auteur présent. Ses gants terreux ne sont pas nécessaires : le témoignage de Basile et l&#39;aconit coupé suffisent.</p>
+        
+        <p>Sans Ophélie : la question de Lestrade sur la coupe est perdue, ce n&#39;est qu&#39;une confirmation. Si les joueurs tournent en rond sur Irma, faites découvrir son texte de séance dans son réticule.</p>
+        
+    </div>
+    
+
+    <div class="kit-block">
+        <h4>Chronologie de la soirée</h4>
+        <dl class="kit-timeline">
+            
+            <dt>20 h 00</dt>
+            <dd>Arrivée des invités masqués. Deux médecins de peste : Gaspard et le docteur Lestrade, qui porte une canne à pommeau d&#39;argent.</dd>
+            
+            <dt>21 h 00</dt>
+            <dd>Lestrade cueille l&#39;aconit dans la bordure sous la terrasse. Basile aperçoit un médecin de peste accroupi dans le noir.</dd>
+            
+            <dt>21 h 15</dt>
+            <dd>Lestrade rentre par la porte de la terrasse, les gants pleins de terre (vu par Oscar).</dd>
+            
+            <dt>21 h 30</dt>
+            <dd>Dîner. Aurélien annonce : « À minuit, les morts parleront. » Lestrade demande à Ophélie où est gardée la coupe.</dd>
+            
+            <dt>23 h 30</dt>
+            <dd>Irma prépare la tour et la coupe des esprits, puis s&#39;absente en laissant la porte ouverte.</dd>
+            
+            <dt>23 h 40</dt>
+            <dd>Lestrade verse l&#39;aconit dans la coupe. Irma le voit ressortir ; Victoire le voit traverser la galerie, pendant que Gaspard est avec elle dans l&#39;orangerie.</dd>
+            
+            <dt>00 h 00</dt>
+            <dd>Début de la séance. Aurélien boit seul la coupe des esprits. Irma commence le message de « Mathilde ».</dd>
+            
+            <dt>00 h 05</dt>
+            <dd>Coupure de lumière (la farce d&#39;Oscar). Aurélien est pris de spasmes dans le noir.</dd>
+            
+            <dt>00 h 10</dt>
+            <dd>Les lumières reviennent. Aurélien est mort, la tête sur le guéridon. Lestrade déclare aussitôt : « crise cardiaque ».</dd>
+            
+        </dl>
+    </div>
+
+    <p class="kit-source"><a href="https://www.your-scenario.com/scenario-murder-party">www.your-scenario.com/scenario-murder-party</a></p>
+</section>
+
+
+
+<section class="kit-outro">
+    <h2>Pas de maître du jeu sous la main ?</h2>
+    <p>La version en ligne s&#39;en passe : l&#39;IA joue tous les suspects, le coupable et les indices sont fixés d&#39;avance, et vous menez les interrogatoires vous-même — seul ou à deux. Une nouvelle affaire chaque jour, gratuite et sans inscription.</p>
+    <a href="/enquete" class="btn btn-hero" data-track-cta="play-online">Jouer une enquête en ligne</a>
+</section>
+
+    </div>
+
+    
+
+    
+    
+
+    <footer class="site-footer">
+        
+        
+        
+        <nav class="footer-links" aria-label="Liens du site">
+            
+            
+            
+            <a href="/enquete-policiere">Enquête policière</a>
+            <a href="/enigme-du-jour">L&#39;énigme du jour</a>
+            <a href="/scenario-murder-party">Scénario murder party</a>
+            
+            
+            <a href="/blog">Blog</a>
+        </nav>
+        <div class="footer-meta">
+            <a href="/terms">CGU</a>
+            <a href="/privacy">Confidentialité</a>
+            <span class="footer-copy">Your Scenario &copy; 2026</span>
+            <span class="footer-lang-switch" data-locale="fr">
+                
+                
+                
+                <button type="button" class="footer-lang-switch__btn" data-target-locale="fr" aria-current="true">FR</button>
+                
+                <span class="footer-lang-switch__sep">|</span>
+                
+                <button type="button" class="footer-lang-switch__btn" data-target-locale="en">EN</button>
+                
+                <span class="footer-lang-switch__sep">|</span>
+                
+                <button type="button" class="footer-lang-switch__btn" data-target-locale="es">ES</button>
+                
+            </span>
+        </div>
+    </footer>
+
+    <script>
+        window.__USER__ = null;
+        window.__STRIPE_PK__ = "pk_live_51THQGNEutHwyhvk8lvTbYojQCuAeAyHFIHvoxviGBxSfpP8n5lQ5q6nT6caIEdMAN79kA45DhRc7yzqUq8YozAbt00jNVpPQKt";
+        window.__LOCALE__ = "fr";
+        window.__SUPPORTED_LOCALES__ = ["fr","en","es"];
+        window.__CANONICAL_PATH__ = "/scenario-murder-party/kit";
+        window.__I18N__ = {"layout":{"footer":{"blog":"Blog","terms":"CGU","privacy":"Confidentialité","character_ai":"Character AI en français","chat_scenario":"Chat scénario","action_ou_verite":"Action ou Vérité","jeux_couple":"Jeux de couple","histoires_erotiques":"Histoires érotiques","enquete_policiere":"Enquête policière","enigme_du_jour":"L'énigme du jour","murder_party":"Scénario murder party","nav_aria":"Liens du site","switch_language_label":"Langue","language_french":"Français","language_english":"English","language_spanish":"Español"},"meta":{"site_name":"Your Scenario","default_description":"Fiction interactive en français : jeu de rôle textuel (RP) avec une IA. Chaque choix change l'histoire. Romance, fantasy, horreur, thriller, policier."}},"enquete":{"meta_title":"Enquête policière interactive — résolvez une affaire","meta_description":"Jeu d'enquête interactive : l'IA fixe le coupable et la logique des indices dès le départ et doit s'y tenir. Fiches suspects, indices, accusation — jouable gratuitement, sans inscription.","header_title":"Menez l'enquête","header_sub":"Un dossier caché fixe le coupable et les indices dès le départ — l'IA ne peut pas tricher.","promise":"Le coupable, les alibis et la logique des indices sont verrouillés avant votre premier chapitre. Le narrateur ne connaît pas la solution : il ne peut ni la divulguer, ni la réécrire quand vous approchez de la vérité.","daily_kicker":"L'affaire du jour","daily_stats":"{parties} détective(s) ont ouvert le dossier aujourd'hui · {resolues} l'ont résolu","daily_cta":"Ouvrir le dossier du jour","seed_cta":"Ouvrir le dossier","catalog_title":"Le catalogue des affaires","catalog_sub":"Des affaires fixes et vérifiées — le même dossier pour tous les détectives. Une nouvelle affaire rejoint le catalogue chaque jour.","catalog_stats":"{parties} détective(s) · {pct} % l'ont résolue","catalog_new":"Nouvelle affaire — soyez parmi les premiers détectives","catalog_daily_of":"Affaire du jour du {date}","badge_resolu":"Résolue ✓","badge_en_cours":"Enquête en cours","badge_echoue":"Coupable manqué","affaire_meta_title":"{titre} — enquête policière interactive","affaire_meta_description":"Menez l'enquête : {ambiance} Fiches suspects, indices, une seule accusation — jouable gratuitement, sans inscription.","affaire_kicker":"Une affaire du catalogue","affaire_suspects_title":"Les suspects","affaire_victime_title":"La victime","affaire_stats_title":"Les détectives sur l'affaire","affaire_play_cta":"Ouvrir ce dossier","affaire_back":"Toutes les affaires","footnote":"Jouable gratuitement, sans inscription. Une seule accusation par affaire : pesez vos preuves."},"banners":{"impersonate":{"prefix_prod":"Mode lecture seule","prefix_dev":"Mode impersonation","viewing_as":"— vous voyez le site en tant que","exit":"Quitter"},"sub_ending":{"reactivate":"Réactiver","close_aria":"Fermer","when_today":"aujourd'hui ({date})","when_tomorrow":"demain ({date})","when_days":"dans {days} jours (le {date})","text":"Ton abonnement {plan} se termine {when}. Réactive-le pour ne pas perdre l'accès."},"payment_issue":{"update":"Mettre à jour le paiement","text":"Le paiement de ton abonnement {plan} n'a pas pu être prélevé. Mets à jour ton moyen de paiement pour ne pas perdre l'accès."},"account":{"cancel_html":"Ton abonnement <strong>{plan}</strong> est résilié et prendra fin le <strong>{date}</strong>. Tu gardes accès à tes crédits jusque-là. Tu peux réactiver depuis le portail.","ended_html":"Ton abonnement a pris fin. Tu es repassé sur le plan gratuit. <a href=\"#\" onclick=\"showPricingModal();return false;\">Réabonne-toi</a> pour récupérer tes crédits mensuels.","payment_issue_html":"Problème de paiement sur ton abonnement. <a href=\"#\" onclick=\"openBillingPortal();return false;\">Mets à jour ton moyen de paiement</a> pour ne pas perdre l'accès."},"blocked":{"text":"Ce compte a été suspendu. Si vous pensez qu'il s'agit d'une erreur, contactez-nous."},"deletion":{"text":"Ce compte est en cours de suppression à votre demande. Pour l'annuler, contactez le support."}},"announcements":{"title":"Nouveautés","mark_all_read":"Tout marquer lu","close_aria":"Fermer","loading":"Chargement…","load_error":"Erreur de chargement.","empty":"Aucune nouveauté pour le moment.","just_now":"à l'instant","ago_min":"il y a {n} min","ago_h":"il y a {n} h","ago_day":"il y a {n} j","ago_week":"il y a {n} sem"},"header":{"nav":{"greeting":"Bonjour ","home":"Accueil","stories":"Scénarios","enquete":"Enquête","catalog":"Catalogue","characters":"Personnages","matches":"Rencontres","characters_short":"Galerie","matches_unread_aria":"{count} propositions en attente","support":"Support","support_unread_aria":"{count} non lus","announcements_label":"Nouveautés","announcements_unread_aria":"{count} nouveautés non lues","logout":"Déconnexion","full_site":"Découvrir tout Your Scenario","full_site_confirm":"Your Scenario propose aussi des histoires et des personnages pour adultes. Afficher tout le site ?","full_site_ok":"Afficher tout le site","full_site_cancel":"Rester sur les enquêtes","admin":"Admin","login":"Se connecter","menu":"Menu","menu_open_aria":"Ouvrir la navigation","menu_close_aria":"Fermer la navigation","theme_toggle_title":"Changer le thème","theme_toggle_aria":"Changer le thème clair/sombre"},"pages":{"tagline_default":"Vos histoires prennent vie, un choix à la fois","tagline_match":"Vos scénarios à deux prennent vie, un profil à la fois","title_chat":"Vos personnages","title_gallery":"Les Personnages","sub_gallery":"Explorez les personnages disponibles pour vos discussions ou pour enrichir vos scénarios","title_catalog":"Le Catalogue","sub_catalog":"Des scénarios prêts à jouer, créés par la communauté — choisis, donne ton prénom, et lance-toi","title_app_new":"Nouveau Scénario","title_app":"Vos Scénarios","title_match":"Vos Rencontres"}},"account":{"page_title":"Mon compte","profile":{"section_title":"Profil","display_name_label":"Nom d'affichage","display_name_save":"Enregistrer","login_id_label":"Identifiant de connexion"},"subscription":{"section_title":"Abonnement","current_plan_label":"Plan actuel","usage_label":"Utilisation ce mois","usage_loading":"Chargement...","usage_value":"{used} / {limit} crédits","usage_value_unlimited":"{used} crédits (illimité)","next_reset_label":"Prochain renouvellement","next_rollover_label":"Prochain rollover crédits","change_plan":"Changer de plan","manage":"Gérer mon abonnement"},"api_keys":{"section_title":"Clés API","section_hint_html":"Créez des clés pour utiliser l'API programmatique (<code>POST /api/v1/scenarios</code>).","key_name_placeholder":"Nom de la clé (optionnel)","create_key":"Créer une clé","key_created_intro_html":"<strong>Clé créée :</strong> copiez-la maintenant, elle ne sera plus affichée.","copy":"Copier","empty":"Aucune clé API","load_error":"Erreur de chargement","delete":"Supprimer","default_name":"Clé API","delete_confirm":"Supprimer cette clé API ?"},"preferences":{"section_title":"Préférences","language_section_title":"Langue de l'interface","language_section_help":"Détermine la langue du site, des chapitres générés et des emails.","language_save":"Enregistrer"},"danger":{"section_title":"Supprimer mon compte","description":"La suppression efface définitivement votre compte et tous vos contenus (scénarios, personnages, conversations). Votre accès est suspendu immédiatement, puis tout est effacé sous {days} jours. Seules les factures requises par la loi sont conservées.","subscription_blocker":"Vous avez un abonnement actif. Résiliez-le d'abord depuis « Gérer mon abonnement » : après suppression de votre compte, vous ne pourriez plus y accéder pour l'arrêter.","delete_button":"Supprimer mon compte","modal_title":"Supprimer définitivement votre compte ?","modal_warning":"Cette action est irréversible passé le délai de grâce. Vos scénarios, personnages et conversations seront effacés, et tout abonnement en cours sera résilié à la fin de la période déjà payée.","password_label":"Confirmez avec votre mot de passe","confirm_label":"Pour confirmer, tapez {word}","confirm_word":"SUPPRIMER","cancel_button":"Annuler","confirm_button":"Supprimer définitivement","already_scheduled":"Une suppression est déjà programmée pour ce compte.","password_required":"Veuillez saisir votre mot de passe pour confirmer.","password_wrong":"Mot de passe incorrect."}},"billing":{"plan_free_name":"Gratuit","credits_modal":{"aria":"Détails de vos crédits","title":"Vos crédits","close":"Fermer","plan_prefix":"Plan {name}","usage_unlimited":"{n} crédits utilisés","usage_limited":"{used} / {limit} crédits ce mois","free_remaining_one_html":"<strong>1</strong> chapitre solo offert aujourd'hui","free_remaining_many_html":"<strong>{n}</strong> chapitres solo offerts aujourd'hui","free_reset_detail":"reset à minuit (heure de Paris)","free_exhausted":"Plus de chapitres solo offerts","free_exhausted_detail":"reviens demain pour en récupérer","cta_see_paid_plans":"Voir les plans payants","cancel_title":"Abonnement résilié","cancel_body":"Tes crédits ne se renouvelleront plus. Ton accès se termine le {date}.","cancel_body_annual":"Ton abonnement ne sera pas reconduit. Tes crédits continuent de se recharger chaque mois jusqu'au {date}, où ton accès se termine.","cta_resume":"Reprendre l'abonnement","cta_see_other_plans":"Voir les autres plans","past_due_title":"Paiement échoué","past_due_body":"Mets à jour ton moyen de paiement pour ne pas perdre l'accès.","cta_pay":"Régler le paiement","next_rollover_label":"Prochain rollover crédits","next_renewal_label":"Renouvellement","cta_change_plan":"Changer de plan","cta_manage_subscription":"Gérer mon abonnement"},"reset_date":{"today":"aujourd'hui","tomorrow":"demain","in_days":"dans {n} jours","in_months":"dans {n} mois","date_at_time":"{date} à {time}"},"free_solos_badge":{"remaining_one":"{count} chapitre solo offert aujourd'hui","remaining_many":"{count} chapitres solo offerts aujourd'hui","exhausted":"Revenez demain pour plus de chapitres solo offerts","title_reset":"Reset à minuit (heure de Paris)"},"quota_badge":{"credits":"crédits"}},"emails":{"verify":{"subject":"Vérifiez votre adresse email","body":"Merci de vous être inscrit ! Cliquez sur le bouton ci-dessous pour vérifier votre adresse email :","cta":"Vérifier mon email","footer":"Ce lien expire dans 24 heures. Si vous n'avez pas créé de compte, ignorez cet email."},"reset":{"subject":"Réinitialisez votre mot de passe","body":"Vous avez demandé à réinitialiser votre mot de passe. Cliquez sur le bouton ci-dessous :","cta":"Réinitialiser mon mot de passe","footer":"Ce lien expire dans 1 heure. Si vous n'avez pas fait cette demande, ignorez cet email."},"credit_grant":{"subject_one":"1 crédit offert sur votre compte Your Scenario","subject_many":"{n} crédits offerts sur votre compte Your Scenario","body_one":"Bonne nouvelle ! <strong>1 crédit offert</strong> sur votre compte Your Scenario pour vous récompenser de votre fidélité. Profitez-en pour continuer vos aventures.","body_many":"Bonne nouvelle ! <strong>{n} crédits offerts</strong> sur votre compte Your Scenario pour vous récompenser de votre fidélité. Profitez-en pour continuer vos aventures.","cta":"Continuer mes scénarios","footer":"Ces crédits sont disponibles immédiatement et s'ajoutent à votre solde courant."},"cancellation_guide":{"subject":"Comment gérer votre abonnement Your Scenario","body_intro":"Vous souhaitez gérer ou résilier votre abonnement <strong>{plan}</strong> ? Voici comment faire :","step1":"Connectez-vous à votre compte sur Your Scenario","step2_html":"Rendez-vous sur la page <strong>Mon compte</strong>","step3_html":"Cliquez sur <strong>Gérer mon abonnement</strong> pour accéder au portail Stripe","step4":"Depuis le portail, vous pouvez annuler ou modifier votre plan","cta":"Accéder à mon compte","footer":"Après résiliation, votre abonnement reste actif jusqu'à la fin de la période en cours. Si vous avez des questions, répondez simplement à cet email."},"support_reply":{"subject":"Réponse à votre message — Your Scenario","body_intro":"Vous avez une réponse de l'équipe support :","body_outro":"Cliquez ci-dessous pour répondre directement sur le site — toute la suite de la conversation se déroulera in-app.","cta":"Répondre sur le site","footer":"Vous pouvez répondre à tout moment depuis votre compte. Ce message vous est envoyé une fois pour vous indiquer le fil ; les suivants seront consultables directement sur le site."},"account_deletion":{"subject":"Votre compte Your Scenario a été supprimé","body_html":"Nous vous confirmons que votre compte Your Scenario ainsi que <strong>l'ensemble des données qui y étaient associées</strong> (scénarios, personnages, conversations, clés API, historique) ont été <strong>définitivement supprimés</strong> à votre demande.<br><br>Aucune donnée résiduelle ne subsiste sur nos serveurs. Nous sommes désolés de vous voir partir et vous remercions pour le temps passé avec nous.","cta":"Visiter Your Scenario","footer":"Si cette suppression n'est pas de votre fait, contactez-nous immédiatement en répondant à cet email."},"account_deletion_scheduled":{"subject":"Votre demande de suppression de compte Your Scenario","body_html":"Nous avons bien enregistré votre demande de suppression de compte. Votre compte Your Scenario et <strong>l'ensemble de vos contenus</strong> (scénarios, personnages, conversations, historique) seront <strong>définitivement effacés sous {days} jours</strong>. Votre accès est suspendu dès maintenant.<br><br>Seules les données que la loi nous impose de conserver (factures et informations de paiement, au titre de nos obligations comptables et fiscales) seront conservées pour la durée légale requise, puis supprimées.<br><br>Si vous avez agi par erreur ou changez d'avis, contactez-nous <strong>avant la fin de ce délai</strong> pour annuler la suppression. Passé ce délai, l'effacement est irréversible.","cta":"Visiter Your Scenario","footer":"Si cette demande n'est pas de votre fait, contactez-nous immédiatement en répondant à cet email."},"account_deletion_cancelled":{"subject":"Suppression de compte annulée — Your Scenario","body_html":"Bonne nouvelle : votre demande de suppression de compte a été <strong>annulée</strong>. Votre compte Your Scenario et vos contenus sont conservés, et vous pouvez de nouveau vous connecter normalement.<br><br>Si vous n'êtes pas à l'origine de cette annulation, contactez-nous immédiatement.","cta":"Accéder à mon compte","footer":"À bientôt sur Your Scenario."},"tpl":{"greeting":"Bonjour","tagline":"Vos désirs prennent vie, un choix à la fois","tagline_enquete":"Vos enquêtes prennent vie, un indice à la fois","brand_footer":"Your Scenario — Fiction interactive"},"comp_grant":{"subject":"Votre compte passe en {plan} pour {period} — offert","body":"En guise de geste commercial, nous avons surclassé votre compte en <strong>{plan}</strong> pour {period}, sans frais. Profitez-en pour explorer vos scénarios sans compter.","cta":"Continuer mes scénarios","footer":"Votre abonnement habituel reprend automatiquement à la fin de cette période offerte.","period_month":"un mois","period_days":"{days} jours"},"welcome_paid_enquete":{"subject":"Votre abonnement est actif : 3 façons de mener l'enquête","intro":"Merci de nous rejoindre — votre abonnement est actif. Voici trois façons de mener l'enquête :","daily_title":"L'affaire du jour","daily_body":"une nouvelle enquête chaque jour, la même pour tous les détectives.","daily_cta":"Ouvrir l'affaire du jour","catalog_title":"Le catalogue","catalog_body":"des affaires vérifiées, à résoudre à votre rythme.","catalog_cta":"Choisir une affaire","custom_title":"Sur mesure","custom_body":"décrivez une ambiance, une affaire est écrite rien que pour vous.","custom_cta":"Créer mon affaire","button":"Mener l'enquête"},"welcome_paid":{"subject":"Votre abonnement est actif : 4 façons d'en profiter","intro":"Merci de nous rejoindre — votre abonnement est actif. Voici les quatre façons d'en profiter :","solo_title":"Solo","solo_body":"vos propres histoires interactives, à votre rythme, sans dépendre de personne.","solo_cta":"Commencer un solo","duo_title":"Duo","duo_body":"écrivez une histoire à deux avec quelqu'un que vous invitez par un simple lien.","duo_cta":"Créer un duo","match_title":"Rencontres","match_body":"pas de partenaire sous la main ? On vous met en relation pour un duo.","match_cta":"Trouver un partenaire","chat_title":"Chat","chat_body":"un tête-à-tête libre avec le personnage de votre choix.","chat_cta":"Ouvrir le chat","button":"Ouvrir Your Scenario","unsubscribe":"Se désabonner"}},"unsubscribe":{"title":"Désabonnement confirmé","body":"Vous ne recevrez plus d'emails de conseils et de nouveautés de notre part. Les emails liés à votre compte (sécurité, facturation) continuent normalement.","invalid":"Ce lien de désabonnement est invalide.","confirm_prompt":"Souhaitez-vous vous désabonner de nos emails de conseils et de nouveautés ? Les emails liés à votre compte (sécurité, facturation) continuent normalement.","confirm_button":"Me désabonner","back":"Retour à Your Scenario"},"legal":{"title_terms":"CGU","title_privacy":"Confidentialité"},"genres":{"fantasy":"Fantasy","science-fiction":"Sci-Fi","horreur":"Horreur","enquete policiere":"Policier","aventure historique":"Historique","romance":"Romance","post-apocalyptique":"Post-Apo","pirates et ocean":"Pirates","erotique et pornographique, scenes explicites et detaillees":"Érotique","thriller psychologique":"Thriller","survie en milieu hostile":"Survie","espionnage et intrigues internationales":"Espionnage"},"seo":{"genre":{"explore_cta":"Explorer le genre","tropes_title":"Les sous-styles du genre","tropes_subtitle":"Autant de points de départ — l'IA s'adapte à celui que vous choisissez.","solo_eyebrow":"Mode Solo","solo_headline":"Exemples de premiers chapitres.","solo_subtitle":"L'IA écrit à la première personne, en tenant compte de vos choix précédents.","duo_eyebrow":"Mode Duo","duo_headline":"Vivez ce genre à deux.","duo_subtitle":"Deux protagonistes, deux joueurs. Chacun choisit son tour ; le texte s'écrit en conséquence. Voici comment un enchaînement typique se déroule.","duo_pending":"À {name} de jouer…","characters_title":"Personnages pour ce genre","characters_cta":"Voir tous les personnages","faq_title":"Questions fréquentes","all_genres_title":"Tous les genres","all_genres_subtitle":"Your Scenario couvre douze univers. Chacun avec ses codes, son atmosphère, ses archétypes.","final_cta_title":"Prêt à écrire votre scénario ?","final_cta_sub":"Commencez gratuitement. Aucune carte bancaire requise."}},"intensity":{"summary_title":"Comment le raconter ?","_erotic":{"axis1":{"label":"Dynamique","options":["Tendre","Équilibré","Dominant"]},"axis2":{"label":"Registre","options":["Sensuel","Explicite","Cru"]}},"_romance":{"axis1":{"label":"Émotion","options":["Légère","Intense","Déchirante"]},"axis2":{"label":"Tension","options":["Complicité","Palpable","Rupture"]}},"_fantasy":{"axis1":{"label":"Enjeux","options":["Découverte","Péril","Vie ou mort"]},"axis2":{"label":"Ambiance","options":["Merveilleux","Mystérieux","Sombre"]},"axis3":{"label":"Cadre","options":["Rationnel","Ambigu","Surnaturel"]}},"_dark":{"axis1":{"label":"Tension","options":["Calme","Pression","Critique"]},"axis2":{"label":"Ton","options":["Réaliste","Oppressant","Viscéral"]},"axis3":{"label":"Cadre","options":["Rationnel","Ambigu","Surnaturel"]}},"_default":{"axis1":{"label":"Tension","options":["Calme","Pression","Critique"]},"axis2":{"label":"Ton","options":["Réaliste","Tendu","Viscéral"]},"axis3":{"label":"Cadre","options":["Rationnel","Ambigu","Surnaturel"]}}},"shared":{"suggestions":{"launch":"Lancer","see_more":"Voir plus","see_less":"Voir moins"},"errors":{"server":"Erreur serveur","internal":"Erreur interne du serveur","network":"Erreur réseau","generic":"Erreur","signin":"Erreur de connexion","signup":"Erreur d'inscription","email_required":"Veuillez entrer votre email","email_invalid":"Adresse email invalide (format: exemple@domaine.com)","display_name_empty":"Le nom d'affichage ne peut pas être vide","not_authenticated":"Non connecté","auth_required":"Authentification requise","forbidden":"Accès interdit","invalid_locale":"Locale invalide","impersonation_readonly":"Mode lecture seule — vous êtes en impersonation","user_not_found":"Utilisateur introuvable","character_not_found":"Personnage introuvable","story_not_found":"Scénario introuvable","chapter_not_found":"Chapitre introuvable","duo_not_found":"Scénario duo introuvable","conversation_not_found":"Conversation introuvable","chat_not_found":"Chat introuvable","profile_not_found":"Profil introuvable","proposal_not_found":"Proposition introuvable","invalid_plan":"Plan invalide","invalid_interval":"Intervalle invalide","plan_not_configured":"Plan non configuré dans Stripe","brief_missing":"Brief manquant","context_missing":"Contexte manquant","context_required":"Le champ \"context\" est requis (minimum 10 caractères)","message_too_long":"Message trop long (5000 caractères max)","message_empty":"Message vide","no_paid_subscription":"Utilisateur sans abonnement payant","anon_visitor_not_found":"Visiteur introuvable","llm_parse_failed":"Erreur de parsing de la réponse LLM","lro_admin_only_ai":"Édition admin réservée aux profils IA","lro_admin_delete_only_ai":"Suppression admin réservée aux protagonistes IA","invalid_player":"Joueur invalide","invalid_source":"Source invalide","invalid_id":"id invalide","invalid_axis":"axis invalide","invalid_ai_schedule":"aiSchedule invalide","invalid_boolean":"Valeur booléenne requise","invalid_text":"Valeur texte requise","constraint_not_found":"Contrainte introuvable","constraint_not_found_or_empty":"Contrainte introuvable ou aucun champ à modifier","constraint_key_exists":"Une contrainte avec cette clé existe déjà sur cet axe","draft_not_found":"Brouillon introuvable","draft_already_processed":"Brouillon déjà traité","draft_already_processed_tx":"Brouillon déjà traité (transaction)","persona_name_taken":"Ce display_name est déjà pris par un autre persona IA. Renomme-le avant d'approuver le brouillon.","delete_admin_blocked":"Impossible de supprimer le compte administrateur","guided_conv_not_found":"Conversation guidée introuvable pour ce scénario","send_failed":"Impossible de s'envoyer","genre_not_found":"Genre introuvable","paid_subscription_required":"Réservé aux abonnés payants","pro_subscription_required_for_duo":"Un abonnement Pro ou supérieur est requis pour créer un duo","scenario_generation_failed":"Génération du scénario échouée — réessayez dans un instant.","proposal_already_decided":"Proposition déjà décidée","chapter1_generation_failed":"Échec de génération du chapitre 1","only_creator_can_convert":"Seul le créateur peut convertir ce duo","story_already_in_progress":"Cette histoire est déjà en cours avec un autre joueur.","invalid_chapter_number":"Numéro de chapitre invalide","invalid_reaction":"Réaction invalide","no_fields_to_update":"Aucun champ à mettre à jour","generation_failed":"Échec de génération","proposals_generation_failed":"Impossible de générer les propositions. Réessayez.","category_not_found":"Catégorie introuvable","genre_tags_must_be_array":"genre_tags doit être un tableau","feature_disabled":"Fonctionnalité désactivée","support_paid_only":"Le support est réservé aux abonnés payants","mood_param_required":"Paramètre mood requis","avatar_not_found":"Avatar introuvable","other_player_joined":"L'autre joueur a déjà rejoint, conversion impossible","cannot_impersonate_self":"Impossible de s'impersonner soi-même","invalid_genre_tags":"Tags invalides: {invalid}. Tags autorisés: {allowed}","upload_unsupported_format":"Format non supporté","upload_too_large":"Fichier trop volumineux"},"time":{"just_now":"à l'instant","minutes_ago":"il y a {n} min","hours_ago":"il y a {n} h"},"success":{"reset_link_sent":"Si un compte existe avec cet email, un lien de réinitialisation a été envoyé.","display_name_updated":"Nom d'affichage mis à jour","plan_updated":"Tu es maintenant sur le plan {plan}."},"confirm_downgrade":{"title":"Changer de plan ?","message":"Tu vas passer de {from} à {to}. Le changement est immédiat et la période déjà payée n'est pas remboursée.","confirm":"Changer de plan","cancel":"Annuler"},"verify_email":{"success":"Votre adresse email a été vérifiée avec succès !","expired":"Ce lien de vérification a expiré. Connectez-vous et renvoyez un email de vérification.","invalid":"Lien de vérification invalide.","banner_title":"Vérifiez votre adresse email","banner_desc_before":"Un email a été envoyé à ","banner_desc_after":". Cliquez sur le lien dans le mail pour activer votre compte.","banner_spam":"Vous ne le trouvez pas ? Vérifiez votre dossier spam.","banner_resend":"Renvoyer l'email"},"upsell":{"hook_story_captivating":"L'histoire devient captivante…","anon_signup_text":"Inscrivez-vous pour continuer cette aventure.","anon_signup_cta":"Inscrivez-vous pour continuer","anon_signup_reassurance":"Votre progression sera sauvegardée automatiquement.","dossier_hook":"Vous tenez {etablis} indice(s) sur {total}.","dossier_text":"Le coupable est encore là. Créez un compte gratuit : cette enquête vous est offerte jusqu'au verdict.","dossier_cta":"Créer un compte et poursuivre l'enquête","dossier_reassurance":"Votre dossier — indices établis, fiches suspects, aveux obtenus — est transféré tel quel sur votre compte.","dossier_free_text":"Pour mener cette enquête jusqu'au verdict, passez à Starter : environ {chapitres} chapitres d'enquête par mois, de quoi boucler {affaires} affaires.","dossier_starter_cta":"Continuer l'enquête — Starter {prix}/mois","dossier_all_plans":"Voir tous les plans","free_plans_text":"Choisissez un plan pour continuer.","plans_cta":"Voir les plans pour continuer","credits_exhausted_hook":"Vous avez utilisé tous vos crédits pour ce mois-ci.","upgrade_or_wait":"Passez au plan supérieur ou attendez le {date} pour continuer.","upgrade_to_continue":"Passez au plan supérieur pour continuer.","free_solos_many":"Ou utilisez l'un des {n} chapitres scénario solo offerts qu'il vous reste aujourd'hui.","free_solos_one":"Ou utilisez le dernier chapitre scénario solo offert qu'il vous reste aujourd'hui.","free_solos_none":"Ou revenez demain pour plus de chapitres scénario solo offerts.","chapter_cap_hook":"Ce scénario vous a emporté sur {cap} chapitres…","chapter_cap_text":"Vous avez atteint la limite gratuite de {cap} chapitres pour ce scénario. Abonnez-vous pour le poursuivre sans limite."}},"pricing":{"modal_aria":"Choisir un plan","loader_text":"Connexion à Stripe…","title":"Choisir un plan","subtitle":"Débloquez des histoires plus longues et plus immersives","interval_aria":"Période de facturation","interval_annual":"Annuel","interval_annual_save":"2 mois offerts","interval_monthly":"Mensuel","social_proof_default":"+200 lecteurs nous ont rejoint ce mois-ci","trust_ssl":"Paiement sécurisé SSL","trust_pci":"Certifié PCI DSS","trust_cancel":"Annulez à tout moment","trust_text_html":"Vos données bancaires ne transitent jamais par nos serveurs.<br>Paiement traité par <strong>Stripe</strong>, leader mondial du paiement en ligne.","manage_subscription":"Gérer mon abonnement","close":"Fermer","grid":{"load_error":"Impossible de charger les tarifs pour le moment. Réessayez dans quelques instants.","per_month_short":"/mois","billed_monthly":"Facturé mensuellement","billed_annually":"Facturé {amount}{symbol}/an","credits_per_month":"{credits} crédits/mois","credits_unlimited":"Crédits illimités","approx_solo":"~{n} chapitres solo","approx_duo":"~{n} chapitres duo","approx_chat":"~{n} discussions","legacy_badge":"Tarif historique","legacy_warn":"Changer fera perdre ton tarif historique","popular_badge":"Populaire","current_label":"Plan actuel","cta_recommended":"Choisir ce plan","cta_default":"Sélectionner","benefits":{"starter":["Histoires sauvegardées","Accès à tous les genres","Rejoindre des scénarios duo"],"pro":["Chat avec personnages","Créer et rejoindre des scénarios duo","Support prioritaire"],"unlimited":["Créer des scénarios duo illimités","Accès anticipé aux nouveautés","Tout le contenu débloqué","Expérience premium complète"],"maxxx":["Le maximum de crédits","Mode Aventure en avant-première","Pour les plus grands appétits","Tout débloqué, sans compromis","Support prioritaire"]}}},"match":{"online_badge":{"online_title":"Connecté·e dans les 3 dernières minutes","online_label":"En ligne","away_title":"Dernière activité détectée","away_label":"Vu en ligne {when}"},"empty":{"title":"Trouve un partenaire pour un scénario à deux","lede":"Crée un profil anonyme et le système te trouve un partenaire compatible parmi les autres utilisateurs connectés. Quand vous acceptez tous les deux, un scénario duo démarre, construit sur vos deux profils. Vos identités restent privées.","cta_first":"Créer mon premier profil","preview_private":"Identités privées, consentement mutuel","preview_profile":"Profil anonyme","preview_compatibility":"Compatibilité trouvée","preview_pitch_title":"Une histoire pensée pour vous deux","preview_pitch_body":"Le système assemble vos envies et vos limites pour proposer un scénario commun.","step1_title":"Crée ton profil","step1_body":"Une conversation guidée. Tu parles de tes fantasmes, de ce que tu cherches chez l'autre, et de tes limites. Pas de checklist à cocher : tu écris dans tes mots.","step2_title":"Le système cherche","step2_body":"Quand tu es prêt·e, ton profil rejoint le pool. Le matchmaking n'opère que sur des paires connectées en même temps. Pas d'email, pas d'attente d'inconnu : c'est l'instant qui déclenche.","step3_title":"Match & jeu","step3_body":"Quand un partenaire compatible est trouvé, vous recevez tous les deux le pitch d'un scénario duo construit sur vos deux profils. Tu acceptes ou tu passes. Si vous acceptez tous les deux, le duo démarre.","anon_title":"Anonyme par défaut","anon_body":"Ton pseudonyme et l'image que tu choisis sont les seules choses qu'un partenaire matche peut voir. Pas d'email, pas de nom réel, pas de profil public. Tu peux mettre ton profil en pause ou le supprimer à tout moment, et tu peux en avoir jusqu'à {max} différents en parallèle.","cta_block_title":"Prêt·e à créer ton premier profil ?","cta_block_body":"La création prend quelques minutes via le chat guidé. Tu pourras tout éditer ou supprimer ensuite."},"list":{"tab_profiles":"Profils","tab_proposals":"Propositions","header_title":"Tes profils pour trouver un scénario duo","header_intro":"Anonymes. Tu peux en avoir jusqu'à {max}. Crée un profil et rends-le disponible — le système te trouvera un partenaire.","new_profile":"+ Nouveau profil","status_available":"Disponible","status_paused":"En pause","dt_offer":"Ce que tu joues","dt_want":"Ce que tu cherches","dt_avoid":"Ce que tu ne veux jamais","edit":"Modifier","delete":"Supprimer","carousel_prev":"Profil précédent","carousel_next":"Profil suivant","carousel_indicator":"Profil","searching_title":"Recherche en cours","searching_with_online_one":"Le système cherche un partenaire compatible parmi <strong>{n}</strong> profil en ligne maintenant.","searching_with_online_many":"Le système cherche un partenaire compatible parmi <strong>{n}</strong> profils en ligne maintenant.","searching_without_online":"Le système cherche un partenaire compatible.","searching_tail":"Tu peux continuer à utiliser le site — une notification apparaîtra dès qu'un match est trouvé, même sur une autre page.","no_proposals_title":"Aucune proposition pour le moment","no_proposals_body_html":"Active au moins un profil dans l'onglet <em>Profils</em> pour que le système commence à te chercher un partenaire.","started_title":"Scénarios démarrés","started_sub":"Un duo vient d'être créé à partir d'un de tes matches. Ouvre-le pour commencer à jouer.","with_partner":"Avec {name}","for_your_profile":"Pour ton profil","completed_in_progress_one":"Scénario en cours — {n} tour joué.","completed_in_progress_many":"Scénario en cours — {n} tours joués.","completed_both_accepted":"Match accepté des deux côtés — le scénario vous attend.","resume":"Reprendre","open_story":"Ouvrir le scénario","waiting_proposals_title":"Propositions en attente","upsell_hook_one":"Une proposition t'attend…","upsell_hook_many":"{n} propositions t'attendent…","upsell_free":"Un tour de scénario à deux coûte {cost} crédits. Choisis un plan pour découvrir {what} et démarrer l'aventure.","upsell_reset":"Plus assez de crédits ce mois-ci pour un scénario à deux ({cost} crédits par tour). Passe au plan supérieur ou attends le {when}.","upsell_paid":"Plus assez de crédits pour un scénario à deux ({cost} crédits par tour). Passe au plan supérieur pour continuer.","upsell_one_match":"cette rencontre","upsell_many_matches":"ces rencontres","see_plans":"Voir les plans","waiting_proposals_sub":"Un partenaire a été trouvé pour l'un de tes profils. Lis le pitch puis accepte ou passe.","partner_accepted_tag":"{name} a accepté. À toi de jouer.","partner_waiting_tag":"En attente de la réponse de {name}.","pitch_label":"Début du scénario","see_more_respond":"Voir plus et répondre","reject":"Rejeter","skip_confirm_title":"Rejeter la proposition ?","skip_confirm_msg":"Tu ne pourras plus matcher avec {name} sur ce profil.","skip_fallback_name":"cette proposition","skip_failed":"Action impossible.","delete_confirm_title":"Supprimer ce profil ?","delete_confirm_msg":"Le profil {name} sera supprimé définitivement, ainsi que tous les matchs en cours dessus.","delete_confirm_label":"Supprimer","delete_failed":"Suppression impossible."},"new":{"back":"← Retour","page_title":"Nouveau profil de rencontre","restart_title":"Recommencer la conversation IA","restart_label":"↻ Recommencer le chat","mode_intro":"Choisis comment tu veux créer ton profil. Les deux modes mènent au même résultat ; tu pourras tout éditer avant la sauvegarde.","mode_manual_title":"Mode manuel","mode_manual_desc":"Remplis toi-même les champs : qui tu joues, ce que tu cherches, tes limites. Rapide si tu sais déjà ce que tu veux.","mode_guided_title":"Mode guidé IA","mode_guided_desc":"Une conversation te pose les bonnes questions et construit ton profil au fur et à mesure. Idéal si tu découvres.","label_display_name":"Prénom du personnage","placeholder_display_name":"Ex : Julie, Marc, etc.","label_offer":"Ce que tu joues","hint_chars_max":"({n} caractères max)","placeholder_offer":"Décris qui tu joues : âge approximatif, dynamique (dom/sub/switch/vanille), ce que tu aimes faire.","label_want":"Ce que tu cherches","placeholder_want":"Décris ton partenaire idéal : genre, âge, dynamique recherchée, ambiance.","label_avoid":"Ce que tu ne veux jamais","placeholder_avoid":"Liste tes hard limits : pratiques, situations, dynamiques que tu refuses.","label_situation":"Idée de situation","hint_situation":"(optionnel, {n} caractères max — sera combinée à celle du partenaire)","placeholder_situation":"Lieu, ambiance, accroche pour le scénario duo.","label_avatar":"Photo du personnage","optional":"(optionnel)","choose_image":"Choisir une image","remove":"Retirer","image_hint":"JPG, PNG ou WebP · 2 Mo max","save_profile":"Sauvegarder le profil","change_mode":"Changer de mode","guided_input_placeholder":"Ta réponse...","send":"Envoyer","first_user_message":"Salut, aide-moi à créer mon profil de rencontre.","save_error":"Erreur lors de la sauvegarde.","restart_confirm_title":"Recommencer la conversation ?","restart_confirm_message":"Tu perdras tout ce qui a été saisi dans le chat actuel.","restart_confirm_ok":"Recommencer"},"edit":{"back":"← Retour","title":"Modifier ton profil","change_image":"Changer l'image","remove_image":"Retirer","save":"Enregistrer","cancel":"Annuler","avatar_remove_title":"Retirer l'image ?","avatar_remove_message":"L'avatar du profil sera supprimé. Tu pourras en remettre un plus tard.","avatar_remove_ok":"Retirer"},"proposal":{"page_title":"Proposition de scénario","back":"← Retour aux Rencontres","for_your_profile":"Pour ton profil","pitch_title":"Pitch du scénario","partner_profile_title":"Le profil de {name}","partner_offer":"Ce qu'il/elle joue","partner_want":"Ce qu'il/elle cherche","partner_avoid":"Ce qu'il/elle ne veut jamais","completed_in_progress_one":"Scénario en cours — {n} tour joué.","completed_in_progress_many":"Scénario en cours — {n} tours joués.","completed_ready":"Vous avez accepté tous les deux. Le scénario est prêt.","completed_generating":"Le scénario est en cours de génération. Cette page rafraîchira automatiquement.","partner_accepted_html":"<strong>{name}</strong> a déjà accepté. Si tu acceptes maintenant, le scénario démarre immédiatement.","self_accepted_html":"Tu as accepté. En attente de la réponse de <strong>{name}</strong>.","resume":"Reprendre","open_story":"Ouvrir le scénario","generating_short":"Le scénario est en cours de génération — un instant.","accept":"Accepter","skip":"Passer","self_accepted_long_html":"Tu as accepté cette proposition. Cette page rafraîchira automatiquement quand <strong>{name}</strong> aura répondu.","anonymity_html":"Tout est anonyme : <strong>{name}</strong> est le pseudonyme choisi par ton partenaire. Aucune info personnelle (vrai nom, email, autre profil sur le site) ne t'est communiquée."},"pitch_page":{"title":"Trouve un partenaire pour un scénario à deux","lede":"Crée un profil anonyme — ce que tu joues, ce que tu cherches, ce que tu refuses — et le système te trouve un partenaire compatible parmi les autres abonnés. Le scénario démarre quand vous acceptez tous les deux. Vos identités restent privées.","step1_title":"Crée ton profil","step1_body":"Une conversation guidée. Tu décris le personnage que tu veux jouer, le partenaire que tu cherches, et tes limites. Trois textes courts — pas de checklist à cocher.","step2_title":"Rejoins le pool","step2_body":"Ton profil reste invisible tant que tu ne l'actives pas. Quand tu es prêt·e, un clic et le système cherche en silence.","step3_title":"Joue","step3_body":"Quand un match arrive, tu reçois le pitch d'un scénario proposé par l'IA. Tu acceptes ou tu passes. Si vous acceptez tous les deux, le duo démarre.","anon_title":"Anonyme par défaut","anon_body":"Ton pseudonyme et l'image que tu choisis sont les seules choses qu'un partenaire matche peut voir. Pas d'email, pas de nom réel, pas de profil public. Tu peux retirer ton profil du pool ou le supprimer à tout moment.","cta_title":"Réservé aux abonnés payants","cta_body":"Disponible avec les plans Starter, Pro et Max. Le matchmaking ne consomme pas de crédits supplémentaires — le scénario utilise les crédits de votre plan.","cta_btn":"Choisir un plan"}},"presence":{"unread_aria":"{n} nouveautés non lues","duo_started":"Scénario démarré avec ","new_proposal":"Nouvelle proposition avec ","open":"Ouvrir","view_respond":"Voir et répondre","later":"Plus tard"},"duo":{"welcome":{"badge":"Scénario à deux","label_name":"Votre personnage","placeholder_name":"Entrez votre prénom...","hint_name":"Vous pouvez garder le nom proposé ou le changer.","label_appearance":"Apparence","optional_short":"(opt.)","placeholder_appearance":"Physique du personnage...","label_personality":"Personnalité","placeholder_personality":"Caractère, manière de parler...","avatar_label_html":"+ Photo <span class=\"welcome-optional\">— se dévoile progressivement à l'autre joueur</span>","start_button":"Entrer dans l'histoire"},"char_picker":{"title":"Choisir un personnage","loading":"Chargement..."},"share":{"close_aria":"Fermer","title":"Invitez l'autre joueur pour commencer","intro":"Copiez ce lien et envoyez-le à la personne avec qui vous voulez jouer (SMS, e-mail, Discord, IRC…). Dès qu'elle ouvre le lien et crée son personnage, l'histoire reprend pour vous deux.","copy":"Copier le lien","no_other_player":"Vous ne trouvez pas d'autre joueur ?","go_solo":"Lancer ce scénario en solo"},"profile":{"badge":"Mon personnage","label_appearance":"Apparence","placeholder_appearance":"Décrivez l'apparence physique de votre personnage...","label_personality":"Personnalité","placeholder_personality":"Traits de caractère, manière de parler...","label_photo":"Photo","upload_text":"Cliquez pour choisir une image","avatar_hint":"JPEG, PNG ou WebP. L'image se dévoilera progressivement à l'autre joueur.","save":"Enregistrer","cancel":"Annuler","hint":"L'IA utilisera ces détails pour enrichir la narration."},"presence":{"my_profile":"Mon profil","you_suffix":" (vous)","waiting_suffix":" (en attente)"},"js":{"empty_library":"Aucun personnage dans votre bibliothèque","load_error":"Erreur de chargement","story_invalid":"Ce scénario n'existe plus ou le lien est invalide.","fallback_title":"Scénario duo","invited_subtitle":"Vous avez été invité(e) à rejoindre cette histoire.","partner_waiting":"{name} est connecté(e) et vous attend","preparing_story":"Préparation de l'histoire...","enter_story":"Entrer dans l'histoire","generic_error":"Erreur","link_copied":"Lien copié !","writing":"Rédaction en cours","generating":"Génération en cours, patientez…","slow_generation_html":"<div class=\"duo-readonly-notice\">La génération prend plus de temps que prévu. <a href=\"#\" onclick=\"location.reload();return false;\">Actualiser la page</a></div>","spectator_html":"<div class=\"duo-readonly-notice\">Vous êtes spectateur de cette histoire. Le lien d'invitation : <code>/duo/{token}</code></div>","waiting_for_choice":"En attente du choix de {name}...","disconnected_headline":"{name} est déconnecté(e).","disconnected_sub":"En attendant sa reconnexion, vous avez envie de continuer à jouer ?","disconnected_sub_match":"En attendant, et si vous trouviez un partenaire pour votre prochain duo ?","disconnected_find_partner":"Trouver un(e) partenaire de jeu","disconnected_new_duo":"Nouveau duo avec un autre joueur","disconnected_new_solo":"Nouveau scénario solo","disconnected_new_chat":"Nouveau chat avec un personnage","convert_solo_title":"Convertir ce duo en solo ?","convert_solo_msg":"Le chapitre 1 déjà généré sera abandonné et un nouveau chapitre 1 solo sera lancé.","convert_solo_confirm":"Convertir en solo","convert_error":"Erreur lors de la conversion : {msg}","convert_error_generic":"Conversion impossible","ai_thinks":"Que fait {name} ?","ai_reads_faster":"L'IA \"lit\" plus vite qu'elle ne tape","reading_chapter":"{name} lit…","making_choice":"{name} fait son choix…","choice_placeholder":"Votre propre choix...","choice_author_choose":"{name} a choisi :","image_prep_failed":"Impossible de préparer l'image. Essayez une photo plus petite ou un autre format.","upload_error":"Erreur upload","avatar_reveal_hint":"Cette image se dévoile au fur et à mesure des tours joués","saving":"Enregistrement...","save":"Enregistrer","gif_search_placeholder":"Rechercher...","gif_search_hint":"Tapez un mot-clé pour rechercher","gif_no_results":"Aucun résultat","gif_search_error":"Erreur de recherche","yesterday_prefix":"Hier"}},"gallery":{"page_title":"Galerie","seo_intro":"Parcours notre galerie de personnages IA pour la fiction interactive : héros de fiction et créations originales. Choisis-en un pour lancer un chat ou un scénario.","search_placeholder":"Rechercher un personnage...","tab_all":"Tous","loading":"Chargement...","empty":"Aucun personnage trouvé","chat_cta":"Discuter","scenario_cta":"Scénario","view_profile":"Voir le profil","original_source_short":"Original","adding":"Ajout en cours...","added":"Ajouté !","add_to_library":"Ajouter à ma bibliothèque","add_error":"Erreur lors de l'ajout"},"chat":{"list":{"page_title":"Mes chats","new_conv":"+ Nouvelle conversation","my_conversations":"Mes conversations","loading":"Chargement...","my_characters":"Mes personnages","pick_conv_title":"Continuer ou recommencer ?","new_conversation_title":"Nouvelle conversation","new_conv_from_scratch":"repartir de zéro","empty_pitch_sub":"Choisis un personnage IA de la galerie ou crée la personne avec qui tu aimerais discuter, et la conversation démarre.","empty_pitch_cta":"Démarrer une conversation","empty_pitch_lead":"Trois façons de mener la conversation","feature_write_title":"Écris-lui","feature_write_body":"envoie un message, il te répond avec sa voix, son ton, ses intentions.","feature_scene_title":"Change le décor","feature_scene_body":"propose un nouveau lieu (terrasse, voiture, chambre d'hôtel…) et la scène bascule.","feature_time_title":"Saute dans le temps","feature_time_body":"une heure plus tard, le lendemain, deux semaines après. L'histoire avance quand tu le veux.","empty_pitch_foot":"Le personnage se souvient de tout et tu peux jeter un œil à ses pensées intimes à tout moment.","preview_action":"Son regard quitte la fenêtre lorsqu’il t’entend entrer.","preview_dialogue":"« Je commençais à croire que tu ne viendrais pas. »","preview_reply":"Je referme doucement la porte derrière moi.","picker_back":"← Retour","picker_mine_title":"Mes personnages","picker_mine_sub":"déjà créés","picker_gallery_title":"Galerie","picker_gallery_sub":"choisir un personnage public","picker_recommended":"Recommandé","picker_create_title":"Créer un personnage","picker_create_sub":"sur mesure","anon_banner_text":"Connecte-toi pour ne pas perdre tes conversations","anon_banner_cta":"Se connecter"},"create_modal":{"title":"Créer un personnage","tab_original":"Original","tab_fiction":"Personnage de fiction","char_name_label":"Nom du personnage","char_name_placeholder":"Ex: Sherlock Holmes, Darth Vader...","generate":"Générer","generating":"Génération en cours...","generating_wait":"Création en cours, environ 30 s à 1 min. Reste sur cette page… ({n} s)","avatar_loading":"Portrait en cours de création… ({n} s)","name_required":"Nom *","name_placeholder":"Nom du personnage","appearance_label":"Apparence","appearance_placeholder":"Description physique...","personality_label":"Personnalité","personality_placeholder":"Traits de caractère...","speech_label":"Style de parole","speech_placeholder":"Comment il/elle parle...","backstory_label":"Backstory","backstory_placeholder":"Histoire personnelle...","mannerisms_label":"Manières","mannerisms_placeholder":"Gestes, habitudes...","tone_label":"Instructions de ton","tone_placeholder":"Comment jouer ce personnage...","avatar_label":"Avatar","avatar_hint":"Laissez vide pour garder l'avatar généré","cancel":"Annuler","save":"Sauvegarder"},"conv":{"back":"← Mes chats","loading_name":"Chargement...","toggle_thoughts_title":"Afficher ou masquer les pensées internes","thoughts_label":"Pensées","portrait_expand_aria":"Agrandir le portrait","portrait_expand_title":"Agrandir","lightbox_close_aria":"Fermer","actions_aria":"Actions de mise en scène","quick_location_aria":"Proposer un changement de lieu","quick_location_label":"Lieu","quick_time_aria":"Faire un saut dans le temps","quick_time_label":"Plus tard","load_more":"Charger plus","input_placeholder":"Écrire un message...","send":"Envoyer","suggestions_close_aria":"Fermer","persona_button":"Toi","persona_button_aria":"Définir qui tu es dans cette conversation","portrait_toggle_title":"Replier ou déplier le portrait"},"persona":{"title":"Qui es-tu ?","intro":"Dis au personnage qui tu es dans cette histoire. Il s'en souviendra et s'adressera à toi en conséquence. Laissé vide, il le devinera au fil de la conversation.","name_label":"Ton prénom (dans le RP)","name_placeholder":"ex. Julien","gender_label":"Genre","gender_placeholder":"ex. homme, femme, non-binaire…","desc_label":"À propos de toi","desc_placeholder":"Apparence, rôle, ce que tu cherches… (optionnel)","save":"Enregistrer","close_aria":"Fermer","aria_label":"Définir ton personnage"},"js":{"show_more_one":"Afficher la conversation restante","show_more_many":"Afficher les {n} conversations restantes","msg_suffix":"msg","delete_title":"Supprimer","edit_title":"Modifier","edit_aria":"Modifier {name}","delete_aria":"Supprimer {name}","create":"Créer","delete_conv_title":"Supprimer cette conversation ?","delete_conv_msg":"Les messages échangés avec ce personnage seront définitivement perdus.","delete_label":"Supprimer","no_chars_yet":"Aucun personnage créé pour le moment.","public_badge":"Public","continue_with":"Continuer avec {name} ?","previous_conv":"Conversation précédente","delete_char_title":"Supprimer ce personnage ?","delete_char_one_conv":"La conversation associée sera également supprimée.","delete_char_many_convs":"Les {n} conversations associées seront également supprimées.","create_char_title":"Créer un personnage","edit_char_title":"Modifier {name}","avatar_keep_current":"Laissez vide pour garder l'avatar actuel","avatar_keep_generated":"Laissez vide pour garder l'avatar généré","generate_error":"Erreur lors de la génération","name_required":"Le nom est requis","save_error":"Erreur lors de la sauvegarde","time_now":"maintenant","time_min":"{n} min","time_h":"{n} h","time_d":"{n} j"}},"character_profile":{"original_source":"Personnage original","meta_title":"Parler avec {name} — chat IA gratuit","heading_label":"Personnage IA","avatar_alt_fiction":"{name} ({source}) — personnage IA","avatar_alt":"{name} — personnage IA","meta_description_fallback":"Jeu de rôle textuel avec {name}, un personnage IA en français sur Your Scenario. RP immersif, mémoire persistante.","chat_with":"Discuter avec {name}","use_in_scenario":"Utiliser dans un scénario","rp_hint":"Jeu de rôle textuel (RP) avec {name} : immersif, en français, avec mémoire persistante entre les sessions.","section_backstory":"Histoire","section_personality":"Personnalité","section_appearance":"Apparence","section_speech":"Style de parole","section_mannerisms":"Manières","related_genre_title":"Continuer dans ce genre","related_genre_body":"<strong>{name}</strong> s'inscrit dans l'univers <strong>{genre}</strong>. Découvrez d'autres personnages et scénarios du même style.","related_genre_cta":"Voir tous les scénarios {genre}","see_all_characters":"Voir tous les personnages","fiche_title":"Fiche de {name}","faq_title":"Questions fréquentes sur {name}","seo_cta_label":"💬 Demandez-lui directement","alert_error":"Erreur","all_characters_of":"Tous les personnages {source} →"},"seo_crosslink":{"from_character":"Vous cherchez une alternative française à Character AI ?","from_fandom":"Découvrez l'alternative française à Character AI","from_genre":"Character AI en français : notre alternative immersive"},"fandom":{"characters_title":"Les personnages","chat_cta":"Jouer avec {name}","final_cta_title":"Envie de rencontrer ces personnages ?"},"support":{"page_title":"Support","title":"Support","intro":"Vous avez un problème technique ou une question ? Écrivez-nous ici, nous vous répondons sur cette même page. Pour les abonnés payants.","loading":"Chargement…","input_placeholder":"Écrivez votre message…","send":"Envoyer","locked_text":"Le support est réservé aux abonnés payants.","locked_link":"Voir les plans","locked_after_link":"pour activer cette fonctionnalité.","today_prefix":"Aujourd'hui","admin_label":"Support Your Scenario","me_label":"Vous","empty":"Aucun message pour le moment. Décrivez votre problème ci-dessous, nous vous répondrons rapidement.","load_error":"Erreur de chargement. Réessayez plus tard."},"auth":{"modal":{"aria_label":"Connexion ou inscription","welcome":"Bienvenue","tab_login":"Connexion","tab_register":"Inscription","label_username":"Nom d'utilisateur","label_password":"Mot de passe","label_email":"Email","btn_login":"Se connecter","btn_register":"Créer un compte","btn_forgot_send":"Envoyer le lien","forgot_link":"Mot de passe oublié ?","forgot_hint":"Entrez votre email pour recevoir un lien de réinitialisation.","forgot_back":"Retour à la connexion","email_privacy_hint":"🔒 Votre email reste privé. Il ne sera jamais partagé avec les autres scénaristes ni affiché publiquement.","label_birthdate":"Date de naissance","birthdate_hint":"Nécessaire pour adapter le contenu à votre âge.","birthdate_required":"Merci d'indiquer une date de naissance valide.","divider_or":"ou","google_cta":"Continuer avec Google","skip":"Continuer sans compte"},"age_gate":{"aria_label":"Date de naissance requise","title":"Une dernière chose","body":"Indiquez votre date de naissance pour finaliser votre compte. Elle nous sert à adapter le contenu à votre âge.","submit":"Valider"},"errors":{"username_too_short":"Le nom d'utilisateur doit faire au moins 3 caractères","email_disposable":"Les adresses email jetables ne sont pas acceptées. Merci d'utiliser une adresse permanente.","password_too_short":"Le mot de passe doit faire au moins 6 caractères","birthdate_invalid":"Date de naissance invalide","username_taken":"Ce nom d'utilisateur est déjà pris","email_taken":"Un compte existe déjà avec cet email","register_failed":"Erreur lors de l'inscription","credentials_required":"Nom d'utilisateur et mot de passe requis","credentials_invalid":"Identifiants incorrects","email_not_verified":"Veuillez vérifier votre adresse email avant de vous connecter.","account_suspended":"Ce compte a été suspendu.","account_deleting":"Ce compte est en cours de suppression à votre demande. Contactez le support si vous souhaitez l’annuler.","login_failed":"Erreur lors de la connexion","logout_failed":"Erreur lors de la déconnexion","send_failed":"Erreur lors de l'envoi","password_invalid":"Mot de passe invalide (6 caractères minimum)","reset_link_invalid":"Lien expiré ou invalide. Demandez un nouveau lien.","reset_failed":"Erreur lors de la réinitialisation","resend_rate_limited":"Veuillez patienter 1 minute avant de renvoyer.","display_name_too_long":"Le nom d'affichage ne doit pas dépasser 50 caractères"}},"app":{"join":{"button":"Rejoindre un duo","link":"ou rejoindre un duo avec un code","intro":"Saisis le code du duo que tu veux rejoindre (ex. luna-42).","placeholder":"Code du duo","submit":"Rejoindre","code_required":"Saisis un code de duo.","code_not_found":"Aucun duo ne correspond à ce code.","too_many":"Trop de tentatives. Réessaie dans quelques minutes.","error":"Impossible de rejoindre ce duo pour le moment."},"list":{"shared_fallback_title":"Scénario partagé","new_scenario":"Nouveau scénario","new_scenario_sub":"Imaginer une nouvelle histoire","join_duo_sub":"Avec un code d’invitation","quick_actions":"Actions rapides","catalog_sub":"Scénarios prêts à jouer","enquete_sub":"Mener une nouvelle affaire","in_progress_title":"Reprendre une histoire","suggestions_title":"Besoin d'idées pour tes prochains scénarios ?","disable_suggestions":"Désactiver les recommandations","disabled_label":"Recommandations désactivées","reactivate":"Réactiver","empty_pitch_sub":"L'IA écrit le récit chapitre par chapitre. Tu choisis comment l'histoire avance. Genre, personnages, contexte initial — tu poses le décor dès le départ.","empty_pitch_cta":"Créer mon premier scénario","empty_pitch_lead":"Comment ça marche","feature_writes_title":"L'IA écrit le chapitre","feature_writes_body":"un vrai récit littéraire, à lire comme un livre.","feature_choose_title":"Tu décides la suite","feature_choose_body":"pioche dans les 3 options à la fin de chaque chapitre, ou écris ta propre action si l'inspiration te prend.","feature_duo_title":"Solo ou à deux","feature_duo_body":"joue seul, ou invite quelqu'un par un simple lien : chacun incarne son personnage et choisit pour lui à tour de rôle, l'histoire s'écrit à quatre mains.","empty_pitch_foot":"Pas d'idée pour démarrer ? Le mode guidé t'aide à construire ton scénario avec l'IA."},"new":{"page_title":"Nouveau scénario","mode_solo_tab":"Solo","mode_duo_tab":"Duo","step_genre":"1. Choisis un genre","step_mode":"2. Choisis un mode","mode_manual_title":"Mode manuel","mode_manual_sub":"Choisissez un contexte et lancez","mode_guided_title":"Mode guidé","mode_guided_sub":"Une IA vous aide à construire votre scénario","characters_label":"Personnages","optional":"(optionnel)","btn_add_gallery":"+ Depuis la galerie","btn_add_library":"+ Depuis ma bibliothèque","loading":"Chargement...","context_label":"Contexte","context_placeholder":"Décrivez le contexte de votre scénario...","start_button":"Commencer le scénario","adventure_title":"Mode Aventure","adventure_sub":"Dés, prise de risque, échec possible : le narrateur peut vous faire perdre.","dossier_title":"Mode Enquête","dossier_sub":"Whodunit à dossier caché : le coupable et la logique des indices sont fixés dès le départ — à vous de résoudre l'affaire.","dossier_account_required_hint":"L'ambiance sur mesure demande un compte : chaque affaire inédite est écrite rien que pour vous. Les affaires du catalogue restent jouables sans inscription.","dossier_account_required_cta":"Créer un compte gratuit","duo":{"subtitle_admin":"Choisissez le mode de jeu et configurez votre histoire à deux.","subtitle_default":"Créez une histoire interactive à deux et invitez un joueur.","type_label":"Mode de jeu","type_ai_title":"IA + Humain","type_ai_sub":"Le protagoniste A est joué par l'IA","type_human_title":"Humain + Humain","type_human_sub":"Les deux protagonistes sont joués par des joueurs","locale_label":"Langue du duo","locale_fr":"Français","locale_en":"English","locale_sub":"Détermine la langue du scénario généré et de la page que verra le joueur invité.","characters_label":"Personnages","protagonist_a_admin":"Protagoniste A (joué par l'IA)","protagonist_a_default":"Protagoniste A (vous)","protagonist_b":"Protagoniste B (joueur invité, modifiable)","context_label":"Début de scénario","context_placeholder":"Décrivez le cadre, la situation initiale, la relation entre les deux protagonistes...","create_button":"Créer le scénario duo","result_title":"Scénario créé !","result_instructions":"Partagez ce lien avec le joueur :","copy":"Copier","result_code_label":"Ou partagez ce code à saisir dans « Rejoindre un duo » :"},"gallery_picker":{"title":"Choisir depuis la galerie","search_placeholder":"Rechercher..."},"protagonist":{"from_gallery":"Depuis la galerie","name_example_prefix":"ex: {name}","more_details":"Plus de détails (optionnel)","add_photo":"+ Photo","appearance_placeholder":"Apparence physique","personality_placeholder":"Personnalité, manière de parler"}},"story":{"chapter_indicator":"Chapitre {n}","chapter_indicator_short":"Ch. {n}","party_bridge_back":"Votre partie d'Action ou Vérité vous attend.","party_bridge_back_cta":"Y revenir"},"js":{"no_chars_available":"Aucun personnage disponible","chars_max_reached":"Maximum {max} personnages par histoire","load_stories_error":"Erreur chargement histoires","summary_label":"Résumé","summary_chapter_fallback":"Chapitre {n}","expand_hint":"Cliquer pour déployer","choice_banner":"Votre choix : {choice}","chapter_divider":"Chapitre {n}","duo_badge":"DUO","solo_badge":"SOLO","match_badge":"RENCONTRES","delete_title":"Supprimer","delete_confirm":"Supprimer définitivement ce scénario ?","story_actions":"Actions du scénario","with_characters":"Avec {names}","last_played":"Dernière partie le {date}","continue":"Continuer","continue_story":"Continuer {title}","see_more_remaining":"Voir plus ({n} restants)","what_do_you_do":"Que faites-vous ?","what_do_you_two_do":"Que faites-vous ?","validate":"Valider","free_choice_placeholder":"Votre propre choix...","choices_failed":"Les choix n'ont pas pu être générés.","regenerate_choices":"Régénérer les choix","storyteller_thinking":"Le conteur réfléchit","retry":"Réessayer","retry_chapter":"Réécrire ce chapitre","retry_chapter_hint":"Régénère ce chapitre avec le même choix","erase_chapter":"Revenir en arrière","erase_chapter_hint":"Efface ce chapitre et revient au précédent","erase_confirm_title":"Revenir en arrière ?","erase_confirm_msg":"Ce chapitre sera effacé et vous reprendrez au chapitre précédent.","erase_failed":"Impossible d'effacer ce chapitre : {msg}","regenerating_choices":"Régénération des choix","regen_failed":"Échec de la régénération : {msg}","pick_genre_required":"Veuillez choisir un genre.","start_story_failed":"Impossible de démarrer l'histoire : {msg}","histoire_interrupted":"La partie n'a pas pu démarrer.","histoire_back_to_story":"← Revenir à l'histoire","generation_error":"Erreur lors de la génération : {msg}","stream_interrupted":"Le flux a été interrompu sans résultat.","invalid_response":"Réponse invalide du modèle. Réessayez.","invalid_response_no_narrative":"Réponse invalide du modèle (narrative manquante). Réessayez.","invalid_response_empty_narrative":"Réponse invalide du modèle (narrative vide). Réessayez.","invalid_response_no_choices":"Réponse invalide du modèle (choix manquants). Réessayez.","risk_sur":"Sûr","risk_risque":"Risqué","risk_audacieux":"Audacieux","stat_physique":"Physique","stat_presence":"Présence","stat_ingeniosite":"Ingéniosité","roll_label":"Jet du destin","roll_succes":"Succès","roll_mitige":"Succès coûteux","roll_echec":"Échec","condition_label":"Condition","adventure_end_title":"FIN","adventure_dead":"Votre aventure s'achève ici : la condition de votre personnage est tombée à zéro.","adventure_victory":"Objectif accompli. Votre histoire trouve sa conclusion — vous l'avez menée jusqu'au bout.","adventure_back":"Retour à mes histoires","conclude_button":"Conclure l'histoire","conclude_choice":"Conclure l'histoire — l'objectif est accompli","continue_button":"Continuer l'aventure","continue_hint":"L'objectif est accompli, mais l'aventure continue : un nouveau but s'ouvre, votre personnage repart plus aguerri.","continue_choice":"Continuer l'aventure — vers un nouvel objectif","season_label":"S","adventure_next_obj_fallback_goal":"Affronter la nouvelle menace qui vient de surgir","adventure_next_obj_fallback_win":"Comprendre et neutraliser ce qui menace désormais le protagoniste","dossier_loading":"Le dossier arrive sur votre bureau…","dossier_setup_failed":"Le dossier n'a pas pu être constitué. Réessayez.","daily_not_found":"L'affaire du jour n'est pas disponible pour le moment — choisissez une affaire du catalogue.","dossier_revelation_loading":"La vérité se met en place","dossier_button":"Dossier","dossier_title":"Le dossier","dossier_victime":"La victime","dossier_suspects":"Les suspects","dossier_indices":"Indices établis","dossier_no_indices":"Aucun indice établi pour l'instant — fouillez, interrogez, recoupez.","dossier_lien":"Lien avec la victime :","dossier_mobile":"Mobile apparent :","dossier_alibi":"Alibi déclaré :","dossier_zones":"Zones d'ombre :","dossier_avoue":"Secret révélé :","dossier_charge":"à charge","dossier_decharge":"à décharge","dossier_select_indice":"Confronter {nom} — avec quel indice ?","dossier_confront_tried":"déjà tenté — sans effet","dossier_braque_badge_title":"S'est braqué {count} fois","dossier_confront":"Confronter avec une preuve","dossier_confront_recommended":"Confrontation conseillée","dossier_confront_reason_alibi_fragilise":"Un fait établi fragilise cet alibi. Une confrontation peut maintenant être pertinente.","dossier_confront_reason_temoignage_incomplet":"Ce témoignage paraît incomplet. Revenez-y avec une preuve établie.","dossier_confront_reason_preuve_connexe":"Un élément du Dossier peut désormais nourrir cette confrontation.","dossier_confront_suggested_cta":"Ouvrir la fiche de {nom}","dossier_confront_choice":"Je confronte {nom} à l'indice : {indice}","dossier_interrogation_vs_confrontation":"Interroger recueille un témoignage. Seule une confrontation depuis cette fiche, avec un indice établi, peut faire craquer un suspect et révéler son secret.","dossier_recoup_button":"Signaler une contradiction","dossier_recoup_title":"Recouper deux indices","dossier_recoup_hint":"Choisissez deux faits qui vous semblent incompatibles. Un mauvais rapprochement peut mener à une impasse.","dossier_recoup_submit":"Tester ce recoupement","dossier_recoup_incomplete":"Choisissez exactement deux indices.","dossier_recoup_choice":"Je signale une contradiction entre deux indices.","dossier_recoup_history":"Recoupements tentés","dossier_recoup_confirmed":"Contradiction confirmée","dossier_recoup_rejected":"Ces faits peuvent coexister","dossier_accuse_button":"J'accuse","dossier_accuse_warning":"Une seule chance : l'accusation clôt l'enquête, dans la gloire ou l'humiliation.","dossier_accuse_title":"Votre accusation","dossier_accuse_coupable":"Le coupable","dossier_accuse_mobile":"Le mobile","dossier_accuse_preuves":"Les preuves (parmi vos indices établis)","dossier_accuse_incomplete":"Choisissez un coupable, un mobile et au moins une preuve.","dossier_accuse_submit":"Porter l'accusation","dossier_accuse_cancel":"Pas encore","dossier_accuse_choice":"J'accuse {nom}.","dossier_end_title":"AFFAIRE CLOSE","dossier_end_victory":"Affaire résolue : coupable, mobile et preuve — le compte y est.","dossier_end_partial":"Le bon coupable est tombé, mais votre démonstration boitait.","dossier_end_defeat":"Vous avez accusé un innocent. La vérité vous a échappé.","dossier_score":"Score de détective","dossier_verdict_coupable":"Coupable exact","dossier_verdict_mobile":"Mobile exact","dossier_verdict_preuve":"Preuve décisive","dossier_indices_found":"Indices découverts","dossier_new_case":"Nouvelle enquête","dossier_intro_title":"Votre enquête","dossier_intro_1":"Fouillez les lieux, interrogez, recoupez : chaque fait établi rejoint votre Dossier — fiches suspects et indices.","dossier_intro_2":"Depuis une fiche, confrontez un suspect à un indice : le bon le fait craquer, le mauvais le braque.","dossier_intro_3":"Quand vous êtes sûr : J'accuse — coupable, mobile, preuves. Une seule chance.","dossier_intro_open":"Ouvrir le dossier","dossier_setup_sub":"L'architecte bâtit l'affaire puis la verrouille : coupable, alibis et logique des indices ne pourront plus changer — l'IA ne peut pas tricher.","dossier_wait_hint":"Une analyse complète prend souvent 30 à 60 secondes.","dossier_wait_elapsed":"{seconds} s écoulées","dossier_wait_checking":"Le narrateur recoupe les faits et prépare les prochaines pistes…","dossier_wait_long":"L'analyse continue. Le dossier reste verrouillé pendant la vérification…","dossier_progress_narrating":"Action enregistrée. Le narrateur met la scène en forme…","dossier_progress_evidence":"Indice verrouillé par le dossier — vérification narrative en cours","dossier_discovery_confirmed":"Indice établi","dossier_free_choice_hint":"Un choix libre peut enrichir le récit. Seuls les faits validés et signalés par +🔍 deviennent des preuves du Dossier.","dossier_free_choice_established":"Choix libre validé : {count} nouvel indice rejoint le Dossier.","dossier_free_choice_narrative_only":"Cette exploration enrichit le récit, mais n'établit aucun fait vérifiable : rien n'est ajouté au Dossier.","dossier_action_use_confrontation":"Cette demande relève d'une confrontation formelle avec {nom}. Utilisez sa fiche dans le Dossier et présentez-lui une preuve établie.","dossier_action_use_crosscheck":"Cette piste demande un recoupement formel de deux indices depuis le Dossier.","dossier_action_be_more_specific":"Cette action est trop générale pour établir un fait. Nommez précisément le lieu, l'objet à examiner ou la personne à interroger.","dossier_action_no_new_fact":"Cette piste a été explorée, mais aucun nouvel élément vérifiable n'est actuellement accessible.","dossier_craque_banner":"Information obtenue auprès de {nom} — le secret rejoint le dossier","dossier_braque_banner":"{nom} se braque — cet indice ne l'ébranle pas","dossier_braque_cost":"Un chapitre dépensé pour rien : il faudra une autre pièce pour l'ébranler.","dossier_drawer_help":"Les fiches se remplissent automatiquement à mesure que l'enquête établit des faits.","dossier_accuse_criteria":"Le verdict pèse les trois : le bon coupable, le bon mobile, la force des preuves.","dossier_ready_title":"Solidité actuelle de l'accusation","dossier_ready_confrontations":"{count} suspect(s) ont formellement craqué","dossier_ready_mobile_yes":"Un mobile caché a été établi","dossier_ready_mobile_no":"Aucun mobile caché n'a encore été établi","dossier_ready_proof_yes":"{count} preuve(s) décisive(s) sont établies","dossier_ready_proof_no":"Aucune preuve décisive n'est encore établie","dossier_ready_braquages":"{count} confrontation(s) ratée(s) — des chapitres dépensés pour rien","dossier_ready_remaining":"{count} indice(s) restent à découvrir — accuser maintenant reste possible, mais risqué.","dossier_account_required":"Les affaires sur mesure demandent un compte — les affaires du catalogue restent ouvertes à tous.","dossier_ready_proof_cta":"Retourner enquêter","dossier_choice_kind_confrontation":"confrontation","dossier_choice_kind_contradiction":"recoupement","dossier_choice_kind_accusation":"accusation","dossier_offered_toast":"Cette enquête vous est offerte jusqu'au verdict.","preparing_choices":"Les choix s'écrivent","preparing_sheet":"Feuille de personnage et contrat de l'histoire en préparation","hud_zero":"À zéro","hud_details_title":"Détails des métriques","hud_rules":"Les choix risqués lancent 2d6 + votre stat : 10+ réussite, 7-9 réussite à un prix, 6- échec. Un échec peut coûter du {jauge} et fait avancer un ⏳ ; les chapitres qui font progresser l'intrigue la rapprochent du dernier acte, où vous pourrez conclure l'histoire.","intro_title":"Votre mission","intro_win":"Pour gagner","intro_win_hint":"Chaque chapitre qui vous en rapproche fait monter ★ ; à {max}, vous pourrez conclure l'histoire.","act_label":"Acte","intro_win_hint_acts":"L'intrigue se joue en {actes} actes ; chaque vrai pas en avant la fait progresser. Au terme du dernier acte, vous pourrez conclure l'histoire.","intro_hold":"Tenez bon","intro_threats":"Menaces","intro_threats_hint":"vos échecs les font avancer ; pleine, une menace frappe.","intro_assets":"Vos atouts","alloc_title":"Répartissez vos {pool} points d'atouts","alloc_sub":"Chaque point renforce un axe : il s'ajoutera à vos jets de dés sur ce type d'action.","alloc_hint":"reste {left} sur {pool}","alloc_ready":"✓ prêt à débuter","alloc_inc":"Ajouter un point : {axe}","alloc_dec":"Retirer un point : {axe}","pov_title":"Point de vue","pov_sub":"sur quelle voix raconter votre aventure ? (conservée toute la partie)","pov_je":"Je","pov_tu":"Tu","pov_il":"Il / Elle","briefing_loading":"Préparation de votre mission","begin_button":"Débuter l'aventure","reroll_button":"Proposer une autre mission","copied":"Copié !","copy":"Copier","first_user_message":"Commence une nouvelle histoire.","share_modal_title":"Partager ce scénario","share_modal_intro":"Envoyez ce lien pour permettre à quelqu'un de continuer l'histoire :","share_modal_hint":"Lien copié dans le presse-papier !"},"guided":{"back":"← Retour","title_solo":"Créer votre scénario","title_duo":"Créer votre scénario duo","input_placeholder":"Votre réponse...","send":"Envoyer","launch_solo":"Lancer l'histoire","launch_duo":"Créer le scénario duo","keep_editing":"Modifier encore","title_for_genre":"Scénario {genre}","first_user_message":"Salut, aide-moi à créer mon scénario.","thinking":"En cours de réflexion","connection_error":"Erreur de connexion. ","retry":"Réessayer","ready":"Prêt !","thinking_loop":"Génération en cours...","duo_role_assign_title":"Qui joue qui ?","duo_role_user_is":"Tu joues {name}","duo_role_invite_is":"L'invité joue {name}","duo_role_swap":"Échanger les rôles","title_for_duo_genre":"Scénario Duo {genre}","first_user_message_duo":"Salut, aide-moi à créer un scénario duo à deux protagonistes.","incomplete_data":"Données incomplètes : impossible de lancer le duo.","generating_chapter_1":"Génération du chapitre 1...","duo_role_assign_html":"Tu joueras <strong>{a}</strong>. <strong>{b}</strong> sera joué(e) par ton joueur invité.","launch_error":"Erreur: {msg}","max_turns_reached":"On a atteint la limite de cette discussion. Lance ton scénario, ou recommence une nouvelle création si tu veux repartir de zéro.","free_limit_reached":"Tu as utilisé toutes tes créations guidées gratuites. Passe à un plan payant pour continuer à créer des scénarios."}},"home":{"page_title":"Accueil","enquete":{"kicker":"Nouveau","title":"Menez l'enquête","sub":"Un whodunit où vous interrogez les suspects, fouillez les lieux et désignez le coupable. Saurez-vous le démasquer ?","cta":"Ouvrir un dossier"},"greeting_fallback":"toi","welcome_first":"Bienvenue, {name}.","welcome_first_sub":"Par où veux-tu commencer ?","welcome_return":"Te revoilà, {name}.","welcome_return_sub":"Reprends là où tu t'es arrêté.","sections":{"solo":"Tes scénarios en cours","chat":"Tes discussions","duo":"Tes scénarios duos"},"empty_solo":{"demo_narrative":"La porte du temple s'ouvre dans un grondement sourd. Devant vous, un couloir plongé dans l'obscurité…","demo_choice_1":"Avancer","demo_choice_2":"Examiner les murs","demo_choice_3":"Faire demi-tour","title":"Écris ta première histoire.","sub":"L'IA écrit le récit. Tu fais les choix.","cta":"Créer un solo →"},"empty_chat":{"placeholder_name":"la personne que tu souhaites","title":"Discute et interagis.","sub":"Avec un personnage de la galerie ou l'une de tes créations.","cta":"Démarrer un chat →"},"empty_duo":{"turn_a1":"Franchir le pont malgré les avertissements","turn_b1":"Couvrir ses arrières depuis la colline","turn_pending":"À ton tour…","title":"Une histoire à deux scénaristes.","sub":"Tu invites quelqu'un, vous jouez chacun votre tour.","cta":"Créer un duo →","hint":"Tu obtiens un lien à partager — pas besoin que l'autre ait un compte."},"section":{"see_all":"Voir tout →"},"suggestions":{"launch":"Lancer","title":"Besoin d'idées pour tes scénarios ?","sub":"D'après tes goûts","cta":"Lancer ce scénario →"},"card":{"untitled":"Sans titre","chat_fallback":"Conversation","chapter_short":"Ch.","messages_short":"msg","continue":"Continuer →"}},"landing":{"hero":{"title_line1":"Vos choix.","title_line2":"Votre histoire.","title_line3":"Écrite par l'IA.","subtitle":"Des récits générés en temps réel, où chaque décision mène l'histoire là où <em>vous</em> le voulez.<br>Romance, horreur, espionnage, policier… une infinité d'histoires.","cta_start":"Commencer une histoire","cta_discover":"Découvrir"},"features":{"section_title":"Choisissez votre aventure.","section_subtitle":"Découvrez comment Your Scenario donne vie à votre imagination.","card_genres_title":"12 genres immersifs","card_genres_body":"Romance, thriller, fantasy, policier… Chaque univers est conçu pour vous plonger au cœur de l'histoire.","card_realtime_title":"Écriture en temps réel","card_realtime_body":"Chaque chapitre est généré instantanément par l'IA, adapté à vos choix et à votre style de jeu.","card_freedom_title":"Liberté totale","card_freedom_body":"Choisissez parmi les options proposées — ou écrivez votre propre action pour prendre le contrôle du récit.","card_characters_title":"Personnages vivants","card_characters_body":"Chaque personnage a sa propre personnalité, son histoire et sa manière bien à lui d'interagir. Discutez librement avec eux."},"demo":{"section_title":"Un aperçu de l'expérience.","section_subtitle":"L'IA écrit, vous décidez. Chaque choix transforme la suite du récit.","narrative":"La porte du temple s'ouvre dans un grondement sourd. Devant vous, un couloir plongé dans l'obscurité. Au loin, une lueur danse sur les murs de pierre. « On ne devrait pas être ici », souffle votre compagnon…","choice_1":"Avancer vers la lumière","choice_2":"Examiner les inscriptions sur les murs","choice_3":"Faire demi-tour immédiatement"},"duo":{"eyebrow":"Mode Duo","headline":"Vivez l'histoire à deux.","subtitle":"Deux protagonistes, deux joueurs. Partagez un scénario et faites avancer l'histoire chacun votre tour. Chaque choix de l'un influence la suite de l'autre.","turn_a1":"Franchir le pont suspendu malgré les avertissements","turn_b1":"Couvrir ses arrières avec l'arc depuis la colline","turn_a2":"Couper les cordes pour empêcher la poursuite","turn_b_pending":"À votre tour…"},"genres":{"section_title":"Tous les genres, toutes les envies."},"characters":{"section_title":"Discutez, séduisez, vivez l'histoire avec eux.","section_subtitle":"Des personnages générés par l'IA avec leur propre personnalité, leur histoire et leur style intime.","cta":"Voir tous les personnages"},"explore":{"title":"Explorer"},"final_cta":{"title":"Prêt à écrire votre histoire ?","subtitle":"Commencez gratuitement. Aucune carte bancaire requise.","cta":"Commencer maintenant"}},"catalog":{"band_subtitle":"Un univers déjà en place : choisis, donne ton prénom, et lance-toi.","page_title":"Le Catalogue — scénarios prêts à jouer","page_subtitle":"Parcourez les scénarios prêts à jouer créés par la communauté.","scenarios_empty":"Aucun scénario publié pour le moment.","search_placeholder":"Rechercher un scénario...","no_results":"Aucun scénario ne correspond à votre recherche.","created_on":"Créé le {date}","mode_title":"Catalogue","mode_sub":"Des scénarios prêts à jouer, créés par la communauté.","empty_genre":"Aucun scénario dans ce genre pour l'instant.","contribute_cta":"Proposer un scénario","play_count":"{count} parties","modal":{"title":"Personnalise ta partie","name_label":"Ton prénom","name_placeholder":"Comment t'appelles-tu dans l'histoire ?","play_cta":"Jouer","start_cta":"Commencer","pov_label":"Voix de narration","pov_auto":"Auto (voix du scénario)","pov_je":"Je (1re personne)","pov_tu":"Tu (2e personne)","pov_il":"Il / Elle (3e personne)","cancel":"Annuler","close":"Fermer","mode_label":"Mode de jeu","mode_solo":"Fiction libre","mode_aventure":"Aventure","cost_note":"Coûte {cost} crédits (chapitre 1)","cost_note_setup_free":"Setup offert"},"contribute":{"nav":"Proposer un scénario","page_title":"Proposer un scénario","intro":"Partage un scénario prêt à jouer avec la communauté. Il sera relu avant publication.","from_story_cta":"Proposer au catalogue","promote_intro":"Ce scénario sera construit à partir des chapitres que tu as joués (résumés analysés par l'IA), puis relu avant publication. Ton prénom y sera remplacé pour que chaque joueur puisse utiliser le sien.","title_label":"Titre","title_placeholder":"Un titre accrocheur","tagline_label":"Accroche","tagline_placeholder":"Une phrase qui donne envie","pitch_label":"Présentation","pitch_placeholder":"De quoi parle ce scénario ?","genre_label":"Genre","tags_label":"Tags","tags_placeholder":"domination, huis-clos (séparés par des virgules)","context_label":"Contexte de départ","context_placeholder":"Plante le décor. Utilise {playerName} là où le prénom du joueur doit apparaître.","fields_label":"Champs à demander au joueur","fields_hint":"Le prénom du joueur est toujours demandé. Ajoute d'autres champs si besoin.","add_field":"Ajouter un champ","field_key":"Clé (ex. rival)","field_label":"Libellé affiché","remove_field":"Retirer","generate_cta":"Générer avec l'IA","generating":"Génération en cours…","idea_label":"Ton idée","idea_placeholder":"Décris ton idée en une ou deux phrases","submit_cta":"Envoyer pour validation","submitting":"Envoi…","submit_received":"Merci ! Ton scénario sera relu avant publication.","share_received":"Scénario soumis ! Il sera relu avant publication."},"mine":{"title":"Mes scénarios","empty":"Tu n'as pas encore proposé de scénario.","status_draft":"Brouillon","status_pending_review":"En attente de validation","status_published":"Publié","status_rejected":"Refusé","reject_reason":"Motif","delete_cta":"Supprimer","delete_confirm":"Supprimer ce scénario ?"},"errors":{"scenario_not_found":"Scénario introuvable.","not_enough_chapters":"Il faut plus de 10 chapitres joués pour proposer cette partie au catalogue.","mode_unavailable":"Ce mode n'est pas disponible pour ce scénario.","missing_player_name":"Indique ton prénom pour commencer.","missing_required":"Merci de remplir tous les champs requis.","invalid_option":"Choix invalide.","minor_content_rejected":"Ce contenu a été refusé automatiquement.","quota_exceeded_submissions":"Tu as atteint la limite de scénarios proposés aujourd'hui.","email_not_verified":"Vérifie ton adresse e-mail pour proposer un scénario.","login_required":"Connecte-toi pour proposer un scénario.","forbidden":"Action non autorisée.","adult_locked":"Contenu réservé aux adultes connectés.","quota_exceeded":"Tu as atteint ta limite de crédits.","server":"Erreur serveur. Réessaie."}},"blog":{"hub":{"title":"Blog","meta":"Guides et idées pour vos enquêtes, murder parties et soirées jeux : conseils pratiques, scénarios prêts à jouer, et les coulisses de Your Scenario.","sub":"Guides et idées pour vos enquêtes, murder parties et soirées jeux","empty":"Aucun article pour le moment.","all":"Tous les articles"},"categories_label":"Catégories","reading_minutes":"{n} min de lecture","updated_on":"Mis à jour le {date}","by_author":"par {author}","back_to_hub":"← Tous les articles","cta_kicker":"Et si vous passiez à la pratique ?","cta_mid_kicker":"Envie d’essayer tout de suite ?","also_in":"Lire aussi en","listicle":{"toc":"Sommaire","summary":"En bref","col_rank":"N°","col_name":"Nom","visit":"Voir le jeu","play":"Jouer","ours_badge":"Notre jeu"}},"quiz":{"door":{"title":"Ouvrez le salon, à deux","name_label":"Ton prénom","name_placeholder":"Léa","context_label":"Vous deux en une phrase","context_hint":"(optionnel — le jeu s’en sert pour écrire vos questions)","context_placeholder":"Ensemble depuis deux ans, à distance depuis six mois.","level_label":"On commence par…","create":"Créer le salon","creating":"Création du salon…","need_name":"Il faut ton prénom pour ouvrir le salon.","no_fp":"Ton navigateur bloque la création du salon — réessaie sans navigation privée.","create_failed":"Création impossible — réessaie.","join_title":"On t’a donné un code ?","code_label":"Code du salon","code_placeholder":"lea-42","join":"Rejoindre la partie","need_code":"Entre le code que l’autre joueur t’a donné.","code_failed":"Code introuvable — vérifie avec l’autre joueur.","questions_title":"Les {n} questions des deux premiers niveaux","questions_lede":"Le jeu les tire dans un ordre qu’il ne répète pas, et en écrit d’autres au fil de la partie, avec vos prénoms.","answers_label":"Réponses proposées :","other_word":"l’autre"},"salon":{"title":"Quiz de couple — salon privé","lede":"À deux, chacun sur son téléphone.","kicker":"Salon privé","connecting":"Connexion au salon…","error_title":"Ce salon n’est pas accessible","not_found_title":"Salon introuvable","not_found_text":"Le lien a peut-être expiré — les salons vivent une semaine. Ouvre un nouveau salon, c’est gratuit et immédiat.","new_room":"Ouvrir un nouveau salon","join_kicker":"Tu es invité·e","join_title":"{host} t’attend pour jouer","join_help":"Un quiz sur vous deux, chacun sur son téléphone, niveau {level}. Ton prénom, et c’est parti.","join_name_placeholder":"Ton prénom","join_btn":"Rejoindre la partie","join_need_name":"Il faut ton prénom pour rejoindre.","join_failed":"Impossible de rejoindre — réessaie.","lobby_kicker":"Salon ouvert","lobby_title":"Deux téléphones, deux joueurs","lobby_help":"Envoie l’invitation sur votre conversation habituelle — ou dicte le code.","share_send":"Envoyer l’invitation","share_whatsapp":"WhatsApp","share_sms":"SMS","share_copy":"Copier le lien","copied":"Copié !","share_text":"Un quiz sur nous deux — qui connaît le mieux l’autre ? Rejoins ma partie : ","code_label":"Code du salon :","lobby_waiting":"Garde cette page ouverte : la partie démarre ici dès que l’autre rejoint.","round":"Manche {n} sur {total}","on_you":"sur toi","on_other":"sur {name}","subject_help":"Choisis ta vraie réponse — {name} va essayer de la deviner.","guess_help":"Devine ce que {name} vient de répondre.","sent_waiting":"Réponse envoyée — on attend {name}.","other_answered":"{name} a déjà répondu.","reveal_hit":"Bien vu !","reveal_miss":"Raté.","reveal_true":"{name} a répondu : « {answer} »","reveal_guess":"Devinette de {name} : « {guess} »","next":"Manche suivante →","next_waiting":"{name} relance la partie…","finish":"Terminer la partie","finish_title":"Terminer la partie pour vous deux ?","finish_yes":"Oui, on arrête","finish_no":"Non, on continue","escalate_kicker":"On monte d’un cran ?","escalate_title":"Passer au niveau {level} ?","escalate_help":"Chacun répond sur son écran. Les deux disent oui, ou on reste là — un seul « non » suffit, et personne n’a à se justifier.","escalate_yes":"Je suis pour","escalate_no":"On reste là","escalate_waiting":"Réponse envoyée — on attend celle de {name}.","age_ok":"Niveau réservé aux adultes — ton écran a déjà confirmé ses 18 ans pour cette partie.","age_need":"Niveau réservé aux adultes : chaque écran confirme ses 18 ans avec un compte (gratuit). Ta date de naissance reste privée — rien n’est montré à l’autre joueur.","full_title":"Cette partie se joue à deux — et elle est complète","full_help":"Deux téléphones y jouent déjà. Ouvre ton propre salon : c’est gratuit et immédiat.","full_cta":"Ouvrir mon salon","end_kicker":"Fin de partie","end_title":"Résultat","end_score":"{name} a vu juste {n} fois sur {total}.","end_level":"Niveau atteint : {level}.","end_by":"{name} a mis fin à la partie.","recap_title":"Ce que la partie a révélé","bridge":"Continuer en histoire à deux","replay":"Rejouer","share_score":"Partager le score","score_text":"On a fait notre quiz de couple : {score}. À vous d’essayer : ","away":"{name} n’a pas encore rouvert la partie — préviens-le, le salon reste ouvert.","noscript":"Le salon a besoin de JavaScript pour fonctionner."}}};
+    </script>
+    <script src="/js/shared.js?v=19429858"></script>
+    <script src="/js/presence.js?v=e5d6fd04"></script>
+    <script src="/js/announcements.js?v=6c1a4b81"></script>
+    
+    
+    <script src="/js/murder-party-kit.js?v=193244b3"></script>
+    
+</body>
+</html>

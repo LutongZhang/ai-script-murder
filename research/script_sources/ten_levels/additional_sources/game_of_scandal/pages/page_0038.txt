@@ -1,0 +1,26 @@
+38 
+ 
+Wait for Mrs Finch’s introductions 
+“I am Lord Harrington, here with my wife Lady 
+Harrington. I am a neighbour and close friend of the 
+Lockingham family.” 
+Wait for introductions from other participants 
+How did you know the victim? 
+Innocent: “Lily used to be a maid in our manor. The 
+Lockingham family are often in attendance at our balls, 
+and I suspect that is how Charles and Lily met.” 
+Guilty: “Lily was our maid. The Lockingham family are 
+often in attendance at our balls, and I suspect that is how 
+Charles and Lily met.” 
+Did you have any disagreements with the victim? 
+Innocent: “Lily was a good maid, although perhaps a little 
+nosy at times – I once caught her looking through the 
+drawers in my office and had to tell her off. I wasn’t too 
+disappointed to learn of her courtship with Charles and 
+subsequent departure from her role.” 
+Guilty: “Lily wasn’t the best maid – I once caught her 
+snooping in my office and had to give her a warning. I 
+wasn’t too disappointed to learn of her courtship with 
+Charles and subsequent departure from her role.” 
+37 
+Lord Harrington’s script 

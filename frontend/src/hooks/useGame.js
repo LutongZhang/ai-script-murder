@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { getState, request } from "../api.js";
+import { friendlyError, getState, request } from "../api.js";
+import { useAiStatus } from "./useAiStatus.js";
 
 const STORAGE_KEY = "script-kill.selected-script";
 
@@ -10,8 +11,16 @@ export function useGame(onReply) {
   const [busy, setBusy] = useState("");
   const [error, setError] = useState("");
   const [privateErrors, setPrivateErrors] = useState({});
+  const [privateDrafts, setPrivateDrafts] = useState({});
   const [initiativeError, setInitiativeError] = useState("");
   const busyRef = useRef(false);
+  const aiService = useAiStatus();
+
+  function updatePrivateDraft(npcId, value, sentDraft) {
+    const key = `${state.case.id}:${state.player.id}:${npcId}`;
+    setPrivateDrafts((old) => sentDraft === undefined || old[key] === sentDraft
+      ? { ...old, [key]: value } : old);
+  }
 
   useEffect(() => {
     let cancelled = false;
@@ -53,6 +62,7 @@ export function useGame(onReply) {
       setInitiativeError("");
       try { localStorage.setItem(STORAGE_KEY, id); } catch { /* Storage is optional. */ }
       setScreen(data.player ? "game" : "lobby");
+      aiService.refresh();
     } catch (err) { setError(err.message); }
     finally { setBusy(""); busyRef.current = false; }
   }
@@ -67,6 +77,8 @@ export function useGame(onReply) {
       saveState(current);
       if (response.reply) onReply(`${current.case.id}:board-${current.board.at(-1).id}`, response.reply,
         { ...current.roles.find((role) => role.id === current.board.at(-1).speakerId), scriptId: current.case.id });
+      // Public discussion pauses after one speaker; secret ballots run to reveal.
+      if (current.phaseKind !== "accusation") return;
     }
   }
 
@@ -75,7 +87,8 @@ export function useGame(onReply) {
     const scriptId = state.case.id;
     const errorKey = `${scriptId}:${body.npcId}`;
     busyRef.current = true;
-    setBusy(path === "question" ? "对方正在思考，私聊只在你们之间进行…" : "正在处理…");
+    setBusy(path === "question" ? "对方正在思考，私聊只在你们之间进行…"
+      : path === "prepare" ? "正在确认本局筹备方案…" : "正在处理…");
     setError("");
     if (path === "question") setPrivateErrors((old) => ({ ...old, [errorKey]: "" }));
     try {
@@ -87,6 +100,7 @@ export function useGame(onReply) {
         setScreen("lobby");
         setInitiativeError("");
         setPrivateErrors((old) => Object.fromEntries(Object.entries(old).filter(([key]) => !key.startsWith(`${scriptId}:`))));
+        setPrivateDrafts((old) => Object.fromEntries(Object.entries(old).filter(([key]) => !key.startsWith(`${scriptId}:`))));
       }
       onSuccess?.(data);
       if (path === "question") {
@@ -98,12 +112,14 @@ export function useGame(onReply) {
         onReply(`${scriptId}:private-${invitation.npcId}-${data.privateChats[invitation.npcId].length - 1}`, response.reply,
           { ...data.roles.find((role) => role.id === invitation.npcId), scriptId });
       }
-      await completeTurns(data);
+      if (["advance", "discuss", "vote"].includes(path)) await completeTurns(data);
     } catch (err) {
-      if (path === "question") setPrivateErrors((old) => ({ ...old, [errorKey]: err.message }));
-      else setError(err.message);
+      if (path === "question") setPrivateErrors((old) => ({ ...old, [errorKey]: {
+        message: friendlyError(err), detail: err.message,
+      } }));
+      else setError(friendlyError(err));
       try { saveState(await getState(scriptId)); } catch { /* Keep last known state. */ }
-    } finally { setBusy(""); busyRef.current = false; }
+    } finally { setBusy(""); busyRef.current = false; aiService.refresh(); }
   }
 
   async function resumeTurns() {
@@ -113,9 +129,9 @@ export function useGame(onReply) {
     setError("");
     try { await completeTurns(state); }
     catch (err) {
-      setError(err.message);
+      setError(friendlyError(err));
       try { saveState(await getState(scriptId)); } catch { /* Keep last known state. */ }
-    } finally { setBusy(""); busyRef.current = false; }
+    } finally { setBusy(""); busyRef.current = false; aiService.refresh(); }
   }
 
   async function openLibrary() {
@@ -128,7 +144,8 @@ export function useGame(onReply) {
   }
 
   async function assessInitiative() {
-    if (busyRef.current || !state?.allowedActions.includes("initiative")) return;
+    if (busyRef.current || !state?.allowedActions.includes("initiative") ||
+        (state.pendingSpeakers.length && state.phaseKind !== "discussion")) return;
     busyRef.current = true;
     const scriptId = state.case.id;
     setBusy(`${state.initiativeQueue?.length || 0}位角色正在同时考虑是否找你私聊…`);
@@ -136,11 +153,11 @@ export function useGame(onReply) {
     try {
       const response = await request("initiative", { scriptId });
       saveState(response.state);
-      setInitiativeError((response.errors || []).map((item) => `${item.npcName}：${item.message}`).join("；"));
+      setInitiativeError((response.errors || []).map((item) => `${item.npcName}：${friendlyError(new Error(item.message))}`).join("；"));
     } catch (err) {
-      setInitiativeError(err.message);
+      setInitiativeError(friendlyError(err));
       try { saveState(await getState(scriptId)); } catch { /* Keep last known state. */ }
-    } finally { setBusy(""); busyRef.current = false; }
+    } finally { setBusy(""); busyRef.current = false; aiService.refresh(); }
   }
 
   useEffect(() => {
@@ -155,6 +172,6 @@ export function useGame(onReply) {
     return () => window.clearTimeout(timer);
   }, [state, screen, busy, initiativeError]);
 
-  return { state, scripts, screen, busy, error, privateErrors, action,
+  return { state, scripts, screen, busy, error, privateErrors, privateDrafts, updatePrivateDraft, aiService, action,
     selectScript, openLibrary, resumeTurns, initiativeError, assessInitiative };
 }

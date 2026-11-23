@@ -1,0 +1,18 @@
+[
+  {
+    "path": "docs/playtests/ten-levels/rejected/new_year_1999-newyear4.jsonl",
+    "sha256": "4d7e9f1616b99c1232f501711e438c4ca239e0b77345faaed4b4b795bb75e873"
+  },
+  {
+    "path": "docs/playtests/ten-levels/rejected/new_year_1999-newyear4.state.json",
+    "sha256": "bb808f9dff4c4f00dee9d42cd35134820496d5bace840055ee43d1cc375b8f8c"
+  },
+  {
+    "path": "docs/playtests/ten-levels/rejected/new_year_1999-newyear4.checkpoint.json",
+    "sha256": "cd2b7c37ff9cd4a41bcdc54e58f7e4cb5c81301cf010af2efb298e83af50fb1a"
+  },
+  {
+    "path": "docs/playtests/ten-levels/rejected/new_year_1999-newyear4.script.json",
+    "sha256": "03dbf213247ad19c9c338f506a73dd0badb9ab1617a688d6e50d3132c496c636"
+  }
+]

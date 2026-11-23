@@ -1,0 +1,22 @@
+36 
+ 
+Wait for Mrs Finch’s introductions 
+“My name is Mrs Roberts, and I am Lily’s mother.” 
+Wait for introductions from other participants 
+How did you know the victim? 
+Innocent: “Lily is my daughter of course! I’m sad to say we 
+had fallen out of contact over the past few years since my 
+husband’s death but I was pleased to receive an invitation 
+to this evening’s affairs. I can’t believe what has 
+happened!” 
+Guilty: “Lily was my daughter! Since the death of my dear 
+husband a few years ago we had fallen out of contact but 
+I was pleased to receive an invitation to this evening’s 
+affairs.” 
+Did you have any disagreements with the victim? 
+Innocent: “Despite our lack of contact, I’ve missed Lily 
+dearly. I don’t think either of us dealt with the death of my 
+husband very well at all, leading to our estrangement.” 
+ 
+35 
+Mrs Roberts’ script 

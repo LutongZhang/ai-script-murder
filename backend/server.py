@@ -132,9 +132,12 @@ class RequestHandler(BaseHTTPRequestHandler):
             elif path == "/api/start":
                 response = game.start(text_field("roleId"))
             elif path == "/api/start-killer":
-                response = game.start(mode="killer")
+                response = game.start(mode="killer", variant=text_field("variant", "challenge"))
+            elif path == "/api/prepare":
+                response = game.prepare(text_field("optionId"))
             elif path == "/api/advance":
-                response = game.advance(confirm_accusation=payload.get("confirmAccusation") is True)
+                response = game.advance(confirm_accusation=payload.get("confirmAccusation") is True,
+                                        final_statement=text_field("finalStatement", ""))
             elif path == "/api/search":
                 response = game.search(text_field("locationId"))
             elif path == "/api/publish":

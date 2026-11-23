@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "id": "corbin_ball",
+      "url": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-halloween.pdf",
+      "publisher": "https://www.idees-de-jeux.fr/occasions/murder-party-halloween",
+      "finalUrl": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-halloween.pdf",
+      "contentType": "application/pdf",
+      "file": "corbin_ball/game.pdf",
+      "bytes": 322884,
+      "sha256": "d3395c5234fcf5fbbe3a814a92a84bd9eddcd3a713b1fa927b9c1797e0dab605",
+      "pages": 17,
+      "textFile": "corbin_ball/game.txt",
+      "textCharacters": 29608,
+      "retrievedAt": "2026-11-23T02:28:48.625178+00:00"
+    },
+    {
+      "id": "new_year_1999",
+      "url": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-nouvel-an.pdf",
+      "publisher": "https://www.idees-de-jeux.fr/occasions/murder-party-nouvel-an",
+      "finalUrl": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-nouvel-an.pdf",
+      "contentType": "application/pdf",
+      "file": "new_year_1999/game.pdf",
+      "bytes": 476873,
+      "sha256": "b2f25cd4df1e24aa61a7192fdc891008273e74ac87d2dee96483321dcbb3daa2",
+      "pages": 16,
+      "textFile": "new_year_1999/game.txt",
+      "textCharacters": 30409,
+      "retrievedAt": "2026-11-23T02:28:50.758231+00:00"
+    },
+    {
+      "id": "game_of_scandal",
+      "url": "https://d3ddkgxe55ca6c.cloudfront.net/assets/t1738751666/a/8f/7b/murder-mystery-pack-game-of-scandal-2325629.pdf",
+      "publisher": "https://www.twinkl.co.uk/",
+      "finalUrl": "https://d3ddkgxe55ca6c.cloudfront.net/assets/t1738751666/a/8f/7b/murder-mystery-pack-game-of-scandal-2325629.pdf",
+      "contentType": "application/pdf",
+      "file": "game_of_scandal/game.pdf",
+      "bytes": 1094328,
+      "sha256": "e139c42263866301c941bd1ff00141f591eaeef442fcf84aa586365ae8ac046f",
+      "pages": 46,
+      "textFile": "game_of_scandal/game.txt",
+      "textCharacters": 42551,
+      "retrievedAt": "2026-11-23T02:28:54.647626+00:00"
+    }
+  ]
+}

@@ -1,0 +1,1197 @@
+
+=== ARCHIVE MEMBER business/Clue1.txt ===
+CLUE #1: The Body
+=================
+
+	The body had a very hard blow to the back of the head, which bled 
+significantly and probably cracked the skull.  It also has a gash on the 
+forehead, which seems to correspond to a smear of blood on the edge of the 
+sink, beside the toilet.  
+
+	He appears to be wearing the same clothes he was in the party, 
+and his zipper is unzipped.  A thorough search of the body will reveal 
+the following: 
+
+ -> Keychain with apartment keys, mailbox keys, office keys, and various 
+	others.  
+
+ -> Wallet, containing $185 cash, credit cards, ID's, and an old photo 
+	of Fiona McAllister. 
+
+ -> Checkbook, with various utility and credit card checks, and several 
+	large checks to Louis Cagliostro, amounting to $3500 over the 
+	past four months.  
+
+ -> Silver Fountain Pen
+
+
+
+
+=== ARCHIVE MEMBER business/Clue2.txt ===
+CLUE #2: The Murder Weapon
+==========================
+
+	Lying in the bathtub is a marble paperweight, which is marked 
+with blood and some hairs and skin which stuck to it.  This is apparently 
+the murder weapon. 
+
+	Several of the people who know Rick will recognize the paperweight 
+as being one which was he used in his office.  
+
+
+
+=== ARCHIVE MEMBER business/Clue3.txt ===
+CLUE #3: The Note
+=================
+
+	A crumpled note lies in the hall outside of the bathroom.  It 
+is a lined scrap of notepad paper, which has hand-written in black felt-tip 
+pen the following: 
+
+"Pay up or die!"
+
+
+
+
+=== ARCHIVE MEMBER business/Clue4.txt ===
+CLUE #4: The Apartment
+======================
+
+	A search of the rest of the apartment is generally long and 
+inconclusive, but for one odd fact.  The fire escape exit from the 
+apartment is unlocked and slightly ajar.  
+
+
+
+=== ARCHIVE MEMBER business/Invite.txt ===
+"The Business of Murder"
+
+		Introduction
+
+	This is an invitation to a party game, where each person at the 
+party plays a character in a murder mystery - halfway between 
+theatre improvisation and Clue. The idea is for you to arrive at the 
+party playing the character you have been given. Then, in character, 
+all of the people at the party will discover that a murder has been 
+committed and that one of them is responsible. Each person knows 
+only what his character knows, but between all of the characters, 
+there is enough information to figure out who the murderer is. Be 
+careful, however, because one or more of the people at the party may 
+be the murderer(s), and will thus be working to lie or otherwise 
+mislead the impromptu investigation. 
+
+		The Cast
+
+Louis Cagliostro................__________________________
+
+Harold Chun.....................__________________________
+
+Margaret Chun...................__________________________
+
+Robert Herrera..................__________________________
+
+Timothy Kane....................__________________________
+
+Richard Martin..................__________________________
+
+Fiona McAllister................__________________________
+
+Pauline Thompson................__________________________
+
+		Your Part
+
+	Inside the enclosed sealed envelope is an introduction to the 
+character you will be playing, including a brief background and 
+details about the events leading up to your arrival at the party. 
+You may keep this information for reference during the party, but do 
+not show it to another player at any time. You are encouraged to 
+improvise things about your character - by all means have fun. 
+However, be careful inventing details about the recent events, as 
+this may interfere with the written details of the investigation. 
+
+
+=== ARCHIVE MEMBER business/READ.ME.txt ===
+WELCOME
+=======
+
+	This is a party game of mystery and intrigue, a blend between 
+theatre games and Clue. It is played out purely by social interaction.  
+Each person attending will be playing the part of a character in a murder 
+mystery. They will act in character, and will know only what their character 
+knows. Together, they will discover that a murder has been committed, and 
+collect the facts of the murder. Then, between them, they have enough 
+information to discover the identity of the murderer. They will discuss, 
+accuse, and in general have fun investigating. 
+
+	As part of this package, there should be a total of 21 files: 
+
+1)  This file, with instructions for the Host: 
+	"READ.ME"
+
+2)  Invitations and background information for each character: 
+	"Invite.doc"
+	7 private character files: 	"bobby.invite"	"louis.invite"
+					"fiona.invite"	"margaret.invite"
+					"harold.invite"	"pauline.invite"
+							"tim.invite"
+
+3)  Starting instructions and character information: 
+	"Start.doc"
+	7 private character files: 	"bobby.start"	"louis.start"
+					"fiona.start"	"margaret.start"
+					"harold.start"	"pauline.start"
+							"tim.start"
+
+4)  4 files of sequential clues: 
+	"Clue1.doc"	"Clue3.doc"
+	"Clue2.doc"	"Clue4.doc"
+
+
+	Having (presumably) taken apart these files by the UNIX "tar" 
+utility, you now must find someone to act as Host for this game, who 
+should follow the instructions in the following section.  
+
+
+-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+INSTRUCTIONS TO THE HOST
+========================
+
+	As Host, your job is manifold.  You must: 
+
+1) Print, label, and enclose the various character information files. 
+
+	These should probably be sealed in envelopes and labeled: the 
+.invite files should be marked "Background Information:" plus the full 
+name of the character; the .start files should be marked "Additional 
+Information:" plus the full name of the character.  
+
+	If you wants to play a part in the game, then you must handle 
+the information without looking at it - the files are separated to make 
+this easy.  
+
+-*-
+2) Cast players to appropriate parts, and send out their invitations
+
+	In the following section is a description of the various character 
+parts in the game.  For a given player, you should try to choose a part 
+which he would be comfortable with, and can convincingly portray.  
+
+	Once you have decided who will be playing each part, send each 
+of them an invitation telling them the time and place of the party.  The 
+included file "Invite.doc" explains the nature of the game, and has a 
+cast list, which you can use to inform them who the other players will 
+be.  A space is also listed for the murdered character's name - you may 
+fill this in with a nonsense name in order keep them wondering who will 
+be killed.  
+
+	With each invitation, you should include a printout of their 
+character's Background Information.  This information is in the file 
+with the character's first name and the suffix ".invite".  
+
+-*-
+3) As the time approaches, prepare for the party. 
+
+	As the time approaches, you should confirm each player's 
+availability, and make sure that substitutes are found if some players 
+cannot come.  Remember that you are acting as a normal host as well - 
+perhaps providing food, drinks, and such things as make life more 
+comfortable. 
+
+-*-
+4) Read the Starting Instructions, and decide when to open Clues.  
+
+	Once the party begins, you will read the Starting Instructions, 
+and hand out the starting information to each character.  Finally, if the 
+investigation seems to be stymied or too slow, you should decide whether 
+and when to read one of the notes from the provided 'Hints' in order to 
+keep things moving. 
+
+
+-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+THE CAST
+========
+
+	Rick Martin is the murder victim in this scenario, although no 
+one will know it initially. No one will be playing this part - he is 
+listed as part of the cast as a decoy, so no one (except you) knows 
+who the murder victim will be. If you write the names of the players 
+in the introduction, make up a fictitious name for his 'player'. 
+
+	Louis Cagliostro is an MBA student at the U of C. He is quite 
+well-off and well-connected, and is widely rumored to be related to 
+the local Mafia, being groomed for some important position. This 
+part is best suited to someone who will ham up the Italian mafioso 
+part, but it is not neccessary. 
+
+	Harold Chun is an assistant professor at the U of C in Finance. 
+He is a friendly sort, known as a 'whiz kid' from his well-known 
+thesis work, but he has not done very much since then. This part is 
+fairly open - it does not require strong acting ability. 
+
+	Margaret Chun is the wife of Professor Chun, an emotional type 
+who is known to have problems with her husband. This part, also, is 
+fairly open, although there are subtleties which can be shown by a 
+good player. 
+
+	Bobby Herrara was Fiona's boyfriend, but their relationship now 
+is uncertain as she has become involved with her ex-boyfriend Rick. 
+This part is open to hamming up the jealous lover or angry Don Juan. 
+
+	Tim Kane is an overly impulsive PhD student in Finance, working 
+for Professor Chun. He shares an office with Rick Martin, a friend 
+of his. This part is open to a nervous, timid portrayal. 
+
+	Fiona McAllister is Rick's old girlfriend, whom he seems to be 
+getting back together with. This is open to a number of strong 
+emotions at the death of her lover. 
+
+	Pauline Thompson is a stranger at the party, a mysterious woman 
+who showed up to talk to Rick. This part is suited to a no-nonsense 
+business attitude, but there is plenty of room for variations and 
+subtleties. 
+
+
+
+=== ARCHIVE MEMBER business/Start.txt ===
+Starting Information
+====================
+
+	Welcome to "The Business of Murder." You are now standing 
+in the apartment of Rick Martin, expecting nothing more than 
+an informal social gathering and perhaps a movie on tape. 
+However, shortly after the seven of you are gathered, Harold 
+Chun headed to the bathroom, only to find the body of Rick 
+Martin sprawled on the floor, unmistakably dead. The back of 
+his head is bloody, and he is laying face down just inside the 
+doorway, wearing the same clothes he had on at the party. 
+
+	At this time, each of you should secretly open and read 
+the envelope marked 'Additional Information' with your 
+character's name on it. They are largely a reminder of the 
+events of the evening, in light of the gruesome crime which 
+you have stumbled on. 
+
+	To investigate further, open the package marked "Clue #1: 
+The Body". 
+
+	Included are three more Clues (#2-#4), which any player 
+may choose to open at any time. The Clues are fairly 
+neccessary information to the mystery, but each should be 
+pondered individually before moving on to the next. 
+
+
+
+
+=== ARCHIVE MEMBER business/bobby.invite.txt ===
+Bobby Herrerra
+==============
+
+		Background
+		----------
+
+	You will be playing the part of Bobby Herrerra, a recent B.A. 
+graduate from U of Chicago now working with a software firm down-
+town. Things have been pretty good until two weeks ago, when you 
+found out your girlfriend Fiona was going back to her old flame. 
+
+	You had been going out with Fiona McAllister for about five 
+months now. She's smart, glamorous, and always looking for something 
+new, but she does have some expensive tastes. Still, things were 
+going really well, but you got the distinct feeling that she was 
+disappointed in the low-budget lifestyle. Eager to please, you tried 
+for a promotion at work, putting in some extra hours. Then you found 
+out that at one of your long nights at the office, she had spent 
+with her ex-boyfriend, Rick Martin. 
+
+	Since then, she has been avoiding you, and spending more and 
+more time with him. Furious, you did some checking up on Rick. He's 
+a PhD student in Finance. You couldn't find out much about his work; 
+he's been working on something for the past two years, but you get 
+the impression he's not doing well. Still, he was doing something 
+right, because he has gotten some expensive gifts for your woman. 
+Then you heard from a friend that the wife of Rick's professor had 
+stayed at his apartment one weekend. 
+
+
+		The Party
+		---------
+
+	Armed with this knowledge, tonight, you went to an office party 
+at Rick's department which the two of them were going to. You were 
+not sure what you were going to do, but you were determined to make 
+life difficult for him. But before you had the chance, Rick got into 
+trouble on his own. Some woman he knew named Pauline showed up, and 
+he dragged her off to the stairwell to talk. 
+
+	Intrigued, you slipped off to spy on them. Unfortunately, Rick's 
+office mate was standing in the hall where you were headed, and you 
+backed off. Stymied, you went back to the party and helped yourself 
+to several beers to help you think. 
+
+	Then you heard Rick invite people to his place, and then he left 
+with Pauline. Fiona looked pretty peeved at that, and you tried to 
+work your way to talk to her, but she slipped out after him. You 
+lost track of her downstairs, so you ran to Rick's apartment on foot 
+to catch up with her. You got to the apartment just after Rick, 
+apparently, and you headed up to it, intent on a man-to-man talk 
+with him. When you got there, the door was open, but somehow neither 
+Rick nor Fiona were there. 
+
+
+
+
+=== ARCHIVE MEMBER business/bobby.start.txt ===
+Bobby Herrerra
+==============
+		Recent Events
+		-------------
+
+	In light of the recent discovery, you start to remember the past 
+evening in a bit more detail. Around seven, you were at a bar with 
+your friend, confirming what you heard about Rick. After a few 
+beers, you decided to head up to the party they were at. 
+
+	You got there at around 7:30, and fairly soon after you were 
+rejected by Fiona, who was definitely in a bad mood. About five 
+minutes later, that woman Pauline showed up. You tried to spy on 
+Rick and her when they went to the stairwell to talk, but you backed 
+down because Rick's friend Tim was there, and he saw you. 
+
+	After that, you just hung around the party for a while. You 
+talked with some guy named Louis for some time. You also helped 
+yourself to several drinks. After about an hour of this, Rick left 
+with Pauline, and Fiona left right after them. 
+
+	It took you about 10 minutes to run to the apartment, and as you 
+were going there you passed by Pauline, who was trying to park the 
+car. You slipped in through the front door as some people were 
+leaving, went up to the apartment. You found the door was open - but 
+no one seemed to be around. 
+
+	Just then, Fiona buzzed the apartment - so naturally you let her 
+in, and in turn, the two of you let in Pauline and then the others. 
+
+
+		The Others
+		----------
+
+	Fiona McAllister, of course, is your girlfriend, although she's 
+a bit confused over it right now. 
+
+	Louis Cagliostro is a guy you talked to at the party, who didn't 
+seem too friendly. 
+
+	Harold Chun is apparently Rick's professor, whose wife you heard 
+was sleeping with Rick. 
+
+	Margaret Chun is that wife, you guess. 
+
+	Tim Kane and Pauline Thampson you never heard of before tonight. 
+
+
+
+=== ARCHIVE MEMBER business/fiona.invite.txt ===
+Fiona McAllister
+================
+
+		Background
+		----------
+
+	You will be playing the part of Fiona McAllister, a second-year 
+MBA student at the University of Chicago. In general, you are a 
+highly motivated student, but lately your personal life has gotten 
+rather complicated. About five months ago, you started going out 
+with a guy named Bobby Herrerra. 
+
+	Bobby's a decent guy, but he was very possessive, and has a 
+drinking problem. He still has an apartment in Hyde Park, after 
+graduating last year, but he often stayed late at his job downtown. 
+At any rate, a few weeks ago you met up with an old ex-boyfriend, 
+Rick Martin. Rick's a PhD student in Finance whom you broke up with 
+about two and a half years ago, mainly because he just wouldn't open 
+up to you. He is extremely quiet about his feelings, his work, his 
+past - everything. Still, he is a good listener, and makes a nice 
+shoulder to rest on. He's seems alot more laid-back now, a little 
+more confident, and he even let slip that he has come into alot of 
+money somehow - but of course he won't talk about it. 
+
+	To make a long story short, you have gotten back together with 
+Rick, and Bobby is not too happy about it. He has been following you 
+around alot, and what's more, he has also been hassling Rick. 
+
+
+		The Party
+		---------
+
+	Tonight, you went with Rick to an office party by the Finance 
+department, which turned out to be something of a disaster. First of 
+all, Bobby showed up and started to harrass you. Later some woman 
+showed up, whom Rick immediately recognized, and went off to talk 
+with, leaving you with Bobby. 
+
+	Later they came back, and Rick introduced her as an old friend 
+of his, Pauline. Still, you got the feeling that there was something 
+more there. You didn't really think he was having an affair with 
+her, but he was keeping something from you. He was angry with her, 
+and maybe a little ashamed. 
+
+	To add to it, he invited a bunch of people to join him at his 
+apartment to watch some movies, and then caught a ride with her over 
+there. Soon after he left, you stepped outside to avoid Bobby and to 
+think. You decided to drive out to Rick's place, but you had to park 
+a fair distance away. Walking back, you got to his building and rang 
+up - only to find that Bobby had buzzed you in. Somehow he had 
+gotten there ahead of you, and found the apartment empty. Bobby and 
+you let the other guests in, but Rick has yet to show up. 
+
+
+
+
+=== ARCHIVE MEMBER business/fiona.start.txt ===
+Fiona McAllister
+================
+
+		Recent Events
+		-------------
+
+	In light of Rick's murder, the events of this evening come into 
+sharper focus for you. You arrived at the party with Tim when it 
+started, at 7:00. Bobby arrived at about 7:30, and Pauline arrived 
+about ten minutes later. 
+
+	Rick talked with her in the stairwell for about ten minutes, 
+arriving back just before 8:00 and introducing her. After that, he 
+started to collect people for the get-together at his place, which 
+was to start at nine. 
+
+	He spent most of the time mingling, and inviting people. You 
+talked with him for a bit, but around 8:30 Pauline showed up again. 
+Apparently they had to discuss something, so he caught a ride with 
+her. 
+
+	Just as they left, though, you saw Bobby headed towards you, so 
+you slipped out to join Rick at his apartment. It took you only five 
+minutes to drive there, and at least five more to park (and you were 
+lucky). You got to the apartment just before 9:00, and found that 
+Bobby was already there, but no one else was around. 
+
+	Pauline buzzed up soon after you got there. A few minutes later 
+Tim arrived, and Professor Chun and his wife just after. Louis 
+Cagliostro got there last, at around 9:15. 
+
+
+		The Others
+		----------
+
+	Bobby Herrerra, of course, is your jealous ex-boyfriend, who 
+currently seems more than a little drunk. 
+
+	Louis Cagliostro is a friend of Tim's, an MBA. You had heard 
+some awful rumors about his connections to the Mafia, but Rick 
+seemed pretty friendly with him anyway. 
+
+	Tim Kane is Rick's office mate. They are friends, but not 
+particularly close. 
+
+	Harold and Margaret Chun you don't really know, although you 
+have been introduced. 
+
+	Pauline Thompson is a complete mystery. You had never heard of 
+her before tonight, when Rick introduced her as a high school 
+friend. Still, you sensed there was something between them. 
+
+
+
+
+=== ARCHIVE MEMBER business/harold.invite.txt ===
+Harold Chun
+===========
+
+		Background
+		----------
+
+	You will be playing the part of Harold Chun, a young Assistant 
+Professor in the Finance Dept. of the U of Chicago Business school. 
+You came here from Harvard seven years ago, with a reputation as a 
+whiz kid for your work in Option Pricing. However, since then your 
+research has progressed very little. Still, you like it here. Your 
+teaching is fun, and you have Margaret - your wife, whom you met 
+five years ago at the Art Institute, where she works. She is a 
+wonderful woman, but slowly you two have been growing apart. She is 
+always looking for something new, it seems, and often you have 
+trouble keeping up with her. 
+
+	Meanwhile you are continuing your experimental work in Option 
+Pricing, but things are not going so well. Of course, it doesn't 
+help that your graduate students, Tim Kane and Rick Martin, have 
+done next to nothing. Tim is a con man who somehow talked you into 
+taking him. Rick, on the other hand, had seemed a promising student 
+two years ago, but after a flurry of initial work he has slowed 
+himself to a crawl for some reason. 
+
+	Now all these problems are coming to a head, since your tenure 
+is up for review. You are starting to get edgy and irritable, but 
+there's not alot you can do about it. About a month ago, you even 
+went into Rick's office once to see if he was hiding anything from 
+you, but you didn't find anything. You worried a bit that he might 
+have noticed - since only he, Tim, and you have keys to the office - 
+but if he did notice, he hasn't mentioned it. 
+
+
+		The Party
+		---------
+
+	Tonight, you went with your wife to an office party at the 
+department. You were not very much up for it, but Marge insisted 
+that you ease up for a while. You went, but didn't really enjoy 
+yourself. Margaret, meanwhile, talked it up with everyone for about 
+an hour, until she finally noticed you. You both went out to the 
+hall to talk in private. You started to mention how she was ignoring 
+you, but quickly apologized as she became upset. 
+
+	Just then, you were interrupted by Tim, who was coming out of 
+the stairwell in a rush. He talked nervously for a bit, then went 
+on, apparently not even realizing that you were having a fight. 
+After that, Margaret went back to the party, and you went outside to 
+smoke for a while. After about twenty minutes, you had calmed down 
+alot. When you got back to the party, you even agreed to go with  
+Margaret to Rick's to watch some movies. You left shortly there-
+after, driving out to his building together. 
+
+
+
+=== ARCHIVE MEMBER business/harold.start.txt ===
+Harold Chun
+===========
+
+		Recent Events
+		-------------
+
+	The shock of discovering the body has made you think some more 
+about this evenings events, as you go over them in your mind: 
+
+	You arrived at the party shortly just as it was starting at 
+7:00. After that, you mostly hung around the refreshments, exchanging 
+a few words with the other professors but mostly getting bored. It was 
+not until about 8:05 that you went over to Margaret and had your talk 
+in the stairwell. 
+
+	The shouting lasted less than a minute, but the apologies took 
+several more. You had just agreed to try to be more open when Tim 
+barged in on you out of the stairwell. He seemed to be in a rush, 
+though he did stop and talk with you for a moment before pressing on. 
+
+	After that, you went outside to smoke by yourself for a while - 
+maybe twenty minutes. By the time you got back to the party, it was 
+8:30. You worked things out with Margaret, and agreed to go with her 
+to Rick's - leaving the party around quarter to nine. It was only a 
+five minute drive to his building, but the parking was such a pain 
+you didn't get to the apartment until 9:07. 
+
+	When you arrived, Bobby, Fiona, and Pauline were already there. 
+Tim had arrived just ahead of you - in fact, you saw him as he was 
+going in the front gate. After you two, Louis arrived last, maybe 
+ten minutes later. 
+
+
+		The Others
+		----------
+
+	Margaret and Tim Kane you already know, of course. 
+
+	Louis Cagliostro is a friend of Rick's, although you remember 
+some rumor that he was connected to the Mafia somehow. 
+
+	Fiona McAllister, Bobby Herrerra, and Pauline Thompson are all 
+strangers to you - you didn't even meet them at the party. 
+
+
+=== ARCHIVE MEMBER business/louis.invite.txt ===
+Louis Cagliostro
+================
+
+		Background
+		----------
+
+	You will be playing the part of Louis Ferdinand Cagliostro, a 
+second year MBA student at the University of Chicago and a cousin to 
+Dom Guiseppe, the leader of the local Mafia. You showed a fair 
+amount of talent at school, and the Dom was apparently grooming you 
+as a manager and investment advisor whom he could trust. You did 
+well as an undergrad at the U of C, and then proceeded into the 
+Business school, having already taken several classes there. 
+
+	Some people were scared away by your reputaion, but you still 
+had your friends. Three years ago you sat in on a Option Pricing 
+class, where you met Rick Martin and Tim Kane. They were both 
+starting grad students, more practical than most of these ivory 
+tower types. They helped you out on some assignments, and you helped 
+them in return. 
+
+	About a year later, Rick came to you asking if he could borrow 
+some money. Well, alot, really. He said that he had acquired a 
+number of gambling debts, but he felt he had a fairly solid plan to 
+make it back. You gave it to him, with a firm warning that the 
+consequences of not paying could be dire. Since then, he has slowly 
+but agreeably paid back the debt, plus interest. 
+
+	Unfortunately, his office-mate Tim apparently got word of the 
+loan. He also came to you, asking for money. Unable to find a good 
+excuse, you went ahead and loaned it too him. Unfortunately, Tim has 
+been losing alot with get-rich-quick schemes, and is continually 
+late on his payments. However, he keeps trying them, and keeps 
+losing money. 
+
+
+		The Party
+		---------
+
+	Tonight, you went to an office party at the Finance department, 
+both to enjoy yourself, and to deliver a warning to Tim. At the start 
+of the party, you found he was avoiding you, so you wrote a brief note 
+which read: "Pay up or die!" You then slipped it to him while you both 
+were getting drinks. He quickly turned pale and made himself scarce. 
+Confident that the threat had had the desired effect, you began to 
+enjoy yourself more. 
+
+	Rick seemed busy alot of the time - some woman showed up looking 
+for him, which didn't really suprise you. You talked some with a guy  
+who apparently had lost his girlfriend to Rick. As the party started 
+to die down, Rick invited you and some other friends over to his 
+place to watch some videos, and you accepted. 
+
+	You stayed at the party a little longer, enjoying the free 
+drinks. After a while, though, things started to die down, so you 
+drove out to Rick's apartment. You had alot of trouble parking, and 
+thus arrived at the apartment late - only to find a crowd already 
+there, with the exception of Rick. 
+
+		Advice
+		------
+
+	Play up the Mafioso role as much as you want. If an excuse is 
+needed to investigate the murder, play up your sense of justice, and 
+your unwillingness to leave the case up to the cops. You may decide 
+to get Rick's murderer for yourself, as jail is too good for that 
+kind of scum. 
+
+	The game relies upon a willingness for the characters to 
+investigate the murder themselves, and Louis is intended to enforce 
+that. If anyone refuses to cooperate, you may threaten them into 
+compliance. Usually, a simple "Maybe you're the one who did it." 
+should suffice. 
+
+
+
+=== ARCHIVE MEMBER business/louis.start.txt ===
+Louis Cagliostro
+================
+
+		Recent Events
+		-------------
+
+	The sight of Rick's dead body has jogged your memory some, as 
+you recall the evening. 
+
+	The office party was supposed to start at seven, but you got 
+there around 7:15. First thing you did was remind Tim of his 
+responsibilities as a debtor with your note. After that, you spent a 
+while just mingling. 
+
+	Around 7:40, this woman Pauline arrived, whom Rick dragged off 
+for a while to talk with. Eventually they came back, but before you 
+could meet her she slipped off. Around then, you were being accosted 
+by this guy named Bobby, who was talking about how Rick had stolen 
+his girlfriend. 
+
+	It was around 8:10 before you got to Rick. He invited you to his 
+place for a little get-together starting at 9:00, and you accepted. 
+He said he was kindof busy, so you went back to mingling for a 
+while. You didn't notice anything unusual after that. 
+
+	It was around 8:55 when you decided to head over to Rick's, but 
+you didn't get there until 9:15, what with the parking and all. 
+
+
+		The Others
+		----------
+
+	Tim Kane you should remember as Rick's office mate, the loser 
+who owes you money. 
+
+	Fiona McAllister is an old flame of Rick's whom he's gotten back 
+together with. You heard from him that she doesn't like you very 
+much, but other than that she sounded alright. 
+
+	Harold Chun is Rick and Tim's professor, who you know vaguely - 
+although you never had him for a class. You just met his wife 
+tonight. 
+
+	Bobby Herrerra is the guy you talked to at the party, who is 
+apparently all cracked up about losing his girlfriend Fiona to Tim. 
+
+	Pauline Thompson you never heard of before tonight. 
+
+
+
+
+=== ARCHIVE MEMBER business/margaret.invite.txt ===
+Margaret Chun
+=============
+
+		Background
+		----------
+
+	You will be playing the part of Margaret Chun, an administrator 
+at the Art Institute, and wife of Professor Harold Chun of the U of 
+Chicago Business School. You met Hal, as you call him, five years 
+ago at the Institute, and married him just over a year later. 
+
+	Since then, however, he has gotten increasingly depressed over 
+his work. Apparently his research has not been going well, and he is 
+worrying about his tenure, which is up for review. He habitually 
+complains that his grad students aren't doing enough - blaming 
+everyone but himself for his problems. You have tried to get him to 
+enjoy himself more, but usually that just leads to arguments. 
+
+	You first met Rick Martin at Hal's office about eight months 
+ago, where he asked you out on a date, without knowing who you were. 
+You knew that he was one of Hal's grad students, but for some reason 
+it didn't seem to matter at the time. Perhaps it was just a matter 
+of timing, but you began to have an affair with him. Rick was the 
+quiet type, as opposed to Hal's constant complaining. 
+
+	However, about three weeks ago, Rick told you that he had to 
+stop seeing you, because he was getting back together with an old 
+girlfriend of his, Fiona. You were understandably rather peeved at 
+this abrupt good-bye, but you couldn't think of anything to do about 
+it. You just stopped talking to him, and perhaps got a little too 
+sour keeping things bottled up. 
+
+
+		The Party
+		---------
+
+	Tonight, there was an office party at your husband's department 
+which you convinced him to go to - he would get out a little, and 
+you would have a chance to talk to Rick. 
+
+	You mingled for just a while, but before you could get to Rick, 
+a strange woman showed up to talk to him. He left to talk with her 
+in private for several minutes, then returned, introducing her as 
+his old friend, Pauline Thompson. While he was busy, you ran into 
+Hal, who dragged you out to the hall, where he started to complain 
+again, at which point you just sort of exploded. After a long 
+outburst of pent-up emotion, he quickly apologized, and even agreed 
+to go to Rick's with you later. Just then, Tim (another of Hal's 
+students) interrupted you as he came out of the stairwell. He talked 
+nervously for a minute, then quickly headed back to the party. 
+
+	After that, Hal then went outside to smoke, while you cooled 
+down at the party. You talked to Rick, who invited you to a get-
+together at his place later. After a spell, Hal came back much more 
+calm and secure - he even agreed to go with you to Rick's. The two 
+of you drove there a short time later. 
+
+
+
+
+=== ARCHIVE MEMBER business/margaret.start.txt ===
+Margaret Chun
+=============
+
+		Recent Events
+		-------------
+
+	The shock of Rick's death has spurred your memory a little, 
+bringing into focus some of tonight's events: 
+
+	You and Hal were at the party just after it started at 7:00. You 
+talked with various friends there for a while. Rick was there with 
+Fiona, so you did not rush going to him. About a half an hour later, 
+this Pauline woman showed up just as you were approaching Rick. They  
+then went out into the stairwell to talk for at least ten minutes 
+before coming back. 
+
+	When they returned, he introduced her to you and Fiona. You 
+started to talk with them, but around then Hal grabbed you to talk 
+out in the hall. The argument didn't last very long. Hal quickly 
+began to apologize, and soon after Tim interrupted you as he came 
+out of the stairwell. Afterwards, at around 8:15, Hal headed outside 
+to smoke while you went back to the party to talk for a while. 
+
+	You found Rick talking with Tim, and he invited you to his 
+place, but neither of you really wanted to discuss things. Hal got 
+back around 8:35, and he seemed to have calmed down alot. You asked 
+him to go to Rick's get-together with you, and he agreed. You left 
+for Rick's around quarter to nine, but parking was such a hassle you 
+didn't get there until five after. 
+
+	When you arrived, Bobby, Fiona, and Pauline were already there. 
+Tim had arrived just ahead of you - in fact, you saw him as he was 
+going in the front gate. After you two, Louis arrived last, maybe 
+ten minutes later. 
+
+
+		The Others
+		----------
+
+	Harold Chun is your husband, of course. 
+
+	Tim Kane is Rick's office-mate - another of Hal's students - 
+whom you have occaisionally seen around. Neither Rick nor Hal think 
+very much of him. 
+
+	Fiona McAllister is Rick's ex-girlfriend whom he returned to, 
+who you had heard of but never met until today. 
+
+	Louis Cagliostro you seem recall was a friend of Rick's, whom he 
+mentioned in passing. 
+
+	Pauline Thompson and Bobby Herrerra you have never heard of. 
+
+
+=== ARCHIVE MEMBER business/pauline.invite.txt ===
+Pauline Thompson
+================
+
+		Background
+		----------
+
+	You will be playing the part of Pauline Thompson, currently an 
+assistant in a consulting firm in Chicago, in the same mediocre 
+position you have had for the past two years. You have kept it 
+because it gives you the free time and access you need to work with 
+your secret. 
+
+	The secret starts with your growing up poor in a rich Chicago 
+suburb, where one of your few friends was a guy named Rick Martin. 
+After high school, his parents put him through Stanford, while you 
+worked your way through Northwestern. Still, you two stayed in 
+occaisional contact. Six years later, he was doing his PhD in 
+Finance at U of Chicago, while you were working twelve-hour days on 
+Wall street. He called you, saying he had found a money machine in 
+Option Pricing, but he needed a partner in the business world. 
+Naturally, you jumped at the chance. 
+
+	In working on his thesis, Rick had come up with a better alter-
+native to the Black-Scholes Option Pricing formula. He borrowed alot 
+of cash from some Italian friend of his in the B-school, and 
+covertly sent this to you as starting capital. Soon you were in 
+business. You had to quit your job for one which gave you the time 
+you needed, and Rick had to continue to make excuses to delay 
+publishing his thesis. 
+
+	Recently, Rick has begun to worry about his problems - he was 
+running out of excuses, for both his thesis advisor and his friend 
+Louis (whom he borrowed from). Last week, he said he was going to 
+work on a rough draft of his thesis, and you said that you two 
+should discuss it first. However, you have been unable to contact 
+him since then, and he hasn't returned your calls. Getting a little 
+worried, you decided to visit him at the office this evening. 
+
+
+		The Party
+		---------
+
+	As it turns out, there was an office party at Rick's department 
+when you came in which you walked in on. Not wanting to appear 
+suspicious, you mingled some, trying to appear inconspicuous before 
+slipping out. Then Rick showed up, and grabbed your arm, dragging 
+you out through the hall into the stairwell to talk. "What the hell 
+are you doing here?", he demanded. "What are you doing with your 
+thesis?" you asked back. He explained that if he did not turn in his 
+rough draft in the next month, then he would be kicked out of the 
+program. 
+
+	"Who cares about the degree?", you asked. "If you keep the 
+secret to himself, you can make alot more than what you can as a 
+post-grad." 
+
+	"But my reputation will be ruined, and once people catch on to 
+this thing, I'll be out a career." he replied. The argument 
+continued for a few minutes. Finally he said, "Alright, look. I'm 
+having some of my friends over to my place tonight. Why don't you 
+join us, and I can introduce you as an old friend. We'll go back to 
+the party, try to look casual. Look, here's my office keys. While I 
+collect them together, why don't you pick up my data disk from the 
+office. It's on my desk, labelled 'Data Disk #5'. After the get-
+together, we can discuss this more informed." 
+
+	So, indeed, you went back with him to the party, talking like 
+old friends (which you are). While he collected his friends for the 
+get-together, you slipped out to his office upstairs. You got into 
+the office alright, and the disk was easy to find, since the disk 
+box was already open and the contents were spread out on the desk, 
+and there was nothing else on the desk except a marble paperweight 
+on a pile of letters. 
+
+	Going back downstairs, you got a little lost as you went one 
+floor too far on the stairwell, but eventurally you got back to meet 
+Rick at the edge of the party. He said he was headed back to his 
+apartment, and you offered him a ride. He kissed his girlfriend 
+Fiona good-bye, and caught a ride back to his apartment with you. On 
+the way to the car you gave back his keys and the disk, but he said 
+he didn't want to talk about it until later. He had to go to the 
+bathroom, so you dropped him off at his apartment, and then hunted 
+for a parking space for a while. Eventually, you found one, and you 
+were let into the apartment by Fiona and her friend Bobby, who had 
+gotten there ahead of you. 
+
+
+		Advice
+		------
+
+	Remember that you are a stranger to everyone at the party except 
+for Rick. You know from Rick that Fiona is an ex-girlfriend of his, 
+whom he is apparently getting back together with. Also, you know 
+that his advisor, Professor Chun, has been putting pressure on him 
+to reveal his thesis work. Other than that, his friends are unknown 
+to you (and you to them). 
+
+	As far as personality, take whatever direction suits you. A bit 
+of resentment or perhaps condescension at rich academics would be 
+fine, a no-nonsense business attitude perhaps, and maybe even a bit 
+of jealousy towards Rick's new old flame. There's no need to have 
+the part played in any particular direction, so you don't have to 
+act it up unless you want to. 
+
+
+
+
+=== ARCHIVE MEMBER business/pauline.start.txt ===
+Pauline Thompson
+================
+
+		Recent Events
+		-------------
+
+	Now that the shock has abated a bit, you are able to think a bit 
+more clearly about tonights events, going over them in your mind. 
+
+	As you recall, you arrived at the party at about 7:40, and found 
+Rick almost immediately. He dragged you off to the stairwell, where 
+you talked for about 15 minutes. You two argued loudly for a while, 
+until finally you agreed to go get the data disk and discuss it 
+later. He gave you his office keys and then went with you back to 
+the party. 
+
+	There he introduced you to Margaret and Fiona. After a brief 
+introduction, at about five after eight you slipped off to get the 
+disk while he continued to mingle. You got to the office and grabbed 
+the disk, then headed back down to the party. You were delayed 
+slightly going to the wrong floor, but got back around 8:25 and left 
+to drive Rick back to his apartment. 
+
+	On the ride there, you returned his keys and the disk, but 
+didn't say much. You passed by the apartment at 8:45, looking for a 
+place to park, when Rick asked to be dropped off because he had to 
+use the bathroom. After that, it took you at least fifteen minutes 
+to park your car, arriving at the apartment just after 9:00. There, 
+you found Bobby and Fiona already there, but Rick was somehow gone. 
+Tim, Harold, and Margaret arrived perhaps five minutes after you. 
+Loius arrived last, at around 9:15. 
+
+
+		The Others
+		----------
+
+	You were introduced to Fiona McAllister and Margaret Chun at 
+the party, but you don't really know anything about them except their 
+names. 
+
+	Harold Chun, you gather, is Margaret's husband, and Rick's 
+professor - the one he claimed was putting pressure on him to reveal 
+his work. 
+
+	Loius Cagliostro is a stranger to you, but you are beginning 
+to think that perhaps he is related to the infamous Cagliostro crime 
+syndicate in Chicago which you read about. 
+
+	Bobby Herrerra and Tim Kane you have never heard of before. 
+
+
+=== ARCHIVE MEMBER business/tim.invite.txt ===
+Tim Kane
+========
+
+		Background
+		----------
+
+	You will be playing the part of Tim Kane, a PhD candidate in 
+Finance at the U of Chicago. It's a fairly impressive position, but 
+you are just barely scraped by in getting there and staying there. 
+Your problem is that you are too impulsive. Since getting here, you 
+have gotten into a variety of get-rich-quick schemes which have all 
+failed to pan out, and your debts are piling up. 
+
+	Currently you are doing your thesis in Option Pricing with Prof. 
+Harold Chun. You started it just this year, going through experimen-
+tal data. You share an office with Rick Martin, another of Chun's 
+students. A while ago, he seemed a promising student, but he's done 
+very little in the past two years, after a flurry of work early on. 
+
+	However, despite your sharing an office and spending time 
+together, you don't know a whole lot about Rick. Ever since you met 
+him, he seemed very bright but equally secretive. You have several 
+mutual friends, among them Louis Cagliostro. Louis is rich and well 
+connected, and is rumored to be a member of the local Mafia. 
+
+	About two years ago, you got the impression that Rick had 
+borrowed alot of money from Louis, although of course he wouldn't 
+talk about it. Inspired, you somehow got Louis to loan you ten 
+thousand dollars for your own investment schemes. Unfortunately, 
+your ideas have ended up losing you money, and by now your funds and 
+your time are running out. You have less than $6,000 - and losing 
+all of that may well break you. 
+
+
+		The Party
+		---------
+
+	Tonight, you went to an office party at the Finance department. 
+thinking it might get your mind off of your problems. Then you saw 
+Louis there. You tried to subtlely avoid him, but soon he walked by 
+and slipped a note to you. All it said was, "Pay up or die!" From 
+then on, you stayed at the edge of the party, and tried to remain 
+inconspicuous so that people wouldn't notice your rising panic. 
+
+	Shortly, you noticed Rick and some woman slip out past you 
+through the hall to the stairwell. Intrigued, you followed and stood 
+by the stairwell door, listening in. You don't remember the details, 
+but the gist was this: Rick had found a money machine in Option 
+Pricing, and this woman was his partner - who had been using it for 
+the past two years to make them a fortune. The woman, Pauline, 
+wanted Rick to quit the PhD program - but Rick wanted to gain 
+recognition and publish this discovery as his thesis. He gave 
+Pauline his office keys and told her to get a disk from his desk 
+which had all the data on his work.  
+
+	While you were listening, you heard a sound at the end of the 
+hall, and saw a guy - Bob, you recalled - entering the hall. You 
+turned to face him, but he backed down for some reason and went back 
+to the party before you could make an excuse. Just then you heard 
+Rick and Pauline preparing to leave, so you quickly turned and 
+headed for the bathroom. When they went back to the party, you spun 
+around and headed up to the office. You were intent on finding that 
+disk as a way to pay off your debt and thus save your skin. 
+
+	Once there, you started to search through Rick's desk while 
+making as little light and noise as possible. You remembered it was 
+labelled something inconspicious, maybe "Data Disk", but you had 
+trouble finding which one it was. Then you heard someone coming. 
+Quickly you hid behind your desk. In came Pauline, who swiftly found 
+a disk and walked out with it. 
+
+	For a moment you were stunned, but then you grabbed a marble 
+paperweight off the desk and rushed out into the hall, intending to 
+knock her out and take the disk for yourself. You took the stair-
+well, hoping to catch her before she got back to the party. Unfortu-
+nately, on the way back you ran into Prof. Chun and his wife, who 
+were talking in the hall for some reason. Quickly you hid the block 
+and tried to appear normal. Nervously, you chatted with them for a 
+bit, losing track of her. As you got back to the party, you ran into 
+Rick, who invited you to his place for a get-together at 9:00. Still 
+a little shaken up, you just watched him as he left with Pauline. 
+
+
+		The Murder
+		----------
+
+	Rushing out to your car, you drove after, following them to 
+Rick's apartment. There Rick got out, while Pauline drove on to look 
+for a parking space. You parked illegally by the corner, and rushed 
+after Rick into the apartment complex. You caught the front door 
+behind him before it closed, but he was apparently in a rush, and he 
+took the elevator before you could catch up. 
+
+	After catching your breath, you took the stairs. When you got to 
+his apartment, you found that he had left the door open. You took 
+out the paperweight in your pocket, and went inside. You caught him 
+just as he was entering the bathroom, and hit him on the back of the 
+head - intending to knock him out before he realized who you were. 
+He fell heavily, and crashed his head on the floor. You searched him 
+and found the disk, but you also noticed that he was no longer 
+breathing. You panicked, dropping the weight. Thinking quickly, you 
+dropped the death-threat that you got from Louis beside the body, 
+and closed the bathroom door. You then slipped out onto the fire 
+escape and ran down. 
+
+	As you reached the bottom, your thoughts had cleared a little. 
+You had to act as if nothing had happened. You spent some time 
+collecting your thoughts, then walked around to the front of the 
+building, pressed the buzzer, and went up to join the party. 
+
+
+		Advice
+		------
+
+	Obviously, you play a very important role in this game. You 
+should lie so as to throw suspicion off of yourself, but you cannot 
+allow yourself to be caught in lying, or the jig will be up. In 
+general, don't stretch it. You will be probably be caught eventually 
+in this game, and that's fine. 
+
+	Important things to remember are: if confronted by Louis about 
+the note, be sure to admit that he did write you a note like that, 
+but say that you dropped it at the party - anyone could have picked 
+it up. That way, the only thing the note shows is that Louis is a 
+dangerous man. Otherwise, Louis will know that you are lying, and he 
+will probably kill you before you make it to jail. 
+
+
+
+
+=== ARCHIVE MEMBER business/tim.start.txt ===
+Tim Kane
+========
+
+		Recent Events
+		-------------
+
+	Now that you have a chance to think, you are going over the 
+things which you did this evening, seeing if you forgot anything. 
+You have to decide on a story to stick to - where you were at 
+various times and what you were doing. 
+
+	The office party started at 7:00. You got the note from Louis by 
+7:15. Pauline arrived around 7:40. 
+
+	Now Bobby saw you outside the stairwell, so you will have to 
+explain why you were there, and where you went after that. (Remember 
+that in reality you went up to the office, and then ran after 
+Pauline back to the party). 
+
+	You ran into Professor Chun and his wife at maybe 8:15, and 
+returned to the party. You don't think anyone saw you 15 minutes 
+later, when you followed Rick and Pauline back to his apartment, so 
+maybe you can say that you were still at the party. 
+
+	It was around 8:45 when the murder occurred. You escaped down 
+the fire escape maybe five minutes later, took a long breather, and 
+went back to the apartment, arriving at 9:07. Bobby, Fiona, and 
+Pauline were already there. Harold and Margaret arrived right behind 
+you, and Loius arrived last, at about 9:15. 
+
+
+		The Others
+		----------
+
+	Loius Cagliostro is your main problem now. Ever since you 
+dropped that note, you've been thinking it's a bad idea. 
+
+	Pauline Thompson you're not sure about. 
+
+	Bobby Herrera is the guy who saw you in the hall outside of the 
+stairwell. Since he's here, you had better think of a good excuse 
+for being there. 
+
+	Harold Chun is your professor, of course. 
+
+	Fiona McAllister is Rick's ex-girlfriend, but you doubt she 
+knows anything about what he was doing. 
+
+
+

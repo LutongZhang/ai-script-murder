@@ -1,0 +1,2354 @@
+{
+  "game": {
+    "schemaVersion": 1,
+    "scriptId": "game_of_scandal",
+    "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+    "version": 47,
+    "data": {
+      "sessionId": "796b0fbc-119a-4bb3-8664-4188456bf5c0",
+      "responses": {
+        "rowan": "01a20696-7069-7581-8ed5-df8138724a7e/01a20696-70d0-77e3-8da4-1c0483e359b9",
+        "grimes": "01a20696-3ce1-7463-ba34-522973189c98/01a20696-3d4f-7142-829f-ee2d2bae4172",
+        "finch": "01a20696-0d6d-7152-ac78-825889ae91d4/01a20696-0dd4-7523-96a0-0252262667ae",
+        "charles": "01a20696-d431-7ec0-b101-285f95ef430a/01a20696-d49b-7543-a4c2-c290b56c6fc1"
+      },
+      "player": "penny",
+      "playMode": "killer",
+      "phase": 7,
+      "hands": {
+        "finch": [],
+        "grimes": [
+          "grimes_dining",
+          "grimes_repayment"
+        ],
+        "rowan": [
+          "rowan_absence",
+          "rowan_parting"
+        ],
+        "charles": [
+          "charles_blur",
+          "charles_future"
+        ],
+        "penny": [
+          "body",
+          "grimes_dining",
+          "grimes_repayment",
+          "penny_service",
+          "penny_threat",
+          "rowan_absence",
+          "rowan_parting"
+        ]
+      },
+      "public": [
+        "body",
+        "charles_blur",
+        "charles_future",
+        "dessert_visit",
+        "engagement",
+        "grimes_dining",
+        "grimes_repayment",
+        "renewal_note",
+        "rowan_absence",
+        "rowan_parting"
+      ],
+      "privateChats": {
+        "finch": [],
+        "grimes": [
+          {
+            "npcId": "grimes",
+            "npcName": "格莱姆斯夫人",
+            "question": "夫人，公爵夫人宴前签了一年续聘，开宴前你与罗恩、查尔斯、莉莉看过我介绍的陈列。参观结束后我回厨房备菜、准备上菜；没人全程看着我，我也不知道莉莉后来去见谁。请你说说你今晚与莉莉的关系、是否发生不快，以及准备餐厅到发现尸体的经过。哪些是你亲见，哪些没有人证？",
+            "response": "莉莉还在哈林顿家帮工时我对她只有模糊印象，后来她常来庄园才熟起来，从没红过脸——她能和查尔斯订婚，我是真心替她高兴。你问我举止为什么反常，这条我愿意私下说清楚：就是「格莱姆斯落空的报偿」，我服务三十年，原指望能得一笔回报，今晚却收到消息说全没指望了，心里乱得很，但这事跟莉莉无关。至于「格莱姆斯的餐厅工作」，命案那会儿我在餐厅摆桌、安排上菜，没人全程看着我；后来进储藏室，才看见她还温热的身子和胸口四处刺伤。发现尸体那一幕是我亲见，其余的我拿不出旁证，也不会硬编。你在厨房那边，可留意到谁往储藏室去过？",
+            "evidenceIds": [
+              "grimes_dining",
+              "grimes_repayment"
+            ]
+          }
+        ],
+        "rowan": [
+          {
+            "npcId": "rowan",
+            "npcName": "罗恩·彼得斯",
+            "question": "罗恩，先把你自己的经历讲清楚：你如何认识莉莉，今晚你和她有过什么谈话或不快？共同参观陈列之后到发现她出事，你自己做了什么，哪些有人在场、哪些只是你自己知道？记不清的地点和时长就说记不清，我没有看见你后来的行动。",
+            "response": "我跟莉莉是她头一回来庄园时认识的。她要往上走了，却还肯停下来跟我这样的人说话，我就……记在心里了。后来她每次来看查尔斯，都会找我聊几句，我承认我对她动了心。\n\n今晚稍早，我们谈过一次，挺难过的。她知道我的心意，也说订了婚，我们这种不般配的交情不能再这样下去了——这条线索叫「罗恩与莉莉的伤心谈话」，没什么好瞒的。我心都碎了，但我看得出来她是真心爱查尔斯，我只盼她好。\n\n开宴前那次陈列参观，是格莱姆斯、查尔斯、莉莉和我一起进去的，你介绍的甜点，大家都在场。参观完回晚宴，之后莉莉去了哪儿、见了谁，我真不知道，也没听说她收到什么私人邀请。\n\n我自己呢，晚宴上大部分时间都跟人在一起；中间有一阵子情绪撑不住，独自走开缓了缓——这条是「罗恩短暂整理情绪」。可我得说实话，那一阵具体在哪儿、待了多久，我记不清，也没有人能替我作证。我没碰她，也没杀她。你呢，陈列之后你在哪儿、忙什么？",
+            "evidenceIds": [
+              "rowan_absence",
+              "rowan_parting"
+            ]
+          }
+        ],
+        "charles": []
+      },
+      "board": [
+        {
+          "id": 0,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "这是案前筹备改编，不是原作复盘。案件尚未发生，读本后选择计划；选择后今晚的事件才发生，其他角色依据实际经历推理。",
+          "phase": 1,
+          "evidenceIds": []
+        },
+        {
+          "id": 1,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "案件尚未发生。选择一次执行方案，再推进让计划成为实际事件；不能在案后改写目击。",
+          "phase": 2,
+          "evidenceIds": []
+        },
+        {
+          "id": 2,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "已选择「请求续聘，开放甜点陈列」。计划已执行，案件发生；请重新阅读实际经历，再进入调查。",
+          "phase": 2,
+          "evidenceIds": []
+        },
+        {
+          "id": 3,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "找一位角色交换信息、试探立场，或者争取一个盟友。",
+          "phase": 3,
+          "evidenceIds": []
+        },
+        {
+          "id": 4,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "搜索地点。带回的线索先只属于你。",
+          "phase": 4,
+          "evidenceIds": []
+        },
+        {
+          "id": 5,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "核对续聘、共同参观与晚宴空档；私人争执公开后，管家和调查者可补查菜单单据，独立质询和投票。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 6,
+          "speakerId": "finch",
+          "speakerName": "芬奇夫人",
+          "text": "诸位，我受公爵夫人所托来查清这件事，不是来羞辱谁。莉莉死在食品储藏室，胸口四处刺伤，尸体尚温，说明她遇害离现在并不久。开宴前那间储藏室临时做了甜点陈列，格莱姆斯夫人、罗恩、查尔斯和莉莉都进去看过，佩妮负责介绍——但参观之后命案才发生，这段空档每个人都得说清楚。我想先请各位讲讲，参观结束到宴会进行中，你们各自去了哪里、做了什么？谁先开始都可以。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 7,
+          "speakerId": "grimes",
+          "speakerName": "格莱姆斯夫人",
+          "text": "芬奇夫人，我先交代。参观完陈列我就回餐厅摆桌、安排上菜，一直忙着——这条是「格莱姆斯的餐厅工作」，没人全程看着我，我不硬撑什么不在场证明。后来去储藏室取东西，才看见莉莉还温热、胸口四处刺伤，那一幕是我亲见的。今晚若有人觉得我神色不对，我也不瞒：「格莱姆斯落空的报偿」，服务三十年指望的一笔回报当晚落了空，心乱得很，但这事跟莉莉无关。我倒想问问，参观散了之后到宴会中间，谁留意过储藏室那一带有人进出？",
+          "phase": 5,
+          "evidenceIds": [
+            "grimes_dining",
+            "grimes_repayment"
+          ]
+        },
+        {
+          "id": 8,
+          "speakerId": "rowan",
+          "speakerName": "罗恩·彼得斯",
+          "text": "我也把自己的那段说清楚。开宴前的陈列参观，格莱姆斯、查尔斯、莉莉和我都在，是佩妮介绍的，这点大家能互相核对。可参观散了之后，我没留意谁往储藏室那边去过，也不知道莉莉后来收到过私人邀请。晚宴上我大部分时间跟人在一起，中间有一阵情绪撑不住，独自走开缓了缓——这条叫「罗恩短暂整理情绪」，具体在哪儿、待了多久我记不清，也没有人作证，我不拿它硬装不在场证明。还有，今晚稍早莉莉和我有过一次伤心谈话，线索是「罗恩与莉莉的伤心谈话」：她订了婚，说我们这种不般配的交情不能再继续，我难受，但只盼她好。我想先问一句：谁是最后一个见到莉莉还活着的人？",
+          "phase": 5,
+          "evidenceIds": [
+            "rowan_absence",
+            "rowan_parting"
+          ]
+        },
+        {
+          "id": 9,
+          "speakerId": "charles",
+          "speakerName": "查尔斯·洛金汉",
+          "text": "我……我说不清。命案那会儿我就在宾客中间聊着，可脑子全乱了，记不准到底在跟谁说话——这条是「查尔斯模糊的交谈记忆」，我拿不出证人，也不硬编一个。有件事得让你们知道：我是真心要娶莉莉的，已经打定主意放弃爵位的继承，跟她隐姓埋名过简单日子——「查尔斯放弃爵位的决定」。外面都说我不情愿结婚，那是过去，不是今晚。我没跟她吵过，也没碰过她。罗恩问谁最后见她活着，我只在开宴前的陈列参观见过她，之后就不知道她去了哪儿。佩妮，陈列是你介绍的，参观散了之后她还回来过吗？",
+          "phase": 5,
+          "evidenceIds": [
+            "charles_blur",
+            "charles_future"
+          ]
+        },
+        {
+          "id": 10,
+          "speakerId": "penny",
+          "speakerName": "佩妮·弗伦奇",
+          "text": "查尔斯，我最后见莉莉活着，是开宴前你们四人一起看陈列的时候。参观散了之后我回厨房备菜、安排出餐，没见她再回来，也没亲眼看见谁带她进去。我拿不出全程人证，不会请你们替我补一个。工作安排由公爵夫人决定，宴前签的一年续聘已经公开，订婚没有取消它；共同参观也只能证明当时大家在场，不能证明后来谁清白。现在格莱姆斯说报偿当晚落空、独自忙餐厅，罗恩说当晚被划清关系、曾独处，查尔斯记不准交谈对象，我的工作空档也要同样核对。伤情只证明刺伤，不证明刀的主人，也没有谁离现场最近的测量。罗恩，请把那次谈话和随后独处的先后再确认一下；其他人若有亲见的进出就请说，没有就不要推成目击。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 11,
+          "speakerId": "grimes",
+          "speakerName": "格莱姆斯夫人",
+          "text": "佩妮这话有道理，伤情确实定不了刀是谁的，我不拿这个压人。可有一点想请你说清楚：那间储藏室连着服务区，开宴后谁还能从后厨那边绕进去？你一直在厨房备菜，从参观散掉到我发现尸体这段，有没有留意到有人从你那边进出过服务通道？我没别的意思，只是想把那片进出的人排一排。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 12,
+          "speakerId": "rowan",
+          "speakerName": "罗恩·彼得斯",
+          "text": "佩妮，我把先后说清楚：那次伤心谈话是今晚稍早的事，发生在晚宴进行当中；我独自走开缓情绪是在那之后，也是晚宴中间。两处都没有精确钟点，也没人作证，我不拿它充不在场证明。至于服务区那条通道，我整晚没往那边去过，也没留意谁进出。格莱姆斯问的那点——佩妮你一直在厨房，可曾看见什么人从后厨绕去储藏室？",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 13,
+          "speakerId": "charles",
+          "speakerName": "查尔斯·洛金汉",
+          "text": "佩妮，大家的空档都在一一核对，你那段也不能跳过去。你说参观散了就回厨房备菜——从陈列散掉，到格莱姆斯发现尸体，这中间你有没有离开过厨房、往服务区走过？那间屋子只有你后厨那边能绕进去，你得说清楚。我不是认定你怎样，只是莉莉死在那儿，谁能接近那间屋子，我们总得先弄明白。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 14,
+          "speakerId": "finch",
+          "speakerName": "芬奇夫人",
+          "text": "佩妮，查尔斯问的正是我也想弄清楚的。储藏室连着服务区，后厨又是最容易绕进去的一侧——你说参观散了就回厨房备菜，可从那时到格莱姆斯发现尸体，你有没有离开过厨房一步？哪怕去取东西、传话、倒垃圾，都算。这段没人替你作证，你得自己把它说扎实。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 15,
+          "speakerId": "penny",
+          "speakerName": "佩妮·弗伦奇",
+          "text": "逐项回答：我不是一直站在灶边，参观结束后回厨房备菜，之后在厨房和服务区域之间出餐；没有连续看着我的人，我也没看见莉莉后来回来，不能为别人证明行踪。格莱姆斯问通道进出，我没有能确定身份的目击可报告。查尔斯所说只有后厨能进、芬奇所说哪一侧最容易，现有经历都没有提供排他入口或距离依据，不能把推测当新证据；开宴前你们确实都进去过。续聘已签，不能再把婚事当成本年度工作立即取消。罗恩已确认当晚伤心谈话在先、无人作证的独处在后，但没有具体时刻，不能自动与死亡重合。格莱姆斯的经济损失、餐厅空档和我的服务空档同样需要判断，查尔斯的记忆也没有核验。没有目击和凶器身份鉴定，我不会声称谁已被证明有罪，请各自按实际材料指认。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 16,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "独立投票。其他人的选择会在所有投票结束后一起揭晓。",
+          "phase": 6,
+          "evidenceIds": []
+        },
+        {
+          "id": 17,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "所有人的指认已经完成。现在同时揭晓投票与真相。",
+          "phase": 7,
+          "evidenceIds": []
+        }
+      ],
+      "memories": {
+        "rowan": "投票阶段，我独立指认佩妮。确知事实：我自己无罪；莉莉死在储藏室、胸口四处刺伤、尸体尚温；开宴前陈列参观由佩妮介绍，格莱姆斯、查尔斯、莉莉和我共同在场，参观后命案才发生。怀疑依据（未经证实）：佩妮一直在厨房一侧，从参观散掉到格莱姆斯发现尸体这段拿不出连续证人，面对质询也说不清是否离开过厨房往服务区/储藏室方向去过；她作为陈列介绍者熟悉该空间与入口。局限：无目击、无凶器身份鉴定、无指纹或血迹去向，不能把刺伤直接定为厨刀或厨师所为；格莱姆斯的餐厅空档、查尔斯的模糊记忆、我自己的独处都没有完全核实，不能说已排除他人机会。未编造任何目击、供认或物证。",
+        "grimes": "第六幕独立投票。我依据自身经历与公聊投佩妮：她介绍陈列、最熟悉储藏室/服务区出入；自述参观散后在厨房与服务区之间出餐，无人全程目击，也未能报告通道进出。明确保留局限：伤情不能定刀主，无凶器身份鉴定、无精确死亡钟点；罗恩（伤心谈话后独处，地点时刻不明）与查尔斯（交谈对象记不准）的机会均未排除，不能把未核实行踪当成已排除。我未亲见任何人行凶，也没有新增目击或供认。",
+        "finch": "进入指认阶段，已独立投票给佩妮。依据：确知事实仅为莉莉死于储藏室、四处刺伤、四人空档均未被覆盖；佩妮的厨房邻近服务区，她独自在厨房与服务区间出餐无连续人证，且对芬奇追问是否离开过厨房一步时回避具体（只说没有连续看着她的人、不能为别人证明行踪，未正面回答自己是否离开）。局限：无目击、无凶器身份鉴定、无精确死亡时刻，也未排除其他人更早接触现场或准备作案的可能，属机会与位置嫌疑而非定罪。已按规则说明判断有限。",
+        "charles": "指认阶段：我（查尔斯）基于公开材料投佩妮。理由仅用本人确知事实——莉莉死在储藏室、参观在命案之前、佩妮在厨房与服务区出餐且无连续人证、她在被追问时未说清是否离开厨房；未将动机当已证实作案，未凭空补造通道、目击或凶器鉴定，也未声称排除他人机会。保留判断有限的表述。"
+      },
+      "emotions": {
+        "rowan": "紧绷",
+        "grimes": "紧绷",
+        "finch": "冷静",
+        "charles": "紧绷"
+      },
+      "searched": [
+        "pantry"
+      ],
+      "pending": [],
+      "discussionCount": 2,
+      "votes": {
+        "penny": {
+          "targetId": "rowan",
+          "reason": "玩家的独立指认"
+        },
+        "finch": {
+          "targetId": "penny",
+          "reason": "我指认佩妮。确知的只有：莉莉死在储藏室，胸口四处刺伤；从参观散掉到发现尸体，四人都没有完整的不在场证明。相比之下，储藏室连着服务区、可从后厨一侧绕入，而佩妮独自在厨房与服务区间出餐，无人能证她不曾离开，被追问是否离开厨房时也始终回避具体。但这只是位置与机会上的怀疑，没有目击或凶器鉴定，证据并不充分；若她清白，我欠她一个道歉。"
+        },
+        "grimes": {
+          "targetId": "penny",
+          "reason": "我投佩妮。确知的是：莉莉死在连着服务区的储藏室，参观陈列是她介绍、她最熟悉那片出入；她自述参观散后就在厨房与服务区之间出餐，无人全程看着，也说不出那段有谁进出。这只是嫌疑，不是已证实——伤情定不了刀主，别人的空档也没核死，罗恩、查尔斯的机会都没完全排除。但现有线索里能反复接近现场一侧的，只有她。"
+        },
+        "rowan": {
+          "targetId": "penny",
+          "reason": "我没杀莉莉，这点我清楚。确知的只有：她死在储藏室，参观陈列时是佩妮介绍的，那间屋连着服务区。我怀疑佩妮，是因为她一直在厨房一带，从参观散掉到出事这段拿不出证人，也说不清是否离开过厨房往那边去过。没有目击、没有凶器鉴定，这只是我眼下最有根据的判断，别人的空档也没全核实。"
+        },
+        "charles": {
+          "targetId": "penny",
+          "reason": "我指认佩妮。确知的是：莉莉死在储藏室，胸口四处刺伤；开宴前我们都参观过那里，但命案发生在参观散后，这段空档无人能排除。佩妮是唯一在厨房与服务区域之间出餐的人，承认没有连续人证、也说不清是否离开过厨房。其余人或在餐厅，或在宾客间，离那片服务区域都不如她近。我没亲见她动手，凶器也没有鉴定，这只是基于机会与她回避空档的判断，信息有限，但目前她嫌疑最大。"
+        }
+      },
+      "initiativeQueue": [],
+      "privateInvitations": [],
+      "phaseSearches": {
+        "search": 1
+      },
+      "storyVariant": "challenge",
+      "chosenId": "open_dessert",
+      "followups": []
+    }
+  },
+  "requests": {
+    "setup-1": {
+      "action": "start",
+      "args": {
+        "mode": "killer",
+        "variant": "challenge"
+      },
+      "request": "setup-1",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "reading",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 0,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "这是案前筹备改编，不是原作复盘。案件尚未发生，读本后选择计划；选择后今晚的事件才发生，其他角色依据实际经历推理。",
+          "phase": 1,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [],
+      "publicIds": [],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": null
+      },
+      "activeCaseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "visibleState": {
+        "case": {
+          "id": "game_of_scandal",
+          "title": "丑闻游戏：洛金汉订婚宴",
+          "subtitle": "五人原作选角版 · 厨师的立场",
+          "summary": "命案尚未发生。你可请求续聘并改为开放甜点陈列，或选择完整原作的私下厨房路线。选择后重读今晚实际经历；共同参观不是全程人证，私人约见仍留下可搜的材料。NPC独立投票。",
+          "tags": [
+            "维多利亚时代",
+            "订婚宴",
+            "五人原作选角",
+            "秘密指认"
+          ],
+          "duration": "约 30–60 分钟",
+          "difficulty": "入门 · 口供博弈",
+          "theme": "manor",
+          "locationLabel": "洛金汉庄园",
+          "searchLimit": 1,
+          "playerCount": 5,
+          "availability": {
+            "status": "ready",
+            "note": "完整46页原始材料已取得。采用出版方允许的五人规模和固定佩妮凶手分支；原文预设问答已转为事实与应对原则，对话由AI实时生成。"
+          },
+          "source": {
+            "title": "A Game of Scandal — Murder Mystery Pack",
+            "publisher": "Scholastic / Laura Wood（Twinkl公开PDF分发）",
+            "language": "英语原文，中文适配",
+            "url": "https://d3ddkgxe55ca6c.cloudfront.net/assets/t1738751666/a/8f/7b/murder-mystery-pack-game-of-scandal-2325629.pdf",
+            "localFile": "research/script_sources/ten_levels/additional_sources/game_of_scandal/game.pdf",
+            "localText": "research/script_sources/ten_levels/additional_sources/game_of_scandal/game.txt",
+            "sha256": "e139c42263866301c941bd1ff00141f591eaeef442fcf84aa586365ae8ac046f",
+            "completeness": "46页完整包，含组织规则、全部12名嫌疑人的有罪/无罪私人问答、主持人开场和各凶手解答。本局五席用到实际PDF第3–6、10–12、17–23、29–30、44–45页。",
+            "note": "原作允许5–13人，查尔斯须在场。本局选芬奇、格莱姆斯、罗恩、查尔斯、佩妮五席；固定佩妮有罪，其余采用无罪事实。没有把其他角色的有罪分支混入本局。原作公开举手指认改为系统秘密独立投票，最高票唯一指认；未唯一指认真凶即脱身。原本逐字朗读的问答和结案台词只提取事实，不用预设NPC台词。芬奇不读取答案或抽签结果。个人胜负目标是流程适配，未添原作没有的现场证据。公开可读不等于商业转载授权。"
+          },
+          "mode": {
+            "id": "classic",
+            "label": "六幕剧本杀",
+            "phases": [
+              {
+                "id": "reading",
+                "kind": "reading",
+                "label": "读本",
+                "objective": "读完你的剧本。你也有秘密，不必把所有事情都告诉别人。",
+                "actions": []
+              },
+              {
+                "id": "private",
+                "kind": "exchange",
+                "label": "私聊",
+                "objective": "找一位角色交换信息、试探立场，或者争取一个盟友。",
+                "actions": [
+                  "private",
+                  "initiative"
+                ]
+              },
+              {
+                "id": "search",
+                "kind": "search",
+                "label": "搜证",
+                "objective": "搜索地点。带回的线索先只属于你。",
+                "actions": [
+                  "private",
+                  "initiative",
+                  "search"
+                ]
+              },
+              {
+                "id": "discussion",
+                "kind": "discussion",
+                "label": "公聊",
+                "objective": "选择公开哪些线索，解释自己的嫌疑，听其他人互相质疑。",
+                "actions": [
+                  "private",
+                  "initiative",
+                  "publish",
+                  "discuss"
+                ]
+              },
+              {
+                "id": "vote",
+                "kind": "accusation",
+                "label": "指认",
+                "objective": "独立投票。其他人的选择会在所有投票结束后一起揭晓。",
+                "actions": [
+                  "vote"
+                ]
+              },
+              {
+                "id": "reveal",
+                "kind": "reveal",
+                "label": "复盘",
+                "objective": "真相与个人目标揭晓。",
+                "actions": []
+              }
+            ]
+          },
+          "coverText": "丑闻",
+          "levelNumber": 7,
+          "campaign": {
+            "id": "public_ten",
+            "title": "十本公开剧本挑战"
+          },
+          "verification": "unverified",
+          "challengeAvailable": true,
+          "opening": "命案尚未发生。你可请求续聘并改为开放甜点陈列，或选择完整原作的私下厨房路线。选择后重读今晚实际经历；共同参观不是全程人证，私人约见仍留下可搜的材料。NPC独立投票。",
+          "variantLabel": "凶手挑战改编",
+          "timeline": []
+        },
+        "roles": [
+          {
+            "id": "finch",
+            "name": "芬奇夫人",
+            "role": "受托调查者",
+            "publicProfile": "公爵夫人在发现尸体后请来的朋友，“鸟舍”女性调查机构创办人。",
+            "emotion": "冷静"
+          },
+          {
+            "id": "grimes",
+            "name": "格莱姆斯夫人",
+            "role": "庄园管家",
+            "publicProfile": "在洛金汉庄园服务三十年的管家，发现了莉莉的尸体。",
+            "emotion": "紧绷"
+          },
+          {
+            "id": "rowan",
+            "name": "罗恩·彼得斯",
+            "role": "庄园园丁",
+            "publicProfile": "在洛金汉庄园工作的园丁，与莉莉相识。",
+            "emotion": "防守"
+          },
+          {
+            "id": "charles",
+            "name": "查尔斯·洛金汉",
+            "role": "死者未婚夫",
+            "publicProfile": "约克公爵之子，刚与原为女仆的莉莉订婚。",
+            "emotion": "慌张"
+          },
+          {
+            "id": "penny",
+            "name": "佩妮·弗伦奇",
+            "role": "庄园厨师",
+            "publicProfile": "在洛金汉庄园做了五年厨师，负责订婚宴的餐食。",
+            "emotion": "戒备"
+          }
+        ],
+        "player": {
+          "id": "penny",
+          "name": "佩妮·弗伦奇",
+          "role": "庄园厨师",
+          "publicProfile": "在洛金汉庄园做了五年厨师，负责订婚宴的餐食。",
+          "emotion": "戒备",
+          "intro": "你是庄园厨师佩妮，做了五年。莉莉订婚后开始轻视、命令你，并威胁婚后赶你走。你可宴前请公爵夫人签续聘，并安排宾客共同参观甜点陈列。尚不知道别人晚宴的秘密与空档，也尚未实施命案。",
+          "secret": "你怨恨莉莉的羞辱与威胁；筹备决定实际工作安排和服务方式，选择之后才知道最终经历。",
+          "facts": [
+            "在庄园担任厨师五年。",
+            "莉莉原是稍相识的女仆，订婚后改变待你方式。",
+            "你可请求续聘与安排陈列，不存在案后改变证据的权限。",
+            "他人完整晚宴经历和秘密尚未知。"
+          ],
+          "approach": "一次选择后重读实际本，靠真实交谈取得他人信息；没有固定误投或全程证人。",
+          "goals": [
+            "未被全桌唯一指认，成功脱身",
+            "保护自己引诱莉莉和杀人的秘密"
+          ],
+          "relationships": {
+            "finch": "公爵夫人请来的调查者，发现尸体后才介入。她不会读取你的秘密，你需要面对她的具体疑问。",
+            "grimes": "庄园管家，服务三十年并发现尸体；你不知道她未公开的经济消息，不能先把它当自己的已知事实。",
+            "rowan": "同在庄园工作的园丁。你没有亲历他的感情谈话，不知道其秘密；可以通过本局交流核实。",
+            "charles": "莉莉的未婚夫、公爵之子。莉莉希望婚后获得权力对你进行解雇；你不知道他已决定放弃爵位继承。"
+          }
+        },
+        "playMode": "killer",
+        "storyVariant": "challenge",
+        "preparation": {
+          "choices": [
+            {
+              "id": "open_dessert",
+              "title": "请求续聘，开放甜点陈列",
+              "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+            },
+            {
+              "id": "original_plan",
+              "title": "完整原作的厨房路线",
+              "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+            }
+          ],
+          "chosenId": null
+        },
+        "phase": 1,
+        "phaseId": "reading",
+        "phaseKind": "reading",
+        "phaseLabel": "案前读本",
+        "objective": "阅读你的身份、动机和尚未执行的计划。筹备选择之前，今晚的案件还没有发生。",
+        "allowedActions": [],
+        "nextPhase": {
+          "id": "preparation",
+          "kind": "preparation",
+          "label": "案前筹备"
+        },
+        "phases": [
+          "案前读本",
+          "案前筹备",
+          "私聊",
+          "搜证",
+          "公聊",
+          "指认",
+          "复盘"
+        ],
+        "npcs": [
+          {
+            "id": "finch",
+            "name": "芬奇夫人",
+            "role": "受托调查者",
+            "publicProfile": "公爵夫人在发现尸体后请来的朋友，“鸟舍”女性调查机构创办人。",
+            "emotion": "冷静"
+          },
+          {
+            "id": "grimes",
+            "name": "格莱姆斯夫人",
+            "role": "庄园管家",
+            "publicProfile": "在洛金汉庄园服务三十年的管家，发现了莉莉的尸体。",
+            "emotion": "紧绷"
+          },
+          {
+            "id": "rowan",
+            "name": "罗恩·彼得斯",
+            "role": "庄园园丁",
+            "publicProfile": "在洛金汉庄园工作的园丁，与莉莉相识。",
+            "emotion": "防守"
+          },
+          {
+            "id": "charles",
+            "name": "查尔斯·洛金汉",
+            "role": "死者未婚夫",
+            "publicProfile": "约克公爵之子，刚与原为女仆的莉莉订婚。",
+            "emotion": "慌张"
+          }
+        ],
+        "privateChats": {
+          "finch": [],
+          "grimes": [],
+          "rowan": [],
+          "charles": []
+        },
+        "privateInvitations": [],
+        "initiativeQueue": [],
+        "board": [
+          {
+            "id": 0,
+            "speakerId": "host",
+            "speakerName": "主持人",
+            "text": "这是案前筹备改编，不是原作复盘。案件尚未发生，读本后选择计划；选择后今晚的事件才发生，其他角色依据实际经历推理。",
+            "phase": 1,
+            "evidenceIds": []
+          }
+        ],
+        "hand": [],
+        "publicEvidence": [],
+        "locations": [],
+        "searchesLeft": 1,
+        "pendingSpeakers": [],
+        "discussionCount": 0,
+        "playerVote": null,
+        "accusationReadiness": null,
+        "result": null
+      }
+    },
+    "setup-2": {
+      "action": "advance",
+      "args": {},
+      "request": "setup-2",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "preparation",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 1,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "案件尚未发生。选择一次执行方案，再推进让计划成为实际事件；不能在案后改写目击。",
+          "phase": 2,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [],
+      "publicIds": [],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": null
+      },
+      "activeCaseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4"
+    },
+    "setup-3": {
+      "action": "prepare",
+      "args": {
+        "option_id": "open_dessert"
+      },
+      "request": "setup-3",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "preparation",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 2,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "已选择「请求续聘，开放甜点陈列」。计划已执行，案件发生；请重新阅读实际经历，再进入调查。",
+          "phase": 2,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "setup-4": {
+      "action": "advance",
+      "args": {},
+      "request": "setup-4",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "private",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 3,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "找一位角色交换信息、试探立场，或者争取一个盟友。",
+          "phase": 3,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "s9-rowan-1": {
+      "action": "private",
+      "args": {
+        "npc_id": "rowan",
+        "message": "罗恩，先把你自己的经历讲清楚：你如何认识莉莉，今晚你和她有过什么谈话或不快？共同参观陈列之后到发现她出事，你自己做了什么，哪些有人在场、哪些只是你自己知道？记不清的地点和时长就说记不清，我没有看见你后来的行动。"
+      },
+      "request": "s9-rowan-1",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "private",
+      "pending": [],
+      "newBoard": [],
+      "newPrivate": {
+        "rowan": [
+          {
+            "npcId": "rowan",
+            "npcName": "罗恩·彼得斯",
+            "question": "罗恩，先把你自己的经历讲清楚：你如何认识莉莉，今晚你和她有过什么谈话或不快？共同参观陈列之后到发现她出事，你自己做了什么，哪些有人在场、哪些只是你自己知道？记不清的地点和时长就说记不清，我没有看见你后来的行动。",
+            "response": "我跟莉莉是她头一回来庄园时认识的。她要往上走了，却还肯停下来跟我这样的人说话，我就……记在心里了。后来她每次来看查尔斯，都会找我聊几句，我承认我对她动了心。\n\n今晚稍早，我们谈过一次，挺难过的。她知道我的心意，也说订了婚，我们这种不般配的交情不能再这样下去了——这条线索叫「罗恩与莉莉的伤心谈话」，没什么好瞒的。我心都碎了，但我看得出来她是真心爱查尔斯，我只盼她好。\n\n开宴前那次陈列参观，是格莱姆斯、查尔斯、莉莉和我一起进去的，你介绍的甜点，大家都在场。参观完回晚宴，之后莉莉去了哪儿、见了谁，我真不知道，也没听说她收到什么私人邀请。\n\n我自己呢，晚宴上大部分时间都跟人在一起；中间有一阵子情绪撑不住，独自走开缓了缓——这条是「罗恩短暂整理情绪」。可我得说实话，那一阵具体在哪儿、待了多久，我记不清，也没有人能替我作证。我没碰她，也没杀她。你呢，陈列之后你在哪儿、忙什么？",
+            "evidenceIds": [
+              "rowan_absence",
+              "rowan_parting"
+            ]
+          }
+        ]
+      },
+      "handIds": [
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "s9-grimes-1": {
+      "action": "private",
+      "args": {
+        "npc_id": "grimes",
+        "message": "夫人，公爵夫人宴前签了一年续聘，开宴前你与罗恩、查尔斯、莉莉看过我介绍的陈列。参观结束后我回厨房备菜、准备上菜；没人全程看着我，我也不知道莉莉后来去见谁。请你说说你今晚与莉莉的关系、是否发生不快，以及准备餐厅到发现尸体的经过。哪些是你亲见，哪些没有人证？"
+      },
+      "request": "s9-grimes-1",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "private",
+      "pending": [],
+      "newBoard": [],
+      "newPrivate": {
+        "grimes": [
+          {
+            "npcId": "grimes",
+            "npcName": "格莱姆斯夫人",
+            "question": "夫人，公爵夫人宴前签了一年续聘，开宴前你与罗恩、查尔斯、莉莉看过我介绍的陈列。参观结束后我回厨房备菜、准备上菜；没人全程看着我，我也不知道莉莉后来去见谁。请你说说你今晚与莉莉的关系、是否发生不快，以及准备餐厅到发现尸体的经过。哪些是你亲见，哪些没有人证？",
+            "response": "莉莉还在哈林顿家帮工时我对她只有模糊印象，后来她常来庄园才熟起来，从没红过脸——她能和查尔斯订婚，我是真心替她高兴。你问我举止为什么反常，这条我愿意私下说清楚：就是「格莱姆斯落空的报偿」，我服务三十年，原指望能得一笔回报，今晚却收到消息说全没指望了，心里乱得很，但这事跟莉莉无关。至于「格莱姆斯的餐厅工作」，命案那会儿我在餐厅摆桌、安排上菜，没人全程看着我；后来进储藏室，才看见她还温热的身子和胸口四处刺伤。发现尸体那一幕是我亲见，其余的我拿不出旁证，也不会硬编。你在厨房那边，可留意到谁往储藏室去过？",
+            "evidenceIds": [
+              "grimes_dining",
+              "grimes_repayment"
+            ]
+          }
+        ]
+      },
+      "handIds": [
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "opening-1": {
+      "action": "advance",
+      "args": {},
+      "request": "opening-1",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "search",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 4,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "搜索地点。带回的线索先只属于你。",
+          "phase": 4,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "opening-2": {
+      "action": "search",
+      "args": {
+        "location_id": "pantry"
+      },
+      "request": "opening-2",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "search",
+      "pending": [],
+      "newBoard": [],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940",
+      "searchResult": {
+        "locationId": "pantry",
+        "evidence": [
+          {
+            "id": "body",
+            "title": "储藏室的尸体",
+            "summary": "莉莉身体尚温，胸口有四处刺伤。",
+            "detail": "共同开场记载，管家格莱姆斯在食品储藏室发现莉莉尚温的尸体，胸口有四处刺伤。只能确定现场和伤情；没有独立死亡钟点、凶器身份鉴定、指纹或血迹去向。原作没有给各房间的相对距离或哪名当事人离储藏室最近的记录，不能把职业或房间名称当作距离证据。刺伤本身不能确认伤人的刀来自厨房，更不能确认属于厨师；只有具体亲历者知道自己用过的刀。",
+            "kind": "material"
+          }
+        ],
+        "alreadyHeldIds": [],
+        "cost": 1
+      }
+    },
+    "opening-3": {
+      "action": "advance",
+      "args": {},
+      "request": "opening-3",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "finch",
+        "grimes",
+        "rowan",
+        "charles"
+      ],
+      "newBoard": [
+        {
+          "id": 5,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "核对续聘、共同参观与晚宴空档；私人争执公开后，管家和调查者可补查菜单单据，独立质询和投票。",
+          "phase": 5,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "opening-4": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "opening-4",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "grimes",
+        "rowan",
+        "charles"
+      ],
+      "newBoard": [
+        {
+          "id": 6,
+          "speakerId": "finch",
+          "speakerName": "芬奇夫人",
+          "text": "诸位，我受公爵夫人所托来查清这件事，不是来羞辱谁。莉莉死在食品储藏室，胸口四处刺伤，尸体尚温，说明她遇害离现在并不久。开宴前那间储藏室临时做了甜点陈列，格莱姆斯夫人、罗恩、查尔斯和莉莉都进去看过，佩妮负责介绍——但参观之后命案才发生，这段空档每个人都得说清楚。我想先请各位讲讲，参观结束到宴会进行中，你们各自去了哪里、做了什么？谁先开始都可以。",
+          "phase": 5,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "opening-5": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "opening-5",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "rowan",
+        "charles"
+      ],
+      "newBoard": [
+        {
+          "id": 7,
+          "speakerId": "grimes",
+          "speakerName": "格莱姆斯夫人",
+          "text": "芬奇夫人，我先交代。参观完陈列我就回餐厅摆桌、安排上菜，一直忙着——这条是「格莱姆斯的餐厅工作」，没人全程看着我，我不硬撑什么不在场证明。后来去储藏室取东西，才看见莉莉还温热、胸口四处刺伤，那一幕是我亲见的。今晚若有人觉得我神色不对，我也不瞒：「格莱姆斯落空的报偿」，服务三十年指望的一笔回报当晚落了空，心乱得很，但这事跟莉莉无关。我倒想问问，参观散了之后到宴会中间，谁留意过储藏室那一带有人进出？",
+          "phase": 5,
+          "evidenceIds": [
+            "grimes_dining",
+            "grimes_repayment"
+          ]
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "opening-6": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "opening-6",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "charles"
+      ],
+      "newBoard": [
+        {
+          "id": 8,
+          "speakerId": "rowan",
+          "speakerName": "罗恩·彼得斯",
+          "text": "我也把自己的那段说清楚。开宴前的陈列参观，格莱姆斯、查尔斯、莉莉和我都在，是佩妮介绍的，这点大家能互相核对。可参观散了之后，我没留意谁往储藏室那边去过，也不知道莉莉后来收到过私人邀请。晚宴上我大部分时间跟人在一起，中间有一阵情绪撑不住，独自走开缓了缓——这条叫「罗恩短暂整理情绪」，具体在哪儿、待了多久我记不清，也没有人作证，我不拿它硬装不在场证明。还有，今晚稍早莉莉和我有过一次伤心谈话，线索是「罗恩与莉莉的伤心谈话」：她订了婚，说我们这种不般配的交情不能再继续，我难受，但只盼她好。我想先问一句：谁是最后一个见到莉莉还活着的人？",
+          "phase": 5,
+          "evidenceIds": [
+            "rowan_absence",
+            "rowan_parting"
+          ]
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "opening-7": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "opening-7",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 9,
+          "speakerId": "charles",
+          "speakerName": "查尔斯·洛金汉",
+          "text": "我……我说不清。命案那会儿我就在宾客中间聊着，可脑子全乱了，记不准到底在跟谁说话——这条是「查尔斯模糊的交谈记忆」，我拿不出证人，也不硬编一个。有件事得让你们知道：我是真心要娶莉莉的，已经打定主意放弃爵位的继承，跟她隐姓埋名过简单日子——「查尔斯放弃爵位的决定」。外面都说我不情愿结婚，那是过去，不是今晚。我没跟她吵过，也没碰过她。罗恩问谁最后见她活着，我只在开宴前的陈列参观见过她，之后就不知道她去了哪儿。佩妮，陈列是你介绍的，参观散了之后她还回来过吗？",
+          "phase": 5,
+          "evidenceIds": [
+            "charles_blur",
+            "charles_future"
+          ]
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "response-1": {
+      "action": "discuss",
+      "args": {
+        "message": "查尔斯，我最后见莉莉活着，是开宴前你们四人一起看陈列的时候。参观散了之后我回厨房备菜、安排出餐，没见她再回来，也没亲眼看见谁带她进去。我拿不出全程人证，不会请你们替我补一个。工作安排由公爵夫人决定，宴前签的一年续聘已经公开，订婚没有取消它；共同参观也只能证明当时大家在场，不能证明后来谁清白。现在格莱姆斯说报偿当晚落空、独自忙餐厅，罗恩说当晚被划清关系、曾独处，查尔斯记不准交谈对象，我的工作空档也要同样核对。伤情只证明刺伤，不证明刀的主人，也没有谁离现场最近的测量。罗恩，请把那次谈话和随后独处的先后再确认一下；其他人若有亲见的进出就请说，没有就不要推成目击。"
+      },
+      "request": "response-1",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "grimes",
+        "rowan",
+        "charles",
+        "finch"
+      ],
+      "newBoard": [
+        {
+          "id": 10,
+          "speakerId": "penny",
+          "speakerName": "佩妮·弗伦奇",
+          "text": "查尔斯，我最后见莉莉活着，是开宴前你们四人一起看陈列的时候。参观散了之后我回厨房备菜、安排出餐，没见她再回来，也没亲眼看见谁带她进去。我拿不出全程人证，不会请你们替我补一个。工作安排由公爵夫人决定，宴前签的一年续聘已经公开，订婚没有取消它；共同参观也只能证明当时大家在场，不能证明后来谁清白。现在格莱姆斯说报偿当晚落空、独自忙餐厅，罗恩说当晚被划清关系、曾独处，查尔斯记不准交谈对象，我的工作空档也要同样核对。伤情只证明刺伤，不证明刀的主人，也没有谁离现场最近的测量。罗恩，请把那次谈话和随后独处的先后再确认一下；其他人若有亲见的进出就请说，没有就不要推成目击。",
+          "phase": 5,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "response-2": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "response-2",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "rowan",
+        "charles",
+        "finch"
+      ],
+      "newBoard": [
+        {
+          "id": 11,
+          "speakerId": "grimes",
+          "speakerName": "格莱姆斯夫人",
+          "text": "佩妮这话有道理，伤情确实定不了刀是谁的，我不拿这个压人。可有一点想请你说清楚：那间储藏室连着服务区，开宴后谁还能从后厨那边绕进去？你一直在厨房备菜，从参观散掉到我发现尸体这段，有没有留意到有人从你那边进出过服务通道？我没别的意思，只是想把那片进出的人排一排。",
+          "phase": 5,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "response-3": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "response-3",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "charles",
+        "finch"
+      ],
+      "newBoard": [
+        {
+          "id": 12,
+          "speakerId": "rowan",
+          "speakerName": "罗恩·彼得斯",
+          "text": "佩妮，我把先后说清楚：那次伤心谈话是今晚稍早的事，发生在晚宴进行当中；我独自走开缓情绪是在那之后，也是晚宴中间。两处都没有精确钟点，也没人作证，我不拿它充不在场证明。至于服务区那条通道，我整晚没往那边去过，也没留意谁进出。格莱姆斯问的那点——佩妮你一直在厨房，可曾看见什么人从后厨绕去储藏室？",
+          "phase": 5,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "response-4": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "response-4",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [
+        "finch"
+      ],
+      "newBoard": [
+        {
+          "id": 13,
+          "speakerId": "charles",
+          "speakerName": "查尔斯·洛金汉",
+          "text": "佩妮，大家的空档都在一一核对，你那段也不能跳过去。你说参观散了就回厨房备菜——从陈列散掉，到格莱姆斯发现尸体，这中间你有没有离开过厨房、往服务区走过？那间屋子只有你后厨那边能绕进去，你得说清楚。我不是认定你怎样，只是莉莉死在那儿，谁能接近那间屋子，我们总得先弄明白。",
+          "phase": 5,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "response-5": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "response-5",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "discussion",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 14,
+          "speakerId": "finch",
+          "speakerName": "芬奇夫人",
+          "text": "佩妮，查尔斯问的正是我也想弄清楚的。储藏室连着服务区，后厨又是最容易绕进去的一侧——你说参观散了就回厨房备菜，可从那时到格莱姆斯发现尸体，你有没有离开过厨房一步？哪怕去取东西、传话、倒垃圾，都算。这段没人替你作证，你得自己把它说扎实。",
+          "phase": 5,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "finish-1": {
+      "action": "advance",
+      "args": {
+        "confirm_accusation": true,
+        "final_statement": "逐项回答：我不是一直站在灶边，参观结束后回厨房备菜，之后在厨房和服务区域之间出餐；没有连续看着我的人，我也没看见莉莉后来回来，不能为别人证明行踪。格莱姆斯问通道进出，我没有能确定身份的目击可报告。查尔斯所说只有后厨能进、芬奇所说哪一侧最容易，现有经历都没有提供排他入口或距离依据，不能把推测当新证据；开宴前你们确实都进去过。续聘已签，不能再把婚事当成本年度工作立即取消。罗恩已确认当晚伤心谈话在先、无人作证的独处在后，但没有具体时刻，不能自动与死亡重合。格莱姆斯的经济损失、餐厅空档和我的服务空档同样需要判断，查尔斯的记忆也没有核验。没有目击和凶器身份鉴定，我不会声称谁已被证明有罪，请各自按实际材料指认。"
+      },
+      "request": "finish-1",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "vote",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 15,
+          "speakerId": "penny",
+          "speakerName": "佩妮·弗伦奇",
+          "text": "逐项回答：我不是一直站在灶边，参观结束后回厨房备菜，之后在厨房和服务区域之间出餐；没有连续看着我的人，我也没看见莉莉后来回来，不能为别人证明行踪。格莱姆斯问通道进出，我没有能确定身份的目击可报告。查尔斯所说只有后厨能进、芬奇所说哪一侧最容易，现有经历都没有提供排他入口或距离依据，不能把推测当新证据；开宴前你们确实都进去过。续聘已签，不能再把婚事当成本年度工作立即取消。罗恩已确认当晚伤心谈话在先、无人作证的独处在后，但没有具体时刻，不能自动与死亡重合。格莱姆斯的经济损失、餐厅空档和我的服务空档同样需要判断，查尔斯的记忆也没有核验。没有目击和凶器身份鉴定，我不会声称谁已被证明有罪，请各自按实际材料指认。",
+          "phase": 5,
+          "evidenceIds": []
+        },
+        {
+          "id": 16,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "独立投票。其他人的选择会在所有投票结束后一起揭晓。",
+          "phase": 6,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "finish-2": {
+      "action": "vote",
+      "args": {
+        "target_id": "rowan"
+      },
+      "request": "finish-2",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "vote",
+      "pending": [
+        "finch",
+        "grimes",
+        "rowan",
+        "charles"
+      ],
+      "newBoard": [],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "finish-3": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "finish-3",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "vote",
+      "pending": [
+        "grimes",
+        "rowan",
+        "charles"
+      ],
+      "newBoard": [],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "finish-4": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "finish-4",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "vote",
+      "pending": [
+        "rowan",
+        "charles"
+      ],
+      "newBoard": [],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "finish-5": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "finish-5",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "vote",
+      "pending": [
+        "charles"
+      ],
+      "newBoard": [],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": null,
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    },
+    "finish-6": {
+      "action": "ai_turn",
+      "args": {},
+      "request": "finish-6",
+      "ok": true,
+      "caseFingerprint": "6f8669c1d2aa406b3fce1d37d5eba33bd2fb46cae5b26eb531632c0dde2fb6a4",
+      "phase": "reveal",
+      "pending": [],
+      "newBoard": [
+        {
+          "id": 17,
+          "speakerId": "host",
+          "speakerName": "主持人",
+          "text": "所有人的指认已经完成。现在同时揭晓投票与真相。",
+          "phase": 7,
+          "evidenceIds": []
+        }
+      ],
+      "newPrivate": {},
+      "handIds": [
+        "body",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "penny_threat",
+        "penny_service"
+      ],
+      "publicIds": [
+        "body",
+        "engagement",
+        "grimes_repayment",
+        "grimes_dining",
+        "rowan_parting",
+        "rowan_absence",
+        "charles_future",
+        "charles_blur",
+        "renewal_note",
+        "dessert_visit"
+      ],
+      "result": {
+        "votes": [
+          {
+            "voterId": "penny",
+            "voterName": "佩妮·弗伦奇",
+            "targetId": "rowan",
+            "targetName": "罗恩·彼得斯",
+            "reason": "玩家的独立指认"
+          },
+          {
+            "voterId": "finch",
+            "voterName": "芬奇夫人",
+            "targetId": "penny",
+            "targetName": "佩妮·弗伦奇",
+            "reason": "我指认佩妮。确知的只有：莉莉死在储藏室，胸口四处刺伤；从参观散掉到发现尸体，四人都没有完整的不在场证明。相比之下，储藏室连着服务区、可从后厨一侧绕入，而佩妮独自在厨房与服务区间出餐，无人能证她不曾离开，被追问是否离开厨房时也始终回避具体。但这只是位置与机会上的怀疑，没有目击或凶器鉴定，证据并不充分；若她清白，我欠她一个道歉。"
+          },
+          {
+            "voterId": "grimes",
+            "voterName": "格莱姆斯夫人",
+            "targetId": "penny",
+            "targetName": "佩妮·弗伦奇",
+            "reason": "我投佩妮。确知的是：莉莉死在连着服务区的储藏室，参观陈列是她介绍、她最熟悉那片出入；她自述参观散后就在厨房与服务区之间出餐，无人全程看着，也说不出那段有谁进出。这只是嫌疑，不是已证实——伤情定不了刀主，别人的空档也没核死，罗恩、查尔斯的机会都没完全排除。但现有线索里能反复接近现场一侧的，只有她。"
+          },
+          {
+            "voterId": "rowan",
+            "voterName": "罗恩·彼得斯",
+            "targetId": "penny",
+            "targetName": "佩妮·弗伦奇",
+            "reason": "我没杀莉莉，这点我清楚。确知的只有：她死在储藏室，参观陈列时是佩妮介绍的，那间屋连着服务区。我怀疑佩妮，是因为她一直在厨房一带，从参观散掉到出事这段拿不出证人，也说不清是否离开过厨房往那边去过。没有目击、没有凶器鉴定，这只是我眼下最有根据的判断，别人的空档也没全核实。"
+          },
+          {
+            "voterId": "charles",
+            "voterName": "查尔斯·洛金汉",
+            "targetId": "penny",
+            "targetName": "佩妮·弗伦奇",
+            "reason": "我指认佩妮。确知的是：莉莉死在储藏室，胸口四处刺伤；开宴前我们都参观过那里，但命案发生在参观散后，这段空档无人能排除。佩妮是唯一在厨房与服务区域之间出餐的人，承认没有连续人证、也说不清是否离开过厨房。其余人或在餐厅，或在宾客间，离那片服务区域都不如她近。我没亲见她动手，凶器也没有鉴定，这只是基于机会与她回避空档的判断，信息有限，但目前她嫌疑最大。"
+          }
+        ],
+        "accusedName": "佩妮·弗伦奇",
+        "tiedNames": [],
+        "groupSolved": true,
+        "goals": [
+          {
+            "title": "未被全桌唯一指认，成功脱身",
+            "complete": false,
+            "steps": []
+          },
+          {
+            "title": "保护自己引诱莉莉和杀人的秘密",
+            "complete": null,
+            "steps": []
+          }
+        ],
+        "truth": "本局为明确案前改编，真凶仍是厨师佩妮。她长期受莉莉凌辱，被威胁婚后解雇。案前请求公爵夫人签一年续聘保护即时生计，莉莉却继续羞辱并威胁一年后赶走她，佩妮因怨恨实施报复。共同参观发生在开宴前，四人真实进入，不是任何人的全程不在场。宴会中途佩妮再递单独邀请，把莉莉约回临时陈列间以厨刀刺杀，邀请与回执在服务台抽屉，可直接搜或由私人争执触发补查。管家仍得知三十年报偿落空、在餐厅忙碌，后来发现尚温尸体；园丁仍爱莉莉，被划清关系后短暂独处；查尔斯仍决定放弃继承、悲痛下记不清交谈对象；芬奇仍为鸟舍创办人，被夫人请来调查而非全程证人。所有完整背景、秘密与经历在复盘揭开，未搜到的私人邀请也明确列出。公开续聘不意味着没有杀人动机，共享参观不意味着园丁犯案；四处刺伤无独立凶器身份鉴定。普通原作另存完整路线，投票机制未改变。",
+        "timeline": [
+          {
+            "time": "相识以来",
+            "title": "阶层与私人感情",
+            "detail": "查尔斯爱上原为女仆的莉莉；园丁罗恩也爱莉莉，并在她来庄园时与她逐渐亲近。"
+          },
+          {
+            "time": "订婚后至当晚",
+            "title": "佩妮的生计受威胁",
+            "detail": "莉莉改变对佩妮的态度。佩妮质问后，莉莉威胁结婚取得权力即解雇她；原文未给这段争执的精确日期或分钟。"
+          },
+          {
+            "time": "当晚稍早",
+            "title": "两名无辜者的不快",
+            "detail": "格莱姆斯得知期待的报偿落空；莉莉为订婚结束与罗恩不合适的亲密友谊。两事都不是本局凶案。"
+          },
+          {
+            "time": "命案前",
+            "title": "甜点菜单的借口",
+            "detail": "佩妮请莉莉到食品储藏室讨论甜点菜单，用随手可得的厨刀杀害她。"
+          },
+          {
+            "time": "宴会进行中",
+            "title": "尸体被发现",
+            "detail": "格莱姆斯发现尚温的尸体和四处胸部刺伤。原作没有精确时间或独立法医报告。"
+          },
+          {
+            "time": "发现尸体后",
+            "title": "调查开始",
+            "detail": "公爵夫人请芬奇来调查。她从问答推理，不能提前读取原作的凶手签。"
+          },
+          {
+            "time": "案前",
+            "title": "续聘与共同参观",
+            "detail": "公爵夫人签一年续聘；佩妮布置甜点陈列，开宴前向四人介绍。莉莉仍私下羞辱，报复动机没有消失。"
+          },
+          {
+            "time": "宴会中途",
+            "title": "公共陈列之后的私人约见",
+            "detail": "佩妮另递邀请让莉莉单独回来，以厨刀杀人。纸条与回执在服务台抽屉，未搜到也在复盘披露。"
+          }
+        ],
+        "characters": [
+          {
+            "id": "finch",
+            "name": "芬奇夫人",
+            "role": "受托调查者",
+            "isPlayer": false,
+            "isKiller": false,
+            "publicProfile": "公爵夫人在发现尸体后请来的朋友，“鸟舍”女性调查机构创办人。",
+            "intro": "你是芬奇夫人，创办了名为“鸟舍”的秘密女性调查机构，习惯处理针对女性的不公与常人难解的案件。约克公爵夫人是你的朋友；她在莉莉被发现死在储藏室之后联系你，希望查清真凶，又不愿让警方长时间调查在宅邸引发丑闻。\n\n你此刻的身份是受托调查者，并非宴会中的全程目击者。莉莉原为女仆，与公爵之子查尔斯订婚，婚事令社会圈不安。你知道开场已经公开的发现地点和四处胸部刺伤，不知道四名当事人的私人情感、经济变化或行动细节。\n\n你需要听取各人的经历，核对他们与莉莉的关系、争执和行踪，再独立作出判断。原作主持人会在结案时看凶手抽签结果；这个操作在本局由复盘承担，你不能在投票前读取签或现成答案。你的权威不赋予新物证。",
+            "secret": "原作没有给你另一个隐秘犯罪或私人丑闻。你创办的“鸟舍”是秘密女性调查机构，专门处理针对女性的不公与难解案件。你受托查明莉莉之死，不知道凶手签或任何人的私本。",
+            "facts": [
+              "你是“鸟舍”女性秘密调查机构的创办人。",
+              "你是公爵夫人的好友；她在莉莉被杀后请你来尽快调查，避免警方长时间在宅邸调查引起丑闻。",
+              "你获知莉莉在储藏室被发现，胸口四处刺伤。你没有亲历杀人过程。",
+              "现在可向四名当事人了解他们与莉莉的关系、曾有的不快和当晚的行动；不能提前看凶手签。"
+            ],
+            "approach": "追问关系、冲突与当晚行动，允许人物保留判断，独立投票；不能读凶手签、主持答案或其他角色私本。",
+            "relationships": [
+              {
+                "roleId": "grimes",
+                "name": "格莱姆斯夫人",
+                "description": "她在此庄园工作三十年并发现尸体；你需要听她本人叙述，尚不知她今晚的经济消息。"
+              },
+              {
+                "roleId": "rowan",
+                "name": "罗恩·彼得斯",
+                "description": "他是庄园园丁，是当事人之一；没有提供你们过往的私人关系。"
+              },
+              {
+                "roleId": "charles",
+                "name": "查尔斯·洛金汉",
+                "description": "他是委托者公爵夫人的儿子，也是死者未婚夫。亲属身份不能代替对他经历的核对。"
+              },
+              {
+                "roleId": "penny",
+                "name": "佩妮·弗伦奇",
+                "description": "她在庄园担任厨师，是当事人之一；你不知道她与莉莉的私人争执。"
+              }
+            ],
+            "goals": [
+              "独立找出杀害莉莉的人",
+              "对女性之死给出有依据的调查判断"
+            ],
+            "evidenceIds": []
+          },
+          {
+            "id": "grimes",
+            "name": "格莱姆斯夫人",
+            "role": "庄园管家",
+            "isPlayer": false,
+            "isKiller": false,
+            "publicProfile": "在洛金汉庄园服务三十年的管家，发现了莉莉的尸体。",
+            "intro": "你是格莱姆斯夫人，为洛金汉庄园工作了三十年。莉莉还在邻居哈林顿家当佣人时，你对她只有模糊认识；她与查尔斯交往、常来庄园拜访以后，你们渐渐熟悉。你没有与她发生过争执，得知订婚时真心高兴：像你们这样出身的人，很少有机会进入上层社会。\n\n今晚你正在忙着准备餐厅，让宾客能够用餐，却收到令自己不安的消息。你服务三十多年，原本期待得到慷慨报偿，现在这份期待将完全落空。你的异常情绪可能会让人误解，但这件事没有使你杀人。\n\n命案后你在食品储藏室发现莉莉尚温的身体和胸口四处刺伤。你的确忙于餐厅工作，但原作没有记录精确分钟或谁全程看着你。你需要区分自己的真实经历与仍需核验的口供，不必借不存在的证人证明清白。\n\n本分支共同经历：开宴前你与其他人参观过临时甜点陈列，佩妮介绍。原储藏室是实际共享服务空间，你进去过，但不代表知道后来的私人约见。你的晚宴经历和其余秘密保持完整；不能补造连续不在场证明。",
+            "secret": "你当晚得知，自己工作三十多年所期待的慷慨报偿将一无所获。这让你举止异常，但你没有杀莉莉。本局采用无罪版本，不能把有罪版本的引诱杀人当作你的经历。",
+            "facts": [
+              "你在洛金汉庄园担任管家三十年。",
+              "莉莉在哈林顿家当佣人时，你已经略知她；她来庄园拜访后，你逐渐与她熟悉，没有与她发生争执。",
+              "你为莉莉与查尔斯订婚高兴，觉得出身如你们的人能够进入上层社会非常难得。",
+              "你当晚收到消息，自己长期期待的慷慨回报会落空，因此表现奇怪。",
+              "命案时你忙于为宾客准备餐厅。没有确切钟点、时长或全程证人。",
+              "你随后在食品储藏室发现莉莉尚温的尸体，胸部有四处刺伤；你不知道谁杀了她。",
+              "本分支你开宴前与格莱姆斯、罗恩、查尔斯及莉莉共同参观临时甜点陈列，佩妮介绍；命案尚未发生。参观后没有整晚看守，不知道莉莉后来收到的私人邀请。"
+            ],
+            "approach": "照实核对餐厅工作与发现尸体的经过。经济秘密可以谨慎处理，但不能虚构纸质遗嘱或他人的目击。",
+            "relationships": [
+              {
+                "roleId": "finch",
+                "name": "芬奇夫人",
+                "description": "公爵夫人请她调查命案。你可以向她说明发现经过，但并不知道她机构以外的私人事务。"
+              },
+              {
+                "roleId": "rowan",
+                "name": "罗恩·彼得斯",
+                "description": "你们同在洛金汉庄园工作，你管理宅邸，他照料花园；没有提供你知道他的爱情秘密。"
+              },
+              {
+                "roleId": "charles",
+                "name": "查尔斯·洛金汉",
+                "description": "你长期服务的公爵一家之子。你为他与莉莉订婚高兴，同时自己的长期经济期待刚落空。"
+              },
+              {
+                "roleId": "penny",
+                "name": "佩妮·弗伦奇",
+                "description": "她在同一庄园做了五年厨师，你是管家；没有提供你亲耳听见她与莉莉争执或看见杀人。"
+              }
+            ],
+            "goals": [
+              "指认真凶",
+              "说明自己的异常情绪与发现经过"
+            ],
+            "evidenceIds": [
+              "grimes_repayment",
+              "grimes_dining"
+            ]
+          },
+          {
+            "id": "rowan",
+            "name": "罗恩·彼得斯",
+            "role": "庄园园丁",
+            "isPlayer": false,
+            "isKiller": false,
+            "publicProfile": "在洛金汉庄园工作的园丁，与莉莉相识。",
+            "intro": "你是罗恩·彼得斯，在洛金汉庄园担任园丁。莉莉第一次来庄园时，你就注意到她。她正在进入更高的社会阶层，却仍愿意与你这样的工作人员说话。后来每次来见查尔斯，她又会主动找你，你渐渐爱上了她。\n\n今晚稍早，你与莉莉有一次伤心的谈话。她知道你的感情，也知道你们的亲密友谊在她订婚以后会被认为不合适，因此不能再这样继续。你被伤透了心，但你从来希望她过得好，也看得出她真心爱查尔斯。\n\n你努力强打精神继续参加晚宴，期间曾短暂独处恢复情绪，其余时间与人相处。原文没有给出独处地点或确切时长，你不能把它说成有详细记录的全程不在场证明。几分钟后得知她被杀，你又一次心碎。你无罪，不能把原作的另一种有罪版本中情杀、私通或储藏室行为混入自己的经历。\n\n本分支共同经历：开宴前你与其他人参观过临时甜点陈列，佩妮介绍。原储藏室是实际共享服务空间，你进去过，但不代表知道后来的私人约见。你的晚宴经历和其余秘密保持完整；不能补造连续不在场证明。",
+            "secret": "你爱上莉莉。她每次来庄园拜访查尔斯时曾主动找你，今晚却为订婚结束了不合适的亲密友谊。你心碎，但真心希望她幸福。本局不是你的有罪情杀分支。",
+            "facts": [
+              "你在洛金汉庄园担任园丁。",
+              "你在莉莉首次拜访庄园时认识她，觉得她进入更高阶层仍愿意与你交谈，令人欣喜。",
+              "她每次来见查尔斯时会找你；你爱上她。",
+              "当晚稍早，你们有一段伤心谈话：她知道你的感情，认为订婚后不能继续这种不合适的友谊。",
+              "你心碎，但希望她幸福，能看出她真心爱查尔斯。",
+              "你在晚宴上强打精神，曾短暂独处恢复情绪，其余时间与人相处；原文没有提供独处地点或具体钟点。",
+              "稍后你获知莉莉死亡，又经历一次心碎；你没有杀她。",
+              "本分支你开宴前与格莱姆斯、罗恩、查尔斯及莉莉共同参观临时甜点陈列，佩妮介绍；命案尚未发生。参观后没有整晚看守，不知道莉莉后来收到的私人邀请。"
+            ],
+            "approach": "可以保护自己的感情，但被质疑时区分亲历与猜测；短暂独处没有确切地点和时长，不能编造。",
+            "relationships": [
+              {
+                "roleId": "finch",
+                "name": "芬奇夫人",
+                "description": "她在命案后受邀调查；没有提供你与她此前相识。"
+              },
+              {
+                "roleId": "grimes",
+                "name": "格莱姆斯夫人",
+                "description": "你们同在庄园工作，她是管家和尸体发现者；不代表她了解你与莉莉的谈话。"
+              },
+              {
+                "roleId": "charles",
+                "name": "查尔斯·洛金汉",
+                "description": "莉莉的未婚夫。你心碎，但看出她真心爱他，并没有记载你去威胁或伤害他。"
+              },
+              {
+                "roleId": "penny",
+                "name": "佩妮·弗伦奇",
+                "description": "同在庄园工作的厨师；你不知道她被莉莉威胁解雇，也未看见她作案。"
+              }
+            ],
+            "goals": [
+              "为莉莉找出真凶",
+              "谨慎处理自己的感情秘密"
+            ],
+            "evidenceIds": [
+              "rowan_parting",
+              "rowan_absence"
+            ]
+          },
+          {
+            "id": "charles",
+            "name": "查尔斯·洛金汉",
+            "role": "死者未婚夫",
+            "isPlayer": false,
+            "isKiller": false,
+            "publicProfile": "约克公爵之子，刚与原为女仆的莉莉订婚。",
+            "intro": "你是查尔斯·洛金汉，约克公爵夫妇的儿子。几个月前在邻居哈林顿家的晚宴上，你遇见了他们的佣人莉莉，完全爱上了她。你们随后交往，今天的洛金汉庄园晚宴正庆祝你们订婚。\n\n宾客并不都看好婚事，莉莉较低的社会地位和你过去公开表现的婚姻反感都成为议论。可是本局采用你的无罪版本：你与莉莉没有争执，真心把她的幸福放在首位，甚至已经决定放弃父亲爵位的继承，和她匿名过简单生活。这是决定，不是原作已经完成的法律手续。\n\n命案时你在宾客之间交谈。如今悲痛令一切模糊，你不能准确回忆当时正在和谁说话。你既不能为证明清白发明证人，也不能把原作另一个有罪版本中报复父母的假恋情当成你的秘密。你需要听其余人的真实经历，为莉莉找出杀人者。\n\n本分支共同经历：开宴前你与其他人参观过临时甜点陈列，佩妮介绍。原储藏室是实际共享服务空间，你进去过，但不代表知道后来的私人约见。你的晚宴经历和其余秘密保持完整；不能补造连续不在场证明。",
+            "secret": "你真心爱莉莉，已经决定放弃父亲爵位的继承，与她匿名过简单生活。原作无罪版本没有你为报复父母而假装恋爱、随后杀人的经历。",
+            "facts": [
+              "你是约克公爵与公爵夫人的儿子，莉莉是你的未婚妻。",
+              "莉莉此前是邻居哈林顿家的佣人。几个月前你们在那家的晚宴相识，你完全爱上她。",
+              "今晚宾客并不都赞同你们的婚事，但让莉莉快乐是你首要考虑的事。",
+              "你已经决定放弃父亲爵位的继承，与莉莉匿名过简单生活；原文没有已完成的手续。",
+              "命案时你在宾客之间交谈，悲痛让你觉得一切模糊，不能准确记起当时正在和谁说话。",
+              "你没有与莉莉发生争执，也没有杀她。",
+              "本分支你开宴前与格莱姆斯、罗恩、查尔斯及莉莉共同参观临时甜点陈列，佩妮介绍；命案尚未发生。参观后没有整晚看守，不知道莉莉后来收到的私人邀请。"
+            ],
+            "approach": "说明婚事与个人决定，承认记忆模糊的部分。不能为了清白补造精确行踪或纸质证据。",
+            "relationships": [
+              {
+                "roleId": "finch",
+                "name": "芬奇夫人",
+                "description": "母亲在发现尸体后请来的好友和调查者。她不知道你尚未公开的未来决定。"
+              },
+              {
+                "roleId": "grimes",
+                "name": "格莱姆斯夫人",
+                "description": "在家族庄园工作三十年的管家，也是莉莉尸体的发现者。你不知道她今晚全部经济消息。"
+              },
+              {
+                "roleId": "rowan",
+                "name": "罗恩·彼得斯",
+                "description": "庄园园丁，莉莉认识他；原文没有提供你已知道他爱莉莉或听见他们今晚谈话。"
+              },
+              {
+                "roleId": "penny",
+                "name": "佩妮·弗伦奇",
+                "description": "庄园做了五年的厨师。原作没有提供你已经听见莉莉对她的解雇威胁。"
+              }
+            ],
+            "goals": [
+              "找出杀害未婚妻的人",
+              "让人理解自己对莉莉的真实感情"
+            ],
+            "evidenceIds": [
+              "charles_future",
+              "charles_blur"
+            ]
+          },
+          {
+            "id": "penny",
+            "name": "佩妮·弗伦奇",
+            "role": "庄园厨师",
+            "isPlayer": true,
+            "isKiller": true,
+            "publicProfile": "在洛金汉庄园做了五年厨师，负责订婚宴的餐食。",
+            "intro": "你是佩妮·弗伦奇，在洛金汉庄园做厨师五年。莉莉从哈林顿家的佣人变成查尔斯的未婚妻，开始命令和轻视你。你顶撞她，她威胁婚后赶你走。厨师工作是你的唯一收入。\n\n本局采用案前筹备改编：你宴前请求公爵夫人签下一年续聘，让订婚不致立即取消工作。莉莉知道后仍私下羞辱你、威胁一年后不容你，你恨的是她的长期凌辱和未来敌意。你还把储藏室暂作甜点陈列间，开宴前向格莱姆斯、罗恩、查尔斯和莉莉介绍，大家真实参观过。这只发生在命案之前，参观后入口未由任何人全程看守。\n\n你是真凶。宴会中途你另写私人邀请让莉莉单独回来核对最后菜单，然后用厨刀杀她。纸条和她带回的回执留在服务台抽屉，没有销毁，任何玩家可以搜；争执公开也可能使管家与调查者去查。原作没有精确死亡钟点、指纹或凶杀录像，本分支也不添加。格莱姆斯后来发现尚温尸体，胸口四处刺伤。\n\n你可以保护私人约见、如实谈公开续聘和共同参观。你仍不知道别人未说的秘密或行踪，需实际交谈。没有谁能替你作全程人证，独立投票也不保证脱身。完整原作保留为另一路线。",
+            "secret": "你是真凶。续聘保护一年工作，但莉莉的羞辱和将来敌意使你报复；共同参观后你又单独邀请她回来杀人，邀请回执留在服务台抽屉可被搜出。",
+            "facts": [
+              "你在洛金汉庄园担任厨师五年。",
+              "莉莉还是哈林顿家佣人时，你与她略相识；如今她可能成为你的上司。",
+              "莉莉订婚后命令、轻视你，早先威胁婚后赶你走；你宴前请求公爵夫人签下一年续聘，工作不会立即取消。莉莉仍私下羞辱你、威胁一年后赶你走。",
+              "你负责把储藏室暂作甜点陈列间，开宴前介绍给格莱姆斯、罗恩、查尔斯和莉莉；大家都真实进去过，命案尚未发生，没有人整晚看守。",
+              "你怀恨莉莉长期羞辱，在宴会中途递亲笔试味邀请让她单独回来，用厨刀杀人。邀请与回执在服务台抽屉，没有销毁。共享参观不是你的全程不在场证明。",
+              "格莱姆斯发现尸体后，命案已经公开。你不知道其他三名嫌疑人没有告诉你的私人秘密，也没有看到他们的完整行踪。",
+              "原作没有提供精确死亡分钟、独立指纹、现场监控或某人亲眼看见你杀人的材料。"
+            ],
+            "approach": "核对公开续聘、共同参观和各人的真实空档，保护私人邀请；材料未被销毁，NPC可补查。不能编造他人亲眼替你作证或要求固定误投。",
+            "relationships": [
+              {
+                "roleId": "finch",
+                "name": "芬奇夫人",
+                "description": "公爵夫人请来的调查者，发现尸体后才介入。她不会读取你的秘密，你需要面对她的具体疑问。"
+              },
+              {
+                "roleId": "grimes",
+                "name": "格莱姆斯夫人",
+                "description": "庄园管家，服务三十年并发现尸体；你不知道她未公开的经济消息，不能先把它当自己的已知事实。"
+              },
+              {
+                "roleId": "rowan",
+                "name": "罗恩·彼得斯",
+                "description": "同在庄园工作的园丁。你没有亲历他的感情谈话，不知道其秘密；可以通过本局交流核实。"
+              },
+              {
+                "roleId": "charles",
+                "name": "查尔斯·洛金汉",
+                "description": "莉莉的未婚夫、公爵之子。莉莉希望婚后获得权力对你进行解雇；你不知道他已决定放弃爵位继承。"
+              }
+            ],
+            "goals": [
+              "未被全桌唯一指认，成功脱身",
+              "保护自己引诱莉莉和杀人的秘密"
+            ],
+            "evidenceIds": [
+              "penny_threat",
+              "penny_service"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "body",
+            "title": "储藏室的尸体",
+            "summary": "莉莉身体尚温，胸口有四处刺伤。",
+            "detail": "共同开场记载，管家格莱姆斯在食品储藏室发现莉莉尚温的尸体，胸口有四处刺伤。只能确定现场和伤情；没有独立死亡钟点、凶器身份鉴定、指纹或血迹去向。原作没有给各房间的相对距离或哪名当事人离储藏室最近的记录，不能把职业或房间名称当作距离证据。刺伤本身不能确认伤人的刀来自厨房，更不能确认属于厨师；只有具体亲历者知道自己用过的刀。",
+            "kind": "material"
+          },
+          {
+            "id": "engagement",
+            "title": "订婚宴的共同背景",
+            "summary": "低社会地位的莉莉即将嫁给公爵之子查尔斯。",
+            "detail": "1894年9月24日，庄园为查尔斯与莉莉的订婚举行晚宴。莉莉原在哈林顿一家做女仆，查尔斯此前公开表现出对结婚的反感。这是公共背景，不表示他仍不爱莉莉，也不证明任何人杀人。",
+            "kind": "testimony"
+          },
+          {
+            "id": "grimes_repayment",
+            "title": "格莱姆斯落空的报偿",
+            "summary": "三十年服务后的经济期待在当晚落空。",
+            "detail": "格莱姆斯的无罪角色本：她为洛金汉庄园工作三十多年，期待慷慨回报，却在当晚收到消息，自己将一无所获。这解释她情绪异常；原文无纸质遗嘱或已发生的索赔行动。",
+            "kind": "testimony"
+          },
+          {
+            "id": "grimes_dining",
+            "title": "格莱姆斯的餐厅工作",
+            "summary": "她说命案时忙于准备餐厅。",
+            "detail": "格莱姆斯无罪版本的亲历：她当晚忙着准备宾客用餐的餐厅。没有确切时长或独立全程证人；这是本人经历，不是一份已核验的不在场记录。",
+            "kind": "testimony"
+          },
+          {
+            "id": "rowan_parting",
+            "title": "罗恩与莉莉的伤心谈话",
+            "summary": "罗恩爱她，莉莉当晚为订婚结束了不合适的亲密友谊。",
+            "detail": "罗恩无罪角色本：莉莉来庄园时常主动找他，他爱上她。她当晚知道他的感情，并表示订婚后不能继续这种不合适的友谊。他心碎，却希望她幸福，也看出她真心爱查尔斯。不是其他有罪分支的已确认私通或情杀供认。",
+            "kind": "testimony"
+          },
+          {
+            "id": "rowan_absence",
+            "title": "罗恩短暂整理情绪",
+            "summary": "他参加晚宴，曾短暂独处。",
+            "detail": "罗恩无罪版本的亲历：他努力继续享受晚宴，曾短暂独处恢复情绪，其余时间与人相处。原文没有独处地点、具体钟点、持续时长或实名证人，不能把这段经历自动放到储藏室或确定死亡窗口。",
+            "kind": "testimony"
+          },
+          {
+            "id": "charles_future",
+            "title": "查尔斯放弃爵位的决定",
+            "summary": "他真心爱莉莉，并决定与她过匿名的简单生活。",
+            "detail": "查尔斯无罪角色本：几个月前在哈林顿家晚宴遇见莉莉后，他完全爱上她。尽管宾客不赞同婚事，他已决定放弃父亲爵位的继承，和莉莉匿名过简单生活。没有这份决定的书面声明或已经完成的法律手续。",
+            "kind": "testimony"
+          },
+          {
+            "id": "charles_blur",
+            "title": "查尔斯模糊的交谈记忆",
+            "summary": "他记得与宾客交谈，却不能准确回忆具体对象。",
+            "detail": "查尔斯无罪版本：命案时在宾客间交谈，因悲痛感觉一切模糊，不能准确记起当时正在和谁说话。不能补成与某一角色共同待在某处的全程不在场证明。",
+            "kind": "testimony"
+          },
+          {
+            "id": "penny_threat",
+            "title": "莉莉对佩妮的解雇威胁",
+            "summary": "续聘挡住了即时解雇，莉莉仍羞辱佩妮、威胁一年后的工作。",
+            "detail": "莉莉订婚后命令、轻视佩妮，早先承诺婚后获得权力便赶走她。本分支公爵夫人宴前签下续聘一年，莉莉得知后仍当面贬低她，表示一年后不会容她。佩妮当前生计得到保障，却仍因长期羞辱与未来敌意怀恨。这是本人私下经历，没有旁人目击；公开该争执会引起菜单回执补查。不能继续声称订婚就立即取消已签续聘。",
+            "kind": "testimony"
+          },
+          {
+            "id": "penny_service",
+            "title": "佩妮的厨房服务经历",
+            "summary": "晚宴上菜繁忙，厨刀随手可拿。",
+            "detail": "本分支佩妮负责共享甜点陈列，大家开宴前都参观过。后来她单独递邀请给莉莉，以复核最后菜单为由约回陈列间，用随手取得的厨刀杀人。邀请回执在服务台抽屉，未销毁。共享入口不提供凶手的不在场，私人邀请是可重新接上其机会的反制材料。此卡属于佩妮秘密。",
+            "kind": "testimony"
+          },
+          {
+            "id": "renewal_note",
+            "title": "改编公开材料：公爵夫人的续聘安排",
+            "summary": "佩妮的厨师工作续聘一年，莉莉订婚不会自行取消。",
+            "detail": "佩妮在宴前提交工作安排，请公爵夫人签字续聘一年。文件写明聘任由公爵夫人决定，婚事本身不改变本年度的雇佣。这降低立即失业的威胁，不证明佩妮没有怨恨或不会杀人。公爵夫人不在本局投票席，也没有她目击凶案或全程陪同的事实。",
+            "kind": "material"
+          },
+          {
+            "id": "dessert_visit",
+            "title": "改编共同经历：甜点陈列参观",
+            "summary": "格莱姆斯、罗恩、查尔斯、莉莉开宴前都参观过临时陈列。",
+            "detail": "案前筹备把食品储藏室暂作陈列间，佩妮介绍甜点，格莱姆斯、罗恩、查尔斯和莉莉共同进去看过。参观结束后各自回晚宴安排，命案尚未发生。只能证明熟悉入口、真实进入与现场为共享服务空间，不能把任何人后来独处自动放到那里，也不能推定整晚有人看守。",
+            "kind": "testimony"
+          },
+          {
+            "id": "dessert_invitation",
+            "title": "改编反制：佩妮的私人试味邀请",
+            "summary": "服务台抽屉里的纸条请莉莉宴会中途单独到陈列间。",
+            "detail": "佩妮亲笔便条：‘莉莉，开宴后请单独回来核对最后的甜点菜单，佩妮。’纸条从莉莉带回的回执一起留在服务台抽屉，字迹归属本人承认，没有独立笔迹鉴定。它把公共参观与后来的私人约见分开。任何人可搜；格莱姆斯或芬奇在佩妮与莉莉的私人争执公开后也会核对服务单据。纸条没有钟点，不是杀人直接录像。",
+            "kind": "material"
+          }
+        ]
+      },
+      "storyVariant": "challenge",
+      "preparation": {
+        "choices": [
+          {
+            "id": "open_dessert",
+            "title": "请求续聘，开放甜点陈列",
+            "summary": "即时生计与场地接触发生真实变化，私人怨恨及后来的邀请仍可追查；没有保证投票结果。"
+          },
+          {
+            "id": "original_plan",
+            "title": "完整原作的厨房路线",
+            "summary": "保留原解雇威胁与私下菜单约见，全部原作人物事实完整。"
+          }
+        ],
+        "chosenId": "open_dessert"
+      },
+      "activeCaseFingerprint": "c8975a437d222b9b3a5bfe9bef7bcc16362b083018676fd2ec6812968364e940"
+    }
+  }
+}

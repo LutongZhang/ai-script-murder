@@ -1,0 +1,75 @@
+{
+  "scope": "Mechanical public source and book/context isolation, complete reveal, checkpoint restoration, and irreversible preparation; no model calls or votes.",
+  "levels": [
+    {
+      "scriptId": "ferdinand_will",
+      "caseFingerprint": "a837946d4207043e41d070a4107563a4cc4a8192fab6c815a6a48ed9d68e1dd0",
+      "rolesChecked": 7,
+      "preparationsChecked": 3,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "grand_hotel",
+      "caseFingerprint": "0ec9d18a44f221ce7d3dfc1a4406fde5a7e68cb1a6e9f2e13319c784f1145422",
+      "rolesChecked": 6,
+      "preparationsChecked": 4,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "ravenel_manor",
+      "caseFingerprint": "821df6d802b9b98b6302b002c91c618b8ce6ff69b7ec56e310b01b1c76e2a669",
+      "rolesChecked": 8,
+      "preparationsChecked": 2,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "golden_stapler",
+      "caseFingerprint": "10c79d7ce1da7e4eae41d66585afcf7357822f76efc9c037b55bb966d4c9f673",
+      "rolesChecked": 8,
+      "preparationsChecked": 3,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "corbin_ball",
+      "caseFingerprint": "9cd565abf4060ce25043c1e9b01ff9e014e2a0794d613c6a5fefa3b4efe45375",
+      "rolesChecked": 8,
+      "preparationsChecked": 3,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "new_year_1999",
+      "caseFingerprint": "caf3d61478405a863070d0b9a04d2390c56e1961c827a3f03fea6cee81cfea6b",
+      "rolesChecked": 8,
+      "preparationsChecked": 2,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "game_of_scandal",
+      "caseFingerprint": "44389894888afdf83eccf3e8864c679e0ec8c668bdc24c5cb3a553b014a9da12",
+      "rolesChecked": 5,
+      "preparationsChecked": 2,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "snowglobe_murder",
+      "caseFingerprint": "76f324928c738606b873fca5eb05e45b81048a98bd6dc073906b67b07644d239",
+      "rolesChecked": 6,
+      "preparationsChecked": 3,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "hotel_ambrose",
+      "caseFingerprint": "e770e2bdc26818f954928446ca6b2e502639a83d20363c1a15f86d8418d3a270",
+      "rolesChecked": 8,
+      "preparationsChecked": 6,
+      "publicSourceIsolation": true
+    },
+    {
+      "scriptId": "business_of_murder",
+      "caseFingerprint": "bb9bf3586694c4f3203d6e64e38de03673ce4a96e4a6cd69cd2dbcc0142442eb",
+      "rolesChecked": 7,
+      "preparationsChecked": 2,
+      "publicSourceIsolation": true
+    }
+  ]
+}

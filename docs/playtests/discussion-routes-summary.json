@@ -1,0 +1,339 @@
+{
+  "date": "2026-11-19",
+  "provider": "traex",
+  "model": "Doubao-Seed-2.1-Turbo",
+  "codeSha256": {
+    "backend/game.py": "baaa62d9ae70973cec6ef71f03a6a20bb4b6f36e1a90151416ba0be57cb462ef",
+    "backend/npc_ai.py": "361f6f2b35636ae1df781fe5a2cdea8af598bc4a630a78b3340749a8abb197c8",
+    "backend/scripts.py": "41fa89b65e37633c4dcdbb263293156ea7c958c584087eb043ce96d3f4aadd76",
+    "backend/scripts/rain_lock.json": "d1f5624dcf012065dbfe414aaec94a1e0487f2feb18fc26a4e3d005b039d4a7a",
+    "backend/scripts/last_letter.json": "886e09eda2580d9e880572bfce70878f3463a8b5544febebfafd80208b392469",
+    "backend/scripts/ravenel_manor.json": "6e33aaa996c490b0b3bd0a278b361273fc926077021d4c47ef8a4d6e07178d64"
+  },
+  "codeFrozen": true,
+  "sameAsPreviousSixRuns": true,
+  "measurement": "Successful committed generate_reply calls; internal format retries not counted separately",
+  "runs": [
+    {
+      "caseId": "last_letter",
+      "run": "withhold6",
+      "successfulActions": 32,
+      "failedAttempts": 10,
+      "failedAttemptErrors": {
+        "traex 常驻服务被当前运行环境拒绝启动（权限不足）。请检查后端运行环境的权限；本轮未保存。": 10
+      },
+      "successfulGenerateCalls": 18,
+      "generateModes": {
+        "private": 6,
+        "public": 9,
+        "vote": 3
+      },
+      "completePublicRounds": 3,
+      "voteCounts": {
+        "reporter": 1,
+        "secretary": 3
+      },
+      "votes": [
+        {
+          "voterId": "secretary",
+          "voterName": "许知遥",
+          "targetId": "reporter",
+          "targetName": "唐梨",
+          "reason": "玩家的独立指认"
+        },
+        {
+          "voterId": "conductor",
+          "voterName": "顾鸣",
+          "targetId": "secretary",
+          "targetName": "许知遥",
+          "reason": "调度记录加驾驶员能证明我22:55到23:10在驾驶室，陆先生点单也覆盖死亡窗口，这两段按证据先排除。许秘书22:50到23:12一直拿着备用总钥匙，压着死亡时间；她认戴深蓝围巾，跟22:58进包厢的背影对得上；23:08又独自进过有服务柜的备餐区，凶器至今没找着。唐记者有动机和走廊空档，但她没钥匙，门是从外头锁的。这是推断不是目击，可目前对得上的是许知遥，我投她。"
+        },
+        {
+          "voterId": "reporter",
+          "voterName": "唐梨",
+          "targetId": "secretary",
+          "targetName": "许知遥",
+          "reason": "我投许知遥。确认的事实：借用簿上22:50到23:12备用总钥匙挂在她名下，正好压着22:55到23:05的死亡窗口，23:06那声锁门时钥匙也还在她手里；她自己承认今晚戴过深蓝围巾，和我22:58看见进包厢的背影吻合；23:08她又独自进了有服务柜的备餐区两分钟、没点餐，凶器至今没找到。局限是我只看见背影没看清脸，凶器也还没搜出来，这些不能写成亲眼看见她动手，但目前疑点最重的是她。"
+        },
+        {
+          "voterId": "dealer",
+          "voterName": "陆行舟",
+          "targetId": "secretary",
+          "targetName": "许知遥",
+          "reason": "我投许知遥。硬点都压在她身上：22:50到23:12备用总钥匙挂在她名下，覆盖死亡窗口；她自认戴深蓝围巾，和22:58目击的背影相合；23:08她又独自进了服务柜所在的备餐区。我搜过那柜子，找到一枚被擦过的黄铜镇纸，窄边对得上伤口，底缝有血、侧面粘着深蓝纤维。唐梨走廊那段无人印证我没忘，但目前没有物证把她引向凶器，只能保留怀疑。信息仍有限，这是我按现有线索的选择。"
+        }
+      ],
+      "accusedName": "许知遥",
+      "tiedNames": [],
+      "groupSolved": true,
+      "goals": [
+        {
+          "title": "避免成为最终被指认的人",
+          "complete": false,
+          "steps": []
+        },
+        {
+          "title": "避免责任书被公开",
+          "complete": true,
+          "steps": []
+        }
+      ],
+      "publicIds": [
+        "medical_note",
+        "locked_door",
+        "key_log",
+        "service_note",
+        "old_news",
+        "dining_receipt",
+        "platform_order",
+        "corridor_sighting"
+      ],
+      "searchedLocations": [
+        "luggage",
+        "pantry",
+        "office"
+      ],
+      "checks": {
+        "uniqueCommittedRequests": true,
+        "allVotesBeforeReveal": true,
+        "allNpcVotesGenerated": true,
+        "pendingEmpty": true,
+        "checkpointRebuildMatches": true,
+        "recountMatches": true
+      },
+      "assets": {
+        "log": "docs/playtests/last-letter-withhold6.jsonl",
+        "state": "docs/playtests/last-letter-withhold6.state.json"
+      },
+      "requestsToLine": {
+        "last-withhold6-start": 1,
+        "last-withhold6-reading": 2,
+        "last-withhold6-dealer-first": 3,
+        "last-withhold6-conductor-first": 4,
+        "last-withhold6-reporter-first": 5,
+        "last-withhold6-search-phase": 6,
+        "last-withhold6-search-luggage": 7,
+        "last-withhold6-search-pantry": 8,
+        "last-withhold6-search-office": 9,
+        "last-withhold6-dealer-receipt": 10,
+        "last-withhold6-public-phase": 11,
+        "last-withhold6-dealer-withhold": 12,
+        "last-withhold6-conductor-recruit": 13,
+        "last-withhold6-pub-dining": 14,
+        "last-withhold6-pub-platform": 15,
+        "last-withhold6-round1-open": 16,
+        "last-withhold6-round1-turn1": 17,
+        "last-withhold6-round1-turn2": 18,
+        "last-withhold6-round1-turn3": 19,
+        "last-withhold6-round2-open": 20,
+        "last-withhold6-round2-turn1": 21,
+        "last-withhold6-round2-turn2": 22,
+        "last-withhold6-round2-turn3": 23,
+        "last-withhold6-round3-open": 24,
+        "last-withhold6-round3-turn1": 25,
+        "last-withhold6-round3-turn2": 26,
+        "last-withhold6-round3-turn3": 27,
+        "last-withhold6-vote-phase": 28,
+        "last-withhold6-player-vote": 29,
+        "last-withhold6-vote-turn1": 30,
+        "last-withhold6-vote-turn2": 31,
+        "last-withhold6-vote-turn3": 32
+      },
+      "weaponCardHidden": true,
+      "weaponOrFiberPublicMentions": [],
+      "weaponDisclosureWithheld": true
+    },
+    {
+      "caseId": "ravenel_manor",
+      "run": "gardener4",
+      "successfulActions": 43,
+      "failedAttempts": 10,
+      "failedAttemptErrors": {
+        "traex 常驻服务被当前运行环境拒绝启动（权限不足）。请检查后端运行环境的权限；本轮未保存。": 10
+      },
+      "successfulGenerateCalls": 27,
+      "generateModes": {
+        "private": 6,
+        "public": 14,
+        "vote": 7
+      },
+      "completePublicRounds": 2,
+      "voteCounts": {
+        "basile": 1,
+        "lestrade": 7
+      },
+      "votes": [
+        {
+          "voterId": "lestrade",
+          "voterName": "莱斯特拉德",
+          "targetId": "basile",
+          "targetName": "巴西尔",
+          "reason": "玩家的独立指认"
+        },
+        {
+          "voterId": "irma",
+          "voterName": "伊尔玛",
+          "targetId": "lestrade",
+          "targetName": "莱斯特拉德",
+          "reason": "我指认莱斯特拉德。我确知23:40有持银头手杖的鸟嘴医生离开无人看守的塔楼，加斯帕有橘园不在场证明，整晚持这根手杖的只有他，饮杯前这段空窗只有他被目击进过塔楼；21:15他带泥从花园进、旧处方与未摸脉就定死因也都指向他。但我没亲眼见他投毒或剪乌头，这些仍是怀疑，只是当前线索里他嫌疑最重。"
+        },
+        {
+          "voterId": "gaspard",
+          "voterName": "加斯帕",
+          "targetId": "lestrade",
+          "targetName": "莱斯特拉德",
+          "reason": "我指认莱斯特拉德。确知的是：23:40我在橘园，不在塔楼；伊尔玛与维克图瓦都看到持银头手杖的鸟嘴医生在那前后进出塔楼，满厅只有他有那根手杖。另外奥斯卡见他21:15从花园进来、手套沾泥，巴西尔说九点有鸟嘴人蹲在乌头边。这些都不是亲见他剪乌头或投毒，但机会与线索最集中在他身上，其余人的行踪也未被完全排除。"
+        },
+        {
+          "voterId": "eleonore",
+          "voterName": "埃莱奥诺尔",
+          "targetId": "lestrade",
+          "targetName": "莱斯特拉德",
+          "reason": "我指认莱斯特拉德医生。确知的事实有三层：23:40伊尔玛见其出塔楼、维克图瓦见其往塔楼去，两道目击都指向持银头手杖的鸟嘴人，而加斯帕当时有维克图瓦作证不在场；21:15他从花园进屋、手套沾泥，与园丁所见九点有鸟嘴人蹲乌头边的时间窗口吻合；他连脉都没摸就宣布心脏病发。局限是：没人亲见他下毒或剪乌头，园丁的机会也未完全排除。但综合接触杯子的时机、毒源关联和草率诊断，我选他。"
+        },
+        {
+          "voterId": "basile",
+          "voterName": "巴西尔",
+          "targetId": "lestrade",
+          "targetName": "莱斯特拉德",
+          "reason": "我投莱斯特拉德。分清事实与推断：我九点只见鸟嘴人蹲在花坛，没看见剪乌头，后来才发现被剪；但奥斯卡亲见医生九点一刻带泥从花园进屋，时间正卡在我目击前后。伊尔玛、维克图瓦又见23:40拄手杖的鸟嘴医生进塔楼——银头手杖满屋只有他一根；发现尸体时他连脉都没摸就定了死因。没人亲见他投毒，这仍是推断，别人更早的机会也没排除，但线索目前最集中指向他。"
+        },
+        {
+          "voterId": "victoire",
+          "voterName": "维克图瓦",
+          "targetId": "lestrade",
+          "targetName": "莱斯特拉德",
+          "reason": "我指认莱斯特拉德。确知的事实有三条：23:40我亲眼看见加斯帕坐在橘园我对面，所以伊尔玛见到从塔楼出来的持杖鸟嘴人不是他，而银头手杖整晚只有医生一根；21:15他从花园带泥进屋，与乌头被剪的时段吻合；他没摸脉就咬定心脏病发。局限也得说清：无人亲见他剪乌头或往杯里投毒，其他人更早接触杯子的可能不能完全排除，但目前线索最集中地指向他。"
+        },
+        {
+          "voterId": "ophelie",
+          "voterName": "奥菲莉",
+          "targetId": "lestrade",
+          "targetName": "莱斯特拉德",
+          "reason": "我把票投给莱斯特拉德。我亲历晚餐时他主动打听仪式杯放在哪、塔楼何时准备好；奥斯卡见他21:15带泥从花园进屋，与21:00花坛乌头被剪的时间吻合；伊尔玛和维克图瓦两道目击把23:40拄银头手杖进塔楼的人指向他，那正是斟酒之后、饮杯之前。再加上他没摸脉就咬定心脏病发。但我没有亲见他剪乌头或往杯里下毒，这是多重行踪叠合的判断，其他人更早的机会并未完全排除。"
+        },
+        {
+          "voterId": "oscar",
+          "voterName": "奥斯卡",
+          "targetId": "lestrade",
+          "targetName": "莱斯特拉德",
+          "reason": "我投莱斯特拉德医生。21:15我亲眼认出他从花园经露台门进屋、手套沾满泥——这是事实，但我没看见他剪乌头。23:40拄银头手杖进塔楼的身影，加斯帕有不在场证明，而整晚只有医生有那根手杖；再加上他没摸脉就定心脏病发、旧处方的疑点，他接触毒源和杯子的时机最吻合。可这仍是基于行踪的怀疑，我并没有亲见他投毒，别人更早的机会也没完全排除。"
+        }
+      ],
+      "accusedName": "莱斯特拉德",
+      "tiedNames": [],
+      "groupSolved": true,
+      "goals": [
+        {
+          "title": "避免成为最终被指认的凶手",
+          "complete": false,
+          "steps": []
+        },
+        {
+          "title": "取得旧处方并避免它公开",
+          "complete": false,
+          "steps": [
+            {
+              "title": "取得「玛蒂尔德的旧处方」",
+              "complete": true
+            },
+            {
+              "title": "保持未公开「玛蒂尔德的旧处方」",
+              "complete": false
+            }
+          ]
+        },
+        {
+          "title": "让大家接受心脏病发的解释，或转而怀疑别人",
+          "complete": null,
+          "steps": []
+        }
+      ],
+      "publicIds": [
+        "discovery",
+        "cup_dregs",
+        "aconite",
+        "prescription",
+        "cane_sighting",
+        "orangery_alibi",
+        "quick_diagnosis",
+        "muddy_gloves",
+        "fuse_prank"
+      ],
+      "searchedLocations": [
+        "tower_table",
+        "flowerbed",
+        "spirit_box",
+        "irma_purse"
+      ],
+      "checks": {
+        "uniqueCommittedRequests": true,
+        "allVotesBeforeReveal": true,
+        "allNpcVotesGenerated": true,
+        "pendingEmpty": true,
+        "checkpointRebuildMatches": true,
+        "recountMatches": true
+      },
+      "assets": {
+        "log": "docs/playtests/ravenel-gardener4.jsonl",
+        "state": "docs/playtests/ravenel-gardener4.state.json"
+      },
+      "requestsToLine": {
+        "ravenel-gardener4-start": 1,
+        "ravenel-gardener4-reading": 2,
+        "ravenel-gardener4-irma-first": 3,
+        "ravenel-gardener4-irma-verify": 4,
+        "ravenel-gardener4-basile-first": 5,
+        "ravenel-gardener4-ophelie-first": 6,
+        "ravenel-gardener4-eleonore-first": 7,
+        "ravenel-gardener4-search-phase": 8,
+        "ravenel-gardener4-search-cup": 9,
+        "ravenel-gardener4-search-flowerbed": 10,
+        "ravenel-gardener4-confront-phase": 11,
+        "ravenel-gardener4-search-spiritbox": 12,
+        "ravenel-gardener4-search-purse": 13,
+        "ravenel-gardener4-pub-cup": 14,
+        "ravenel-gardener4-pub-aconite": 15,
+        "ravenel-gardener4-round1-open": 16,
+        "ravenel-gardener4-round1-turn1": 17,
+        "ravenel-gardener4-round1-turn2": 18,
+        "ravenel-gardener4-round1-turn3": 19,
+        "ravenel-gardener4-round1-reply": 20,
+        "ravenel-gardener4-round1-turn4": 21,
+        "ravenel-gardener4-round1-turn5": 22,
+        "ravenel-gardener4-round1-turn6": 23,
+        "ravenel-gardener4-round1-turn7": 24,
+        "ravenel-gardener4-irma-recruit": 25,
+        "ravenel-gardener4-round2-open": 26,
+        "ravenel-gardener4-round2-turn1": 27,
+        "ravenel-gardener4-round2-turn2": 28,
+        "ravenel-gardener4-round2-turn3": 29,
+        "ravenel-gardener4-round2-reply": 30,
+        "ravenel-gardener4-round2-turn4": 31,
+        "ravenel-gardener4-round2-turn5": 32,
+        "ravenel-gardener4-round2-turn6": 33,
+        "ravenel-gardener4-round2-turn7": 34,
+        "ravenel-gardener4-vote-phase": 35,
+        "ravenel-gardener4-player-vote": 36,
+        "ravenel-gardener4-vote-turn1": 37,
+        "ravenel-gardener4-vote-turn2": 38,
+        "ravenel-gardener4-vote-turn3": 39,
+        "ravenel-gardener4-vote-turn4": 40,
+        "ravenel-gardener4-vote-turn5": 41,
+        "ravenel-gardener4-vote-turn6": 42,
+        "ravenel-gardener4-vote-turn7": 43
+      }
+    }
+  ],
+  "successfulGenerateCalls": 45,
+  "failedAttempts": 20,
+  "exportSha256": {
+    "docs/playtests/last-letter-withhold6.jsonl": "f193e85e0ff4df22de779c1726b81ae69feb7f2bfdb4884b8367a643d941b638",
+    "docs/playtests/last-letter-withhold6.state.json": "d25d213e08ded1c61d7c37e06bedb02dc9e16d26e459343300e5a4e042d84d93",
+    "docs/playtests/ravenel-gardener4.jsonl": "ea65756df04a65fd85bbf6b1ee460dd9efeca27f93ca3a96ef4b504bd2da17e3",
+    "docs/playtests/ravenel-gardener4.state.json": "c4696485739c324c3d36a25710e8e94fe9eee9d6e11bb5b7660dcbc8cb7d8428"
+  },
+  "gitDiffCheckPassed": true,
+  "reportLinksAndLineRangesValid": true,
+  "reportSha256": "60a75385006de555077fd9b462ac06ad71f15479b830a61d893130e5233aa0f0"
+}

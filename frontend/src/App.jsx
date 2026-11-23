@@ -5,6 +5,7 @@ import { ScriptLibrary } from "./components/ScriptLibrary.jsx";
 import { RoleLobby } from "./components/RoleLobby.jsx";
 import { GameWorkspace } from "./components/GameWorkspace.jsx";
 import { VoiceSettings } from "./components/VoiceSettings.jsx";
+import { AnimatedScene } from "./components/AnimatedScene.jsx";
 
 export default function App() {
   const narration = useNarration();
@@ -12,6 +13,7 @@ export default function App() {
   const { state, screen, busy, error } = game;
   const [confirmReset, setConfirmReset] = useState(false);
   const [voiceSettings, setVoiceSettings] = useState(false);
+  const [scenePaused, setScenePaused] = useState(false);
   const theme = screen === "library" ? "library" : state?.case.theme || "rain";
 
   useEffect(() => {
@@ -32,13 +34,14 @@ export default function App() {
     game.selectScript(id);
   }
 
-  return <div className={`app theme-${theme}`}>
+  return <div className={`app theme-${theme}${scenePaused ? " animation-paused" : ""}`}>
     {theme === "rain" && <div className="rain" aria-hidden="true" />}
     <div className="ambient" aria-hidden="true" />
     <header className="topbar">
       <button className="brand" disabled={Boolean(busy)} onClick={openLibrary}>局中人<span>AI 陪玩剧本杀</span></button>
       <div className="header-actions">
         <span className="live-dot" /><span>一人入局 · AI 同桌</span>
+        {screen === "library" && <button aria-pressed={scenePaused} onClick={() => setScenePaused((value) => !value)}>{scenePaused ? "播放场景" : "暂停场景"}</button>}
         {screen !== "library" && <button disabled={Boolean(busy)} onClick={openLibrary}>剧本库</button>}
         {narration.supported && <button aria-pressed={narration.voice} onClick={narration.toggleVoice}>语音{narration.voice ? "开" : "关"}</button>}
         {narration.supported && state && screen !== "library" && <button onClick={() => setVoiceSettings(true)}>人物声音</button>}
@@ -50,13 +53,15 @@ export default function App() {
       {!state && <button onClick={() => window.location.reload()}>重新连接</button>}
     </div>}
     {!state && <div className="loading">{error ? "暂时无法连接剧本库。" : "正在打开故事陈列室…"}</div>}
+    {state && screen !== "library" && <AnimatedScene state={state} paused={scenePaused} onToggle={() => setScenePaused((value) => !value)} />}
     {state && screen === "library" && <>
       {busy && <div className="library-status status" role="status"><span className="spinner" />{busy}</div>}
-      <ScriptLibrary scripts={game.scripts} busy={busy} onSelect={selectScript} />
+      <ScriptLibrary scripts={game.scripts} busy={busy} onSelect={selectScript} paused={scenePaused} />
     </>}
     {state && screen === "lobby" && <RoleLobby state={state} busy={busy}
+      aiService={game.aiService}
       onBack={openLibrary} onStart={(roleId) => game.action("start", { roleId })}
-      onStartKiller={() => game.action("start-killer")} />}
+      onStartKiller={(variant) => game.action("start-killer", { variant })} />}
     {state?.player && screen === "game" && <GameWorkspace key={`${state.case.id}:${state.player.id}`} game={game} narration={narration} />}
 
     {voiceSettings && state && <VoiceSettings state={state} narration={narration} onClose={() => setVoiceSettings(false)} />}

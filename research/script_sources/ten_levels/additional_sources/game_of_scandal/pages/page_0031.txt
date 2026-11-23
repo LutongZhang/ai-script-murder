@@ -1,0 +1,22 @@
+31 
+Wait for Mrs Finch’s introductions 
+“My name is Samuel Danforth, and I am a close friend of 
+Charles Lockingham.” 
+Wait for introductions from other participants 
+How did you know the victim? 
+Innocent: “I barely knew her. I’d met Lily once before the 
+party tonight. Charles and I have been friends since 
+childhood – we were so close that we agreed we would 
+never marry. It was quite a shock when he introduced me 
+to Lily a few weeks ago. I was finding it tough to let go of 
+our childhood pact but there was no persuading Charles. 
+Still, Lily seemed nice enough.” 
+Guilty: “I’d only met her once before this evening! Charles 
+and I have been friends since childhood – we were so 
+close that we agreed we would never marry. It was quite 
+a shock when he introduced me to Lily a few weeks ago. I 
+was quite upset that Charles had broken our childhood 
+pact for someone like her.” 
+ 
+30 
+Samuel Danforth’s script 

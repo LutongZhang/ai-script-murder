@@ -1,12 +1,15 @@
+import { useState } from "react";
+
 export function AccusationReminder({ readiness, nextLabel, locked, onContinue, onConfirm }) {
+  const [finalStatement, setFinalStatement] = useState("");
   return <div className="dialog-backdrop" onClick={onContinue}>
     <section className="confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="accusation-title"
       aria-describedby="accusation-description" onClick={(event) => event.stopPropagation()}
       onKeyDown={(event) => {
         if (event.key === "Escape") onContinue();
         if (event.key === "Tab") {
-          const buttons = [...event.currentTarget.querySelectorAll("button:not(:disabled)")];
-          const first = buttons[0], last = buttons.at(-1);
+          const controls = [...event.currentTarget.querySelectorAll("button:not(:disabled), textarea:not(:disabled)")];
+          const first = controls[0], last = controls.at(-1);
           if (first && event.shiftKey && document.activeElement === first) {
             event.preventDefault(); last.focus();
           } else if (last && !event.shiftKey && document.activeElement === last) {
@@ -23,8 +26,13 @@ export function AccusationReminder({ readiness, nextLabel, locked, onContinue, o
           ? <ul className="facts">{readiness.warnings.map((warning) => <li key={warning}>{warning}</li>)}</ul>
           : <p>当前没有剩余搜索机会，已有新线索公开。线索数量不代表真相已经查明，请确认是否还需要交流核实。</p>}
       </>}
+      <label className="final-statement">最后陈述（可选）
+        <textarea aria-label="最后陈述" maxLength={2000} disabled={locked} value={finalStatement}
+          onChange={(event) => setFinalStatement(event.target.value)}
+          placeholder="回应最后一轮的质疑，或补充自己的判断。所有人都会看到，再独立投票。" />
+      </label>
       <div><button autoFocus onClick={onContinue}>继续调查</button>
-        <button className="primary" disabled={locked} onClick={onConfirm}>确认进入{nextLabel}</button></div>
+        <button className="primary" disabled={locked} onClick={() => onConfirm(finalStatement)}>确认进入{nextLabel}</button></div>
     </section>
   </div>;
 }

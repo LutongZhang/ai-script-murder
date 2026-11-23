@@ -1,0 +1,24 @@
+42 
+Wait for Mrs Finch’s introductions 
+“I am Jude Moss, renowned harpist, and I was hired to 
+provide entertainment for tonight’s soirée.” 
+Wait for introductions from other participants 
+How did you know the victim? 
+Innocent: “I don’t really know Lily, apart from when she 
+worked at the Harringtons’ and I was hired there for a 
+ball. She hired me for this evening, and I was surprised to 
+have been asked, given I had a slight run-in with Charles 
+at the Harringtons’, but I was happy to accept and sweep 
+this under the rug.” 
+Guilty: “I don’t really know Lily, apart from when she 
+worked at the Harringtons’. I was hired there for a ball 
+once, where I had an unfortunate run-in with Charles. 
+Thankfully this spat didn’t affect my being hired tonight – 
+it seems Charles didn’t remember at all.” 
+Did you have any disagreements with the victim? 
+Innocent: “No, Lily hired me for this evening and I’m very 
+sorry to hear of the horrible events that have transpired. 
+I’m not sure whether Charles had ever told her of our 
+little spat, but she never mentioned it.” 
+41 
+Jude Moss’ script 

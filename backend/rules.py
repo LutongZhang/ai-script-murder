@@ -4,8 +4,13 @@ from __future__ import annotations
 from copy import deepcopy
 from typing import Any
 
-ACTIONS = {"private", "initiative", "search", "publish", "discuss", "vote"}
-KINDS = {"reading", "exchange", "search", "discussion", "accusation", "reveal"}
+ACTIONS = {"private", "initiative", "search", "publish", "discuss", "vote", "prepare"}
+KINDS = {"reading", "preparation", "exchange", "search", "discussion", "accusation", "reveal"}
+PREPARATION_PHASE = {
+    "id": "preparation", "kind": "preparation", "label": "案前筹备",
+    "objective": "案件尚未发生。选择一次执行方案，再推进让计划成为实际事件；不能在案后改写目击。",
+    "actions": ["prepare"],
+}
 CLASSIC_MODE = {
     "id": "classic", "label": "六幕剧本杀",
     "phases": [
@@ -99,6 +104,10 @@ def validate_mode(mode: Any, evidence_ids: set[str], role_ids: set[str]) -> None
             raise ValueError("Unknown phase action")
         if len(actions) != len(set(actions)):
             raise ValueError("Duplicate phase action")
+        if ("prepare" in actions) != (phase["kind"] == "preparation"):
+            raise ValueError("Only preparation may allow prepare")
+        if phase["kind"] == "preparation" and (index != 1 or actions != ["prepare"]):
+            raise ValueError("Preparation must follow reading and allow only prepare")
         if ("vote" in actions) != (phase["kind"] == "accusation"):
             raise ValueError("Only an accusation phase may allow voting")
         if phase["kind"] == "accusation" and (index != len(phases) - 2 or actions != ["vote"]):
@@ -122,6 +131,17 @@ def validate_mode(mode: Any, evidence_ids: set[str], role_ids: set[str]) -> None
                 raise ValueError("Unknown phase private evidence")
     if phases[0]["kind"] != "reading" or phases[0]["actions"] or phases[-1]["kind"] != "reveal":
         raise ValueError("Mode must begin with reading and end with reveal")
+
+
+def challenge_mode(mode: dict[str, Any]) -> dict[str, Any]:
+    result = deepcopy(mode)
+    result["phases"].insert(1, deepcopy(PREPARATION_PHASE))
+    result["phases"][0] = {
+        "id": mode["phases"][0]["id"], "kind": "reading", "label": "案前读本",
+        "objective": "阅读你的身份、动机和尚未执行的计划。筹备选择之前，今晚的案件还没有发生。",
+        "actions": [],
+    }
+    return result
 
 
 def public_mode(mode: dict[str, Any]) -> dict[str, Any]:

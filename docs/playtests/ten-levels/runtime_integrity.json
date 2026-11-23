@@ -1,0 +1,143 @@
+{
+  "checkedAt": "2026-11-23T07:02:11.766817+00:00",
+  "url": "http://127.0.0.1:8018",
+  "frontendServed": true,
+  "levels": [
+    {
+      "level": 1,
+      "scriptId": "ferdinand_will",
+      "verification": "verified",
+      "roles": 7,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 2,
+      "scriptId": "grand_hotel",
+      "verification": "verified",
+      "roles": 6,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 3,
+      "scriptId": "ravenel_manor",
+      "verification": "verified",
+      "roles": 8,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 4,
+      "scriptId": "golden_stapler",
+      "verification": "verified",
+      "roles": 8,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 5,
+      "scriptId": "corbin_ball",
+      "verification": "verified",
+      "roles": 8,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 6,
+      "scriptId": "new_year_1999",
+      "verification": "verified",
+      "roles": 8,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 7,
+      "scriptId": "game_of_scandal",
+      "verification": "verified",
+      "roles": 5,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 8,
+      "scriptId": "snowglobe_murder",
+      "verification": "verified",
+      "roles": 6,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 9,
+      "scriptId": "hotel_ambrose",
+      "verification": "verified",
+      "roles": 8,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    },
+    {
+      "level": 10,
+      "scriptId": "business_of_murder",
+      "verification": "verified",
+      "roles": 7,
+      "publishedCatalogMatches": true,
+      "preRolePrivacy": true
+    }
+  ],
+  "aiStatus": {
+    "provider": "traex",
+    "transport": "stdio",
+    "running": false,
+    "ready": false,
+    "pid": null,
+    "pids": [],
+    "processStarts": 1,
+    "sessionCount": 0,
+    "lastError": "traex 常驻服务被当前运行环境拒绝启动（权限不足）。请检查后端运行环境的权限；本轮未保存。",
+    "formatRetries": 0,
+    "lastFormatError": null
+  },
+  "browser": {
+    "status": "界面检查通过；实时回复受阻",
+    "detail": "真实浏览器已核对十关入口、案前读本、选择并确认退保方案、方案锁定、两名角色独立草稿及失败提示隔离。当前后台环境拒绝启动 traex；没有取得浏览器实时回复，不将空对话或草稿记为通关。",
+    "viewId": "41d517c4-5e26-49d4-80ff-fde2c787e4a7",
+    "officialLevelCards": 10,
+    "verifiedBadges": 10,
+    "representativeScript": "grand_hotel",
+    "player": "贝尔特夫人",
+    "preparation": {
+      "chosenId": "surrender_policy",
+      "confirmedInUI": true,
+      "optionsLocked": true,
+      "confirmedThroughHTTP": true
+    },
+    "draftIsolation": {
+      "roles": ["janek", "rose"],
+      "secondRoleInitiallyEmpty": true,
+      "firstRoleDraftRestored": true,
+      "firstRoleErrorAbsentFromSecondRole": true
+    },
+    "realChat": {
+      "status": "blocked",
+      "attemptedRole": "janek",
+      "confirmedReplies": 0,
+      "failureKeptDraft": true,
+      "failedTurnNotSaved": true,
+      "reason": "traex 常驻服务被当前运行环境拒绝启动（权限不足）。"
+    },
+    "finalPage": "十关剧本库",
+    "finalHTTPState": {
+      "phaseKind": "exchange",
+      "storyVariant": "challenge",
+      "chosenId": "surrender_policy",
+      "privateTurns": {
+        "lucien": 0,
+        "rose": 0,
+        "edmond": 0,
+        "janek": 0,
+        "celestine": 0
+      },
+      "result": null
+    }
+  }
+}

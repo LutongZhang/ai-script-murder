@@ -1,0 +1,511 @@
+{
+  "assets": [
+    {
+      "id": "your_scenario_fr_html",
+      "url": "https://www.your-scenario.com/scenario-murder-party/kit",
+      "file": "your_scenario_fr/kit.html"
+    },
+    {
+      "id": "your_scenario_fr_pdf",
+      "url": "https://www.your-scenario.com/kits/kit-murder-party-your-scenario.pdf",
+      "file": "your_scenario_fr/kit.pdf"
+    },
+    {
+      "id": "golden_stapler_html",
+      "url": "https://www.kraftylab.com/blog/murder-mystery-game",
+      "file": "golden_stapler/game.html"
+    },
+    {
+      "id": "kraftylab_christmas_html",
+      "url": "https://www.kraftylab.com/blog/christmas-murder-mystery",
+      "file": "candidates/kraftylab_christmas.html"
+    },
+    {
+      "id": "kraftylab_1920s_html",
+      "url": "https://www.kraftylab.com/blog/1920s-murder-mystery",
+      "file": "candidates/kraftylab_1920s.html"
+    },
+    {
+      "id": "teambuilding_virtual_html",
+      "url": "https://teambuilding.com/blog/virtual-murder-mystery",
+      "file": "candidates/teambuilding_virtual.html"
+    },
+    {
+      "id": "business_html",
+      "url": "https://www.darkshire.net/jhkim/rpg/murder/business.html",
+      "file": "business_of_murder/official.html"
+    },
+    {
+      "id": "business_zip",
+      "url": "https://www.darkshire.net/jhkim/rpg/murder/bmurder_txt.zip",
+      "file": "business_of_murder/original.zip"
+    },
+    {
+      "id": "sour_grapes_html",
+      "url": "https://www.whodunitmysteries.com/sour.html",
+      "file": "candidates/sour_grapes.html"
+    },
+    {
+      "id": "jazz_free_html",
+      "url": "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html",
+      "file": "candidates/jazz_free.html"
+    },
+    {
+      "id": "malachai_free_html",
+      "url": "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html",
+      "file": "candidates/malachai_free.html"
+    },
+    {
+      "id": "sour_grapes_pdf",
+      "url": "https://www.whodunitmysteries.com/SourGrapesofWrath.pdf",
+      "discoveredUrl": "http://www.whodunitmysteries.com/SourGrapesofWrath.pdf",
+      "discoveredFrom": "sour_grapes_html",
+      "file": "sour_grapes/full.pdf"
+    },
+    {
+      "id": "ruth_ware_html",
+      "url": "https://ruthware.com/murdermysterypartygame/",
+      "file": "detective_club/official.html"
+    },
+    {
+      "id": "ruth_host_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware_Murder-Mystery-Pack_v2.pdf",
+      "file": "detective_club/host.pdf"
+    },
+    {
+      "id": "ruth_valerie_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Valerie-Chime-Character-Booklet_v1.pdf",
+      "file": "detective_club/valerie.pdf"
+    },
+    {
+      "id": "ruth_alex_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Alex-Masters-Character-Booklet_v1.pdf",
+      "file": "detective_club/alex.pdf"
+    },
+    {
+      "id": "ruth_dolores_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Dolores-de-lAmour-Character-Booklet_v1.pdf",
+      "file": "detective_club/dolores.pdf"
+    },
+    {
+      "id": "ruth_andrews_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_A.-N.-Andrews-Character-Booklet_v1.pdf",
+      "file": "detective_club/andrews.pdf"
+    },
+    {
+      "id": "ruth_kick_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Kick-Carmichael-Character-Booklet_v1.pdf",
+      "file": "detective_club/kick.pdf"
+    },
+    {
+      "id": "ruth_clive_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_Clive-Barking-Character-Booklet_v1.pdf",
+      "file": "detective_club/clive.pdf"
+    },
+    {
+      "id": "ruth_rowan_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_Dr-Rowan-McTaggart-Character-Booklet_v1.pdf",
+      "file": "detective_club/rowan.pdf"
+    },
+    {
+      "id": "ruth_tuffy_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Tuffy-Farqueson-Character-Booklet_v1.pdf",
+      "file": "detective_club/tuffy.pdf"
+    },
+    {
+      "id": "ruth_badges_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware_Murder-Mystery_Badges_v1.pdf",
+      "file": "detective_club/badges.pdf"
+    },
+    {
+      "id": "moonshine_html",
+      "url": "https://www.murder-party.org/meurtre-au-moonshine/",
+      "file": "moonshine/official.html"
+    },
+    {
+      "id": "moonshine_docx",
+      "url": "https://www.murder-party.org/storage/Meurtre-au-MoonShine.docx",
+      "file": "moonshine/full.docx"
+    }
+  ],
+  "crawlAssetIds": [
+    "your_scenario_fr_html",
+    "your_scenario_fr_pdf",
+    "golden_stapler_html",
+    "kraftylab_christmas_html",
+    "kraftylab_1920s_html",
+    "business_html",
+    "business_zip"
+  ],
+  "externalManifests": [
+    "additional_sources/manifest.json"
+  ],
+  "textViews": [
+    {
+      "id": "ferdinand_text",
+      "assetId": "your_scenario_fr_html",
+      "start": "Scénario\nLe testament de l'oncle Ferdinand",
+      "end": "Scénario\nDernier service au Grand Hôtel",
+      "file": "levels/01_ferdinand.txt"
+    },
+    {
+      "id": "grand_hotel_text",
+      "assetId": "your_scenario_fr_html",
+      "start": "Scénario\nDernier service au Grand Hôtel",
+      "end": "Scénario\nLa dernière séance du manoir Ravenel",
+      "file": "levels/02_grand_hotel.txt"
+    },
+    {
+      "id": "ravenel_text",
+      "assetId": "your_scenario_fr_html",
+      "start": "Scénario\nLa dernière séance du manoir Ravenel",
+      "end": "Pas de maître du jeu sous la main ?",
+      "file": "levels/03_ravenel.txt"
+    },
+    {
+      "id": "golden_stapler_text",
+      "assetId": "golden_stapler_html",
+      "start": "An original office whodunit for 6 to 8 players",
+      "file": "levels/04_golden_stapler.txt"
+    },
+    {
+      "id": "snowglobe_text",
+      "assetId": "kraftylab_christmas_html",
+      "start": "A free Christmas murder mystery game for work",
+      "end": "More for the holiday party",
+      "file": "levels/08_snowglobe.txt"
+    },
+    {
+      "id": "ambrose_text",
+      "assetId": "kraftylab_1920s_html",
+      "start": "A free 1920s murder mystery party game for work",
+      "end": "Make it a 1920s party",
+      "file": "levels/09_ambrose.txt"
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "storyId": "ferdinand",
+      "title": "Le testament de l'oncle Ferdinand",
+      "publisher": "Your Scenario",
+      "language": "fr",
+      "assetIds": ["your_scenario_fr_html", "your_scenario_fr_pdf"],
+      "textFile": "levels/01_ferdinand.txt",
+      "roleCount": 7,
+      "recommendedRoleCount": 7,
+      "roles": ["Camille Delatour", "Blaise Ferrand", "Maître Renaud", "Hélène Delatour", "Théo Delatour", "Marguerite Aubin", "Victor Lasalle"],
+      "supportedPlayerCounts": [7],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "kit.pdf p2; official HTML lines 67-74",
+        "privateRoles": "kit.pdf p3-9; seven identity/secret/known facts/objectives/accusation-response sheets",
+        "hostSolution": "kit.pdf p10; culprit Maître Renaud, motive and full sequence",
+        "clues": "p10 four decisive clue groups plus four red-herring secrets; locations and release acts specified",
+        "timeline": "p10 six events from 20:15 through 21:00"
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [
+        "Renaud objective says recover the torn page still in the library, but his culprit section and host solution place it in his jacket lining. Preserve the conflict in adaptation notes and resolve explicitly."
+      ],
+      "rights": "Public download; private-party use is described. No commercial or redistribution permission inferred."
+    },
+    {
+      "level": 2,
+      "storyId": "grand_hotel",
+      "title": "Dernier service au Grand Hôtel",
+      "publisher": "Your Scenario",
+      "language": "fr",
+      "assetIds": ["your_scenario_fr_html", "your_scenario_fr_pdf"],
+      "textFile": "levels/02_grand_hotel.txt",
+      "roleCount": 6,
+      "recommendedRoleCount": 6,
+      "roles": ["Lucien Marchand", "Rose Villard", "Edmond Pallier", "Madame Berthe", "Janek", "Célestine Brun"],
+      "supportedPlayerCounts": [6],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "kit.pdf p11; official HTML lines 240-247",
+        "privateRoles": "kit.pdf p12-17; all six five-section private sheets and Berthe's guilty sequence",
+        "hostSolution": "kit.pdf p18; culprit Madame Berthe, key-person insurance motive",
+        "clues": "p18 insurance policy, druggist ledger, witnesses in kitchen, chef notebook; five native red herrings",
+        "timeline": "p18 six events from 21:30 to 23:25"
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [],
+      "rights": "Public download; no commercial or redistribution permission inferred."
+    },
+    {
+      "level": 3,
+      "storyId": "ravenel",
+      "title": "La dernière séance du manoir Ravenel",
+      "publisher": "Your Scenario",
+      "language": "fr",
+      "assetIds": ["your_scenario_fr_html", "your_scenario_fr_pdf"],
+      "textFile": "levels/03_ravenel.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 8,
+      "roles": ["Madame Irma Solovieff", "Gaspard Ravenel", "Éléonore Ravenel", "Docteur Armand Lestrade", "Basile Coste", "Victoire Marchal", "Ophélie Darcourt", "Oscar Ravenel"],
+      "supportedPlayerCounts": [6, 7, 8],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "kit.pdf p19; official HTML lines 394-401",
+        "privateRoles": "kit.pdf p20-27; eight complete five-section sheets, Lestrade guilty sequence",
+        "hostSolution": "kit.pdf p28",
+        "clues": "p28 poisoned cup, plague-doctor sightings/cane, attic prescription, premature diagnosis; native red herrings",
+        "timeline": "kit.pdf p29; nine events from 20:00 through 00:10",
+        "variants": "p28: remove Ophélie at seven, also Oscar at six. At six reveal the fuse with Oscar's note and departure; Irma's written message is a fallback clue."
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": ["The existing English Ravenel kit is the same story, not an additional level."],
+      "rights": "Public download; no commercial or redistribution permission inferred."
+    },
+    {
+      "level": 4,
+      "storyId": "golden_stapler",
+      "title": "The Golden Stapler Awards",
+      "publisher": "KraftyLab",
+      "language": "en",
+      "assetIds": ["golden_stapler_html"],
+      "textFile": "levels/04_golden_stapler.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 6,
+      "roles": ["Priya Shah", "Derek Holt", "Theo Quill", "Rosa Delgado", "Felix Brandt", "Margaret Okafor", "June Park", "Sam Rivera"],
+      "supportedPlayerCounts": [6, 7, 8],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "golden_stapler/game.txt lines 32-37",
+        "privateRoles": "lines 44-119; eight identity/secret/alibi/known facts/Play it cards",
+        "objectivesAndResponses": "Global innocent truthfulness, private-secret concealment, killer lie permission; role-specific Play it directions and Margaret cover story",
+        "hostSolution": "lines 120-128 host schedule; 146-162 scoring, solution and proof",
+        "clues": "lines 129-145; exactly nine clues in three rounds",
+        "timeline": "Source clock times embedded in opening, every alibi, badge logs and solution (8:15, 8:30, 8:35-8:55, 8:47-8:51, 9:05, 9:30)",
+        "variants": "six: omit June and Sam; seven: omit Sam",
+        "winRule": "Margaret wins outright if fewer than half the table names her. Accusation step says everyone except the killer writes. Do not silently substitute another vote rule."
+      },
+      "nativeFormatGaps": [
+        "No separate personal-objective or accusation-response heading for each innocent; use only source global rules, alibis and Play it instructions."
+      ],
+      "sourceIssues": [],
+      "rights": "Page explicitly offers free use by teams, office parties and classrooms; no general redistribution or commercial adaptation license inferred."
+    },
+    {
+      "level": 5,
+      "storyId": "corbin_ball",
+      "title": "Le dernier bal des Corbin",
+      "publisher": "Idées de Jeux",
+      "language": "fr",
+      "assetIds": ["corbin_ball"],
+      "textFile": "additional_sources/corbin_ball/game.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 8,
+      "roles": ["Hortense Corbin", "Victor Lenoir", "Agathe Corbin", "Docteur Basile Fauré", "Madame Irma / Solange Vidal", "Colonel Achille Brun", "Théo Garnier", "Léonie Marchal"],
+      "supportedPlayerCounts": [6, 7, 8],
+      "reviewComplete": true,
+      "materials": {
+        "openingAndHost": "game.pdf p1-2",
+        "invitations": "p3",
+        "privateRoles": "p4-11; eight identity/secret/known facts/objectives cards and culprit cover responses",
+        "clues": "p12 six clue cards; p13 five timestamped photos and four office documents",
+        "hostSolution": "p15; Colonel Achille Brun, counterfeit mask motive, murder sequence and elimination of every innocent",
+        "timeline": "p12-13 evidence times and p15 complete sequence: vial stolen 22:15, poison 22:38, victim drinks 22:45",
+        "variants": "p1: six-player version removes Théo and Léonie; their useful facts remain in evidence cards",
+        "winRule": "p2: killer earns five points if the majority do not identify them; innocent objectives also score."
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [
+        "p16 advertises a separate paid Cabaret Lazare scenario; it is not acquired or counted.",
+        "p1 says only the culprit may lie, while p2 says players can lie about secrets but not facts. Preserve that source distinction or explicitly document the adopted rule."
+      ],
+      "rights": "Public official PDF, private-use context; no commercial redistribution permission inferred."
+    },
+    {
+      "level": 6,
+      "storyId": "new_year_1999",
+      "title": "31 décembre 1999",
+      "publisher": "Idées de Jeux",
+      "language": "fr",
+      "assetIds": ["new_year_1999"],
+      "textFile": "additional_sources/new_year_1999/game.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 8,
+      "roles": ["Clara Mendès", "Thomas Kerbrat", "Sandrine Lagarde", "Nathalie Prévost", "Kevin Morin", "Fred Ollivier", "Laetitia Roy", "Gérard Lemoine"],
+      "supportedPlayerCounts": [6, 7, 8],
+      "reviewComplete": true,
+      "materials": {
+        "openingAndHost": "game.pdf p1-2; murder at Pixelune.com",
+        "invitations": "p3",
+        "privateRoles": "p4-11; eight identity/secret/facts/objectives cards, Thomas cover story",
+        "clues": "p12 six clue cards; p13 seven camcorder events and four computer/office records",
+        "hostSolution": "p15; Thomas Kerbrat, firing invalidates 2.4 MF stock options, four-step sequence and innocent eliminations",
+        "timeline": "p2 timed play phases 21:30/22:30/23:15/23:45/midnight; p13 evidence log; p15 actual murder 21:19",
+        "variants": "p1: six-player version removes Laetitia and Gérard; useful facts remain in evidence",
+        "winRule": "p2: killer earns five points if the majority do not identify them; personal objectives score."
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [
+        "Video evidence says Sandrine hangs up at 21:28, solution clearing text says 21:27. This one-minute source discrepancy does not overlap the 21:19 murder; retain a correction note."
+      ],
+      "rights": "Public official PDF, private-use context; no commercial redistribution permission inferred."
+    },
+    {
+      "level": 7,
+      "storyId": "game_of_scandal",
+      "title": "Game of Scandal: Lockingham Manor",
+      "publisher": "Scholastic / Laura Wood; public PDF delivered by Twinkl CDN",
+      "language": "en",
+      "assetIds": ["game_of_scandal"],
+      "textFile": "additional_sources/game_of_scandal/game.txt",
+      "roleCount": 13,
+      "suspectCount": 12,
+      "recommendedRoleCount": 8,
+      "roles": ["Mrs Finch", "Mrs Grimes", "Rowan Peters", "The Duchess of York", "The Duke of York", "Charles Lockingham", "Samuel Danforth", "Bryony Roberts", "Mrs Roberts", "Lord Harrington", "Lady Harrington", "Jude Moss", "Penny French"],
+      "supportedPlayerRange": [5, 13],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "physical PDF p5 (printed p4); Lily Roberts stabbed in pantry on 24 September 1894",
+        "host": "physical p3-4 organiser/step-by-step; p10-17 Mrs Finch questioning, vote and all twelve solution statements",
+        "privateRoles": "physical p18-45; every suspect has identity, relationship, disagreements, claimed whereabouts and separate guilty/innocent responses",
+        "hostSolution": "physical p12-17 twelve culprit/motive/method branches; each character also has a final guilty confession",
+        "clues": "All source clues are dialogue facts, motive contrasts and guilty/innocent script differences. No separate physical clue-card deck exists.",
+        "timeline": "Native event sequence: engagement dinner, discovery, three questioning rounds, vote, slip reveal, confession. No exact crime clock or standalone factual timeline is published.",
+        "variants": "physical p3-4 explicitly permits removing any suspects to fit 5-13 players; Mrs Finch must remain and cannot be guilty",
+        "winRule": "Exactly one guilty slip is drawn; characters write names on returned slips. Mrs Finch reads the guilty slip then the corresponding original ending; correct voters are congratulated."
+      },
+      "nativeFormatGaps": [
+        "No preselected canonical murderer: all twelve source-native endings form one distinct story, not twelve levels.",
+        "No exact clock timeline, separate evidence cards, or individual side-objective headings. Do not fabricate such materials and attribute them to the publisher.",
+        "The source is fully scripted, not a free-interrogation simulation. Any conversion into AI improvisation or a fixed culprit must be labelled an adaptation using the chosen original branch."
+      ],
+      "sourceIssues": [],
+      "rights": "Copyright Scholastic 2024 is present in the PDF; public download alone does not authorize commercial adaptation or redistribution."
+    },
+    {
+      "level": 8,
+      "storyId": "snowglobe_frostwick",
+      "title": "The Snowglobe Murder at Frostwick Toys",
+      "publisher": "KraftyLab",
+      "language": "en",
+      "assetIds": ["kraftylab_christmas_html"],
+      "textFile": "levels/08_snowglobe.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 6,
+      "roles": ["Celeste Frostwick", "Holly Ashford", "Jasper Lin", "Cal Moss", "Noelle Baptiste", "Marcus Webb", "Ivy Lindqvist", "Wren Castillo"],
+      "supportedPlayerCounts": [6, 7, 8],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "candidates/kraftylab_christmas.txt: The opening story for the host",
+        "privateRoles": "The 8 suspect cards: eight full identity/secret/parade alibi/known facts/Play it cards",
+        "objectivesAndResponses": "House rules: innocents may dodge secrets but cannot lie about times/places; Celeste may lie except her name; each card has role-specific Play it directions",
+        "hostSolution": "Complete eight-step host schedule; Celeste Frostwick, canceled Gloworth sale motive and brass Snowglobe Award weapon",
+        "clues": "Exactly nine clues: stockroom 1.1-1.3, photo booth 2.1-2.3, motive 3.1-3.3",
+        "timeline": "Source clock embedded in text: 4:06 cancellation message; 7:45-8:10 discovery window; Holly 7:48-7:51; victim alive 7:52; Celeste upstairs 7:53-7:59; silver glitter disposal",
+        "variants": "Setup: seven omit Wren; six omit Wren and Ivy; Celeste always included",
+        "winRule": "3 points Celeste, 2 motive, 1 weapon. If most accusations miss Celeste, Celeste's player wins outright."
+      },
+      "nativeFormatGaps": [
+        "No separate personal-objective/accusation-response headings for each innocent; global rules and role Play it directions are the source-native instructions."
+      ],
+      "sourceIssues": [
+        "Setup allows Ivy at seven (omit Wren), but Ivy's card says leave out with six or seven. Preserve and explicitly resolve this source inconsistency. Six and eight are unambiguous.",
+        "This is a murder of Nick Frostwick, not a Christmas theft mystery."
+      ],
+      "rights": "Public free printable game; no commercial adaptation or redistribution license inferred."
+    },
+    {
+      "level": 9,
+      "storyId": "last_waltz_ambrose",
+      "title": "The Last Waltz at the Hotel Ambrose",
+      "publisher": "KraftyLab",
+      "language": "en",
+      "assetIds": ["kraftylab_1920s_html"],
+      "textFile": "levels/09_ambrose.txt",
+      "roleCount": 20,
+      "suspectCount": 8,
+      "optionalWitnessCount": 12,
+      "recommendedRoleCount": 8,
+      "roles": ["Vivian Ashcombe", "Clement Faraday", "Opal Whitfield", "Rupert Sinclair", "Edith Marchetti", "Lionel Pryce", "Harlan Booker", "Dot Kingsley"],
+      "optionalWitnesses": ["Hazel Brooks", "Augie Lark", "Frankie Doyle", "Percy Hale", "Mabel Quinn", "Ruby Fontaine", "Ozzie Kemp", "Lottie Vance", "Cosmo Reyes", "Gus Moran", "Beatrice Holloway", "Bastien Roux"],
+      "supportedSuspectCounts": [8],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "candidates/kraftylab_1920s.txt: The story the host reads aloud",
+        "privateRoles": "All eight suspect cards: identity, secret, last-waltz alibi, known facts, dance card and Play it; all twelve optional witness cards included",
+        "objectivesAndResponses": "House rules: innocents cannot lie about times/places; killer cannot lie about name or dance card; dance cards must be read exactly; Lionel cover story and redirection instructions included",
+        "hostSolution": "Eight-step host schedule; Lionel Pryce, $41,200 embezzlement, Walter's silver-topped cane; full elimination logic",
+        "clues": "Exactly nine clues in three rounds, including six dance-card claims and telegram",
+        "timeline": "9 pm telegram; Charleston 11:30-11:40; foxtrot 11:40-11:50; last waltz 11:50-midnight; victim call 11:51; photo 12:01; pen borrowed 12:03-12:05; discovery 12:08",
+        "variants": "All eight suspects always go out. Add optional witnesses in listed order; case remains solvable without witnesses. Do not remove suspects.",
+        "winRule": "3 points culprit, 2 motive, 1 weapon; Lionel wins outright if most accusations name someone else."
+      },
+      "nativeFormatGaps": [
+        "No separate individual objective headings; use global investigation rules and per-role Play it directions."
+      ],
+      "sourceIssues": [],
+      "rights": "Public free printable game; no commercial adaptation or redistribution license inferred."
+    },
+    {
+      "level": 10,
+      "storyId": "business_of_murder",
+      "title": "The Business of Murder",
+      "publisher": "J. Hanju Kim / Darkshire",
+      "language": "en",
+      "assetIds": ["business_html", "business_zip"],
+      "textFile": "business_of_murder/original.txt",
+      "roleCount": 7,
+      "recommendedRoleCount": 7,
+      "roles": ["Louis Cagliostro", "Harold Chun", "Margaret Chun", "Bobby Herrara", "Tim Kane", "Fiona McAllister", "Pauline Thompson"],
+      "supportedPlayerCounts": [7],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "original/members/business/Start.txt; full murder discovery at Rick Martin's apartment",
+        "host": "READ.ME.txt plus official.html: casting, envelopes, clue release, concluding confession",
+        "privateRoles": "All seven .invite.txt backgrounds/secrets/advice plus all seven .start.txt recent events/relationships; fourteen private documents",
+        "objectivesAndResponses": "Advice sections and private history give motives, cooperation/pressure goals and concealment strategies; Tim.start requires inventing a cover story consistent with witnesses",
+        "hostSolution": "tim.invite.txt contains full murder account; tim.start.txt contains the true timing and cover-story guidance; official host instructions say murderer confesses from their background",
+        "clues": "All four original clue files: body/inventory, marble paperweight weapon, Pay up or die note, open fire escape",
+        "timeline": "Seven recent-event sheets reconstruct 7:00-9:15; Tim murder around 8:45, escape around 8:50, returns 9:07",
+        "variants": "No published reduced-role version; retain all seven. Rick Martin is the unplayed victim, not an eighth playable character."
+      },
+      "nativeFormatGaps": [
+        "No separate host solution file: source deliberately keeps full truth in the killer's private background and tells host to use it.",
+        "Personal objectives and responses are prose Advice sections, not a uniform five-heading template."
+      ],
+      "sourceIssues": [
+        "READ.ME refers to historical .doc names, but this original-format ZIP correctly contains all twenty-one .txt documents.",
+        "Bobby surname appears as Herrara/Herrera/Herrerra; Louis/Loius also varies. Canonicalize only with an explicit adaptation note.",
+        "Some witnesses give approximate or differing arrival times; do not silently replace all recollections with the killer's clock."
+      ],
+      "rights": "Author explicitly calls this freeware; no additional commercial redistribution license inferred."
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Way Out West",
+      "reason": "Only introduction/background publicly acquired; no complete character pack or solution. Not counted."
+    },
+    {
+      "title": "rain_lock / last_letter",
+      "reason": "Existing original practice stories, not crawled sources. Not counted."
+    },
+    {
+      "title": "The Last Cup at Pinecrest Lodge / Who Killed the All-Hands?",
+      "reason": "Full public detective puzzles on teambuilding page, but no complete private character packs. Not counted."
+    },
+    {
+      "title": "Jazz Age Jeopardy / Malachai Stout's Family Reunion",
+      "reason": "Public official product pages acquired, but only $0 checkout offered and no actual package acquired. Not counted."
+    },
+    {
+      "title": "The Detective Club Murder",
+      "reason": "WebFetch exposed historical links, but actual unauthenticated HTTP downloads for the page and all ten PDFs returned 404 on this retrieval. Not counted."
+    },
+    {
+      "title": "Sour Grapes of Wrath",
+      "reason": "Original 69-page PDF downloaded and retained. Its fonts extract as gibberish in pypdf and pdfplumber. OCR dependency installation failed under sandbox. Not counted as usable complete text."
+    },
+    {
+      "title": "Meurtre au MoonShine",
+      "reason": "Original 7-player DOCX and all embedded assets retained as a reserve. Not part of final ten. Bride named Elizabeth in intro and Eleonore on private card; no exact crime-clock timeline."
+    }
+  ]
+}

@@ -1,0 +1,3588 @@
+{
+  "generatedAt": "2026-11-23T02:37:59.924820+00:00",
+  "scope": "Public materials for local research. Public access does not imply permission for commercial adaptation or redistribution.",
+  "assets": [
+    {
+      "id": "your_scenario_fr_html",
+      "url": "https://www.your-scenario.com/scenario-murder-party/kit",
+      "file": "your_scenario_fr/kit.html",
+      "finalUrl": "https://www.your-scenario.com/scenario-murder-party/kit",
+      "contentType": "text/html; charset=utf-8",
+      "retrievedAt": "2026-11-23T02:23:19.835567+00:00",
+      "bytes": 179878,
+      "sha256": "9b447eabeba7db1e635df2bcf975b3b1afd5e1a76580ef523cb7e837dc2a9d8c",
+      "links": [
+        "https://www.your-scenario.com/",
+        "https://www.your-scenario.com/account",
+        "https://www.your-scenario.com/app",
+        "https://www.your-scenario.com/blog",
+        "https://www.your-scenario.com/enigme-du-jour",
+        "https://www.your-scenario.com/enquete",
+        "https://www.your-scenario.com/enquete-policiere",
+        "https://www.your-scenario.com/kits/kit-murder-party-your-scenario.pdf",
+        "https://www.your-scenario.com/privacy",
+        "https://www.your-scenario.com/scenario-murder-party",
+        "https://www.your-scenario.com/scenario-murder-party/kit?scenario=ferdinand",
+        "https://www.your-scenario.com/scenario-murder-party/kit?scenario=grand-hotel",
+        "https://www.your-scenario.com/scenario-murder-party/kit?scenario=halloween",
+        "https://www.your-scenario.com/terms"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "your_scenario_fr/kit.txt",
+      "textCharacters": 48007,
+      "textSha256": "b1ded49840781c8b5f88303a02151df620822525c708f8181a4207340142c065"
+    },
+    {
+      "id": "your_scenario_fr_pdf",
+      "url": "https://www.your-scenario.com/kits/kit-murder-party-your-scenario.pdf",
+      "file": "your_scenario_fr/kit.pdf",
+      "finalUrl": "https://www.your-scenario.com/kits/kit-murder-party-your-scenario.pdf",
+      "contentType": "application/pdf",
+      "retrievedAt": "2026-11-23T02:23:29.297584+00:00",
+      "bytes": 677852,
+      "sha256": "f9db5353007f71774f3532fc2d1ddf72554aeeb0c1b76e9a03bafb3dc9c354b4",
+      "pageCount": 29,
+      "pages": [
+        {
+          "page": 1,
+          "textFile": "your_scenario_fr/kit/pages/page_0001.txt",
+          "sha256": "6f45c66f361530756578b2a4403291535054ff7f5568ac734983229fb19d4711",
+          "characters": 1012
+        },
+        {
+          "page": 2,
+          "textFile": "your_scenario_fr/kit/pages/page_0002.txt",
+          "sha256": "39a0502b233bcc37fc2a6b7cbaf7781080dd08c87a46be9150b2ce133c409699",
+          "characters": 680
+        },
+        {
+          "page": 3,
+          "textFile": "your_scenario_fr/kit/pages/page_0003.txt",
+          "sha256": "27237fb2375af2fafa0ac9f9985f21f2ff498ebbeceab686eb042efc63ad1437",
+          "characters": 1679
+        },
+        {
+          "page": 4,
+          "textFile": "your_scenario_fr/kit/pages/page_0004.txt",
+          "sha256": "42f7df83f29e211b83a277293492e0201ae49b035bf8608395cb5b3974c295b2",
+          "characters": 1546
+        },
+        {
+          "page": 5,
+          "textFile": "your_scenario_fr/kit/pages/page_0005.txt",
+          "sha256": "8afd0ad8b70541878cfea46bef22b74dd893d0dbc0b0814761c0cab084b6b130",
+          "characters": 2236
+        },
+        {
+          "page": 6,
+          "textFile": "your_scenario_fr/kit/pages/page_0006.txt",
+          "sha256": "99f5c39926c00eddc6a4e04102b6aa6a282b747b00c54ae5ca2178945d2a4631",
+          "characters": 1439
+        },
+        {
+          "page": 7,
+          "textFile": "your_scenario_fr/kit/pages/page_0007.txt",
+          "sha256": "ae89662733a1c6b7e33ef23d2735c378c237631be76c1c2931d78ee7a22421c2",
+          "characters": 1433
+        },
+        {
+          "page": 8,
+          "textFile": "your_scenario_fr/kit/pages/page_0008.txt",
+          "sha256": "f917fa4a2f59fd5285d37c8592a55f70e1aebbfb2b1ba0460f5062cff229e558",
+          "characters": 1393
+        },
+        {
+          "page": 9,
+          "textFile": "your_scenario_fr/kit/pages/page_0009.txt",
+          "sha256": "ad8e7903ddfc73398de2d64449ba22e95bac077d00d7f9416414ee0de4af8813",
+          "characters": 1333
+        },
+        {
+          "page": 10,
+          "textFile": "your_scenario_fr/kit/pages/page_0010.txt",
+          "sha256": "f1902b70c4dd0df7dfe2cd98348628f94430cff6626fed0ff736ba5e7ab52207",
+          "characters": 2200
+        },
+        {
+          "page": 11,
+          "textFile": "your_scenario_fr/kit/pages/page_0011.txt",
+          "sha256": "bc5847f3589d56899bb6a041d9218fa4fd269344a62a4c597fb3dded8a01d48e",
+          "characters": 525
+        },
+        {
+          "page": 12,
+          "textFile": "your_scenario_fr/kit/pages/page_0012.txt",
+          "sha256": "7de9768c5589cdf1156106ce3a35611337cecb91c5b4b50e768a07b99c6f5a22",
+          "characters": 1283
+        },
+        {
+          "page": 13,
+          "textFile": "your_scenario_fr/kit/pages/page_0013.txt",
+          "sha256": "8389730024c0ab52d40b4a91e74f6874a6a3a76f5f1535acea126dabaec9e248",
+          "characters": 1268
+        },
+        {
+          "page": 14,
+          "textFile": "your_scenario_fr/kit/pages/page_0014.txt",
+          "sha256": "81481c34c61644d5a3b28041ff42d0973bd5757bf9e9a297ff0c7c7e7dc409f3",
+          "characters": 1316
+        },
+        {
+          "page": 15,
+          "textFile": "your_scenario_fr/kit/pages/page_0015.txt",
+          "sha256": "e0a242d68dfa585caaed4edb94b8392b280aa8c9b8e366211a79479922e3a09b",
+          "characters": 2114
+        },
+        {
+          "page": 16,
+          "textFile": "your_scenario_fr/kit/pages/page_0016.txt",
+          "sha256": "0a29d9609f6a6635f182e6327f68cebfb3cc0d94368c8468bc3c460c89ae96d0",
+          "characters": 1265
+        },
+        {
+          "page": 17,
+          "textFile": "your_scenario_fr/kit/pages/page_0017.txt",
+          "sha256": "88b335784a2a1462145e264572f5162cce21ab224e66987a88e90e1363c2ec6a",
+          "characters": 1312
+        },
+        {
+          "page": 18,
+          "textFile": "your_scenario_fr/kit/pages/page_0018.txt",
+          "sha256": "d8de1cc92e832e9d22bbc43146a3555679249ef34beddaaedf2b56b7320988b6",
+          "characters": 1960
+        },
+        {
+          "page": 19,
+          "textFile": "your_scenario_fr/kit/pages/page_0019.txt",
+          "sha256": "ab8d566c5e56fc9da5da44c6fdc4cd380ad0b59ec47951783895df63cecff6df",
+          "characters": 1004
+        },
+        {
+          "page": 20,
+          "textFile": "your_scenario_fr/kit/pages/page_0020.txt",
+          "sha256": "f2b20d67b38b1f6d990f7644821b827125a9c4895be17d2b42f609e34b63acb4",
+          "characters": 2145
+        },
+        {
+          "page": 21,
+          "textFile": "your_scenario_fr/kit/pages/page_0021.txt",
+          "sha256": "53c0f440cd86e84ac9e3436cb0c22636bd3cb08c7f73c5dec2dbf87ea58ac9c6",
+          "characters": 1944
+        },
+        {
+          "page": 22,
+          "textFile": "your_scenario_fr/kit/pages/page_0022.txt",
+          "sha256": "8eeb83eca6b851f47bd45c71c120b5c30dcbbe6c4460e93a7878fb8c13cb091d",
+          "characters": 1848
+        },
+        {
+          "page": 23,
+          "textFile": "your_scenario_fr/kit/pages/page_0023.txt",
+          "sha256": "38b51e0a186ff4f069c659c40c36e13f751944e7021b4c6bb7f0f598b6236b6e",
+          "characters": 2208
+        },
+        {
+          "page": 24,
+          "textFile": "your_scenario_fr/kit/pages/page_0024.txt",
+          "sha256": "2f919d754f0b8faf7c5897c7b487f2dc7915ce2948239b7c6cae638d288d1f9e",
+          "characters": 1877
+        },
+        {
+          "page": 25,
+          "textFile": "your_scenario_fr/kit/pages/page_0025.txt",
+          "sha256": "a4c6ad83d44c56de90b70565ef54e61f22eda971032afa27978e08272ced35ee",
+          "characters": 1955
+        },
+        {
+          "page": 26,
+          "textFile": "your_scenario_fr/kit/pages/page_0026.txt",
+          "sha256": "b63bc600e243d55cbf117f3d88e4fb1fc894eef93a77f2ad3cab189a5e42b1a7",
+          "characters": 1582
+        },
+        {
+          "page": 27,
+          "textFile": "your_scenario_fr/kit/pages/page_0027.txt",
+          "sha256": "ffac45fdf04e3e0e52858916060bbd8ad3859d74b1915cba55c4e3298568688a",
+          "characters": 1636
+        },
+        {
+          "page": 28,
+          "textFile": "your_scenario_fr/kit/pages/page_0028.txt",
+          "sha256": "6746deb63e07a93a2dfb4e1224734325429b39d4d03eca06dd9b2bc7a48c2f60",
+          "characters": 2584
+        },
+        {
+          "page": 29,
+          "textFile": "your_scenario_fr/kit/pages/page_0029.txt",
+          "sha256": "781f24b22aad3e079d034f6eaed86bb9af3fdf8732270821eda31ea1c3e53ccb",
+          "characters": 1133
+        }
+      ],
+      "extraction": "pypdf.page.extract_text; all pages",
+      "textFile": "your_scenario_fr/kit.pdf.txt",
+      "textCharacters": 46539,
+      "textSha256": "d9f80e6493eb74145dbeca88bcb76f99429140c4b3f25b9471e0fb39f66e0acf"
+    },
+    {
+      "id": "golden_stapler_html",
+      "url": "https://www.kraftylab.com/blog/murder-mystery-game",
+      "file": "golden_stapler/game.html",
+      "finalUrl": "https://www.kraftylab.com/blog/murder-mystery-game",
+      "contentType": "text/html; charset=utf-8",
+      "retrievedAt": "2026-11-23T02:23:31.820751+00:00",
+      "bytes": 225990,
+      "sha256": "7b31a5bc6a60b951707681ccc1fda117987f6aab1548be7855cfd2a4b7464951",
+      "links": [
+        "https://instagram.com/thekraftylab/",
+        "https://www.facebook.com/kraftylab",
+        "https://www.kraftylab.com/",
+        "https://www.kraftylab.com/about",
+        "https://www.kraftylab.com/activities",
+        "https://www.kraftylab.com/activities/clue-with-a-twist",
+        "https://www.kraftylab.com/activities/murder-mystery-escape-room-the-psychiatrist",
+        "https://www.kraftylab.com/ai-employee-engagement-platform",
+        "https://www.kraftylab.com/ai-event-activation-host",
+        "https://www.kraftylab.com/ai-event-host",
+        "https://www.kraftylab.com/ai-hr-training-host",
+        "https://www.kraftylab.com/ai-trivia",
+        "https://www.kraftylab.com/annual-programs/sustainability",
+        "https://www.kraftylab.com/annual-programs/team-building",
+        "https://www.kraftylab.com/annual-programs/wellness",
+        "https://www.kraftylab.com/blog",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery",
+        "https://www.kraftylab.com/blog/employee-engagement-calendar",
+        "https://www.kraftylab.com/blog/free-online-escape-room",
+        "https://www.kraftylab.com/blog/murder-mystery-game#characters",
+        "https://www.kraftylab.com/blog/murder-mystery-game#clues",
+        "https://www.kraftylab.com/blog/murder-mystery-game#host-script",
+        "https://www.kraftylab.com/blog/murder-mystery-game#print-kit",
+        "https://www.kraftylab.com/blog/murder-mystery-game#setup",
+        "https://www.kraftylab.com/blog/murder-mystery-game#solution",
+        "https://www.kraftylab.com/blog/murder-mystery-game#story",
+        "https://www.kraftylab.com/blog/murder-mystery-game#zoom",
+        "https://www.kraftylab.com/blog/office-scavenger-hunt",
+        "https://www.kraftylab.com/blog/problem-solving-activities",
+        "https://www.kraftylab.com/blog/secret-santa-generator",
+        "https://www.kraftylab.com/blog/tag/holidays",
+        "https://www.kraftylab.com/blog/tag/icebreakers",
+        "https://www.kraftylab.com/blog/tag/remote-teams",
+        "https://www.kraftylab.com/blog/tag/team-building",
+        "https://www.kraftylab.com/blog/tag/trivia",
+        "https://www.kraftylab.com/blog/team-name-generator",
+        "https://www.kraftylab.com/blog/virtual-event-companies",
+        "https://www.kraftylab.com/blog/virtual-murder-mystery-companies",
+        "https://www.kraftylab.com/blog/werewolf-game",
+        "https://www.kraftylab.com/book-a-meeting",
+        "https://www.kraftylab.com/case-studies",
+        "https://www.kraftylab.com/case-studies/meta",
+        "https://www.kraftylab.com/collections",
+        "https://www.kraftylab.com/communities",
+        "https://www.kraftylab.com/compare/confetti-alternatives",
+        "https://www.kraftylab.com/compare/kraftylab-vs-confetti",
+        "https://www.kraftylab.com/contact-us",
+        "https://www.kraftylab.com/corporate-events",
+        "https://www.kraftylab.com/corporate-gifts",
+        "https://www.kraftylab.com/corporate-gifts/custom-logo-gifts",
+        "https://www.kraftylab.com/corporate-gifts/employee-anniversary",
+        "https://www.kraftylab.com/corporate-gifts/employee-appreciation",
+        "https://www.kraftylab.com/corporate-gifts/gift-boxes",
+        "https://www.kraftylab.com/culture-platform",
+        "https://www.kraftylab.com/discover",
+        "https://www.kraftylab.com/enterprise",
+        "https://www.kraftylab.com/enterprise/client-events",
+        "https://www.kraftylab.com/enterprise/custom-portal",
+        "https://www.kraftylab.com/enterprise/large-events",
+        "https://www.kraftylab.com/event-activities",
+        "https://www.kraftylab.com/faq",
+        "https://www.kraftylab.com/faq#can-i-connect-claude-or-another-ai-assistant-to-kraftylab",
+        "https://www.kraftylab.com/global-shipping",
+        "https://www.kraftylab.com/in-person",
+        "https://www.kraftylab.com/inquire?activity=clue-with-a-twist&utm_source=seo&utm_medium=cta&utm_campaign=murder-mystery-game",
+        "https://www.kraftylab.com/intelligence",
+        "https://www.kraftylab.com/lifestyle-managers",
+        "https://www.kraftylab.com/login",
+        "https://www.kraftylab.com/multi-event-programs",
+        "https://www.kraftylab.com/partners/apply",
+        "https://www.kraftylab.com/plans",
+        "https://www.kraftylab.com/remote-team-engagement-ai",
+        "https://www.kraftylab.com/team-building/global-teams",
+        "https://www.kraftylab.com/team-building/hybrid-teams",
+        "https://www.kraftylab.com/team-building/large-groups",
+        "https://www.kraftylab.com/team-building/new-hire-onboarding",
+        "https://www.kraftylab.com/team-building/sales-kickoff",
+        "https://www.kraftylab.com/testimonials",
+        "https://www.kraftylab.com/virtual",
+        "https://www.kraftylab.com/virtual/escape-room",
+        "https://www.kraftylab.com/virtual/holiday-party",
+        "https://www.kraftylab.com/virtual/murder-mystery",
+        "https://www.kraftylab.com/virtual/trivia",
+        "https://www.linkedin.com/company/kraftylab",
+        "https://x.com/kraftylab"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "golden_stapler/game.txt",
+      "textCharacters": 19499,
+      "textSha256": "80b23fd2689e166ba880a2457279002a028a0e88bbe5c9c75fecaece32725f62"
+    },
+    {
+      "id": "kraftylab_christmas_html",
+      "url": "https://www.kraftylab.com/blog/christmas-murder-mystery",
+      "file": "candidates/kraftylab_christmas.html",
+      "finalUrl": "https://www.kraftylab.com/blog/christmas-murder-mystery",
+      "contentType": "text/html; charset=utf-8",
+      "retrievedAt": "2026-11-23T02:23:32.433954+00:00",
+      "bytes": 253784,
+      "sha256": "ad37827c0fa88f9afb75280bb453be156715d95211d8e312a8a8c7020b0e160c",
+      "links": [
+        "https://instagram.com/thekraftylab/",
+        "https://www.facebook.com/kraftylab",
+        "https://www.kraftylab.com/",
+        "https://www.kraftylab.com/about",
+        "https://www.kraftylab.com/activities",
+        "https://www.kraftylab.com/activities/clue-with-a-twist",
+        "https://www.kraftylab.com/activities/elf-escape-challenge",
+        "https://www.kraftylab.com/activities/murder-mystery-escape-room-the-psychiatrist",
+        "https://www.kraftylab.com/ai-employee-engagement-platform",
+        "https://www.kraftylab.com/ai-event-activation-host",
+        "https://www.kraftylab.com/ai-event-host",
+        "https://www.kraftylab.com/ai-hr-training-host",
+        "https://www.kraftylab.com/ai-trivia",
+        "https://www.kraftylab.com/annual-programs/sustainability",
+        "https://www.kraftylab.com/annual-programs/team-building",
+        "https://www.kraftylab.com/annual-programs/wellness",
+        "https://www.kraftylab.com/blog",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery",
+        "https://www.kraftylab.com/blog/christmas-escape-room",
+        "https://www.kraftylab.com/blog/christmas-guessing-games",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#clues",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#host-script",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#hosted",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#setup",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#solution",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#story",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#suspects",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery#zoom",
+        "https://www.kraftylab.com/blog/christmas-party-games-for-large-groups",
+        "https://www.kraftylab.com/blog/employee-engagement-calendar",
+        "https://www.kraftylab.com/blog/murder-mystery-game",
+        "https://www.kraftylab.com/blog/secret-santa-generator",
+        "https://www.kraftylab.com/blog/tag/holidays",
+        "https://www.kraftylab.com/blog/tag/icebreakers",
+        "https://www.kraftylab.com/blog/tag/remote-teams",
+        "https://www.kraftylab.com/blog/tag/team-building",
+        "https://www.kraftylab.com/blog/tag/trivia",
+        "https://www.kraftylab.com/blog/team-name-generator",
+        "https://www.kraftylab.com/blog/virtual-event-companies",
+        "https://www.kraftylab.com/blog/virtual-murder-mystery-companies",
+        "https://www.kraftylab.com/book-a-meeting",
+        "https://www.kraftylab.com/case-studies",
+        "https://www.kraftylab.com/collections",
+        "https://www.kraftylab.com/communities",
+        "https://www.kraftylab.com/compare/confetti-alternatives",
+        "https://www.kraftylab.com/compare/kraftylab-vs-confetti",
+        "https://www.kraftylab.com/contact-us",
+        "https://www.kraftylab.com/corporate-events",
+        "https://www.kraftylab.com/corporate-gifts",
+        "https://www.kraftylab.com/corporate-gifts/custom-logo-gifts",
+        "https://www.kraftylab.com/corporate-gifts/employee-anniversary",
+        "https://www.kraftylab.com/corporate-gifts/employee-appreciation",
+        "https://www.kraftylab.com/corporate-gifts/gift-boxes",
+        "https://www.kraftylab.com/culture-platform",
+        "https://www.kraftylab.com/discover",
+        "https://www.kraftylab.com/enterprise",
+        "https://www.kraftylab.com/enterprise/client-events",
+        "https://www.kraftylab.com/enterprise/custom-portal",
+        "https://www.kraftylab.com/enterprise/large-events",
+        "https://www.kraftylab.com/event-activities",
+        "https://www.kraftylab.com/faq",
+        "https://www.kraftylab.com/faq#can-i-connect-claude-or-another-ai-assistant-to-kraftylab",
+        "https://www.kraftylab.com/global-shipping",
+        "https://www.kraftylab.com/in-person",
+        "https://www.kraftylab.com/inquire?activity=clue-with-a-twist&utm_source=seo&utm_medium=cta&utm_campaign=christmas-murder-mystery",
+        "https://www.kraftylab.com/intelligence",
+        "https://www.kraftylab.com/lifestyle-managers",
+        "https://www.kraftylab.com/login",
+        "https://www.kraftylab.com/multi-event-programs",
+        "https://www.kraftylab.com/partners/apply",
+        "https://www.kraftylab.com/plans",
+        "https://www.kraftylab.com/remote-team-engagement-ai",
+        "https://www.kraftylab.com/team-building/global-teams",
+        "https://www.kraftylab.com/team-building/hybrid-teams",
+        "https://www.kraftylab.com/team-building/large-groups",
+        "https://www.kraftylab.com/team-building/new-hire-onboarding",
+        "https://www.kraftylab.com/team-building/sales-kickoff",
+        "https://www.kraftylab.com/testimonials",
+        "https://www.kraftylab.com/virtual",
+        "https://www.kraftylab.com/virtual/escape-room",
+        "https://www.kraftylab.com/virtual/holiday-party",
+        "https://www.kraftylab.com/virtual/murder-mystery",
+        "https://www.kraftylab.com/virtual/trivia",
+        "https://www.linkedin.com/company/kraftylab",
+        "https://x.com/kraftylab"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "candidates/kraftylab_christmas.txt",
+      "textCharacters": 23437,
+      "textSha256": "bf81fbf6f3a97446593af0e15fdf922e9a012fb6d6974776c1bb1d2a6abd523c"
+    },
+    {
+      "id": "kraftylab_1920s_html",
+      "url": "https://www.kraftylab.com/blog/1920s-murder-mystery",
+      "file": "candidates/kraftylab_1920s.html",
+      "finalUrl": "https://www.kraftylab.com/blog/1920s-murder-mystery",
+      "contentType": "text/html; charset=utf-8",
+      "retrievedAt": "2026-11-23T02:23:33.149164+00:00",
+      "bytes": 299353,
+      "sha256": "2d00a1513573f415a4ef8aeefab7e480dbf07f9045f59a11a259006a1c01fc6f",
+      "links": [
+        "https://instagram.com/thekraftylab/",
+        "https://www.facebook.com/kraftylab",
+        "https://www.kraftylab.com/",
+        "https://www.kraftylab.com/about",
+        "https://www.kraftylab.com/activities",
+        "https://www.kraftylab.com/activities/clue-with-a-twist",
+        "https://www.kraftylab.com/activities/mixology-cocktail-trio",
+        "https://www.kraftylab.com/activities/murder-mystery-escape-room-the-psychiatrist",
+        "https://www.kraftylab.com/ai-employee-engagement-platform",
+        "https://www.kraftylab.com/ai-event-activation-host",
+        "https://www.kraftylab.com/ai-event-host",
+        "https://www.kraftylab.com/ai-hr-training-host",
+        "https://www.kraftylab.com/ai-trivia",
+        "https://www.kraftylab.com/annual-programs/sustainability",
+        "https://www.kraftylab.com/annual-programs/team-building",
+        "https://www.kraftylab.com/annual-programs/wellness",
+        "https://www.kraftylab.com/blog",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#clues",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#host-script",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#hosted",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#party",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#setup",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#solution",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#story",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#suspects",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#witnesses",
+        "https://www.kraftylab.com/blog/1920s-murder-mystery#zoom",
+        "https://www.kraftylab.com/blog/christmas-murder-mystery",
+        "https://www.kraftylab.com/blog/employee-engagement-calendar",
+        "https://www.kraftylab.com/blog/holiday-party-themes",
+        "https://www.kraftylab.com/blog/murder-mystery-game",
+        "https://www.kraftylab.com/blog/new-years-eve-games",
+        "https://www.kraftylab.com/blog/secret-santa-generator",
+        "https://www.kraftylab.com/blog/tag/holidays",
+        "https://www.kraftylab.com/blog/tag/icebreakers",
+        "https://www.kraftylab.com/blog/tag/remote-teams",
+        "https://www.kraftylab.com/blog/tag/team-building",
+        "https://www.kraftylab.com/blog/tag/trivia",
+        "https://www.kraftylab.com/blog/team-name-generator",
+        "https://www.kraftylab.com/blog/virtual-event-companies",
+        "https://www.kraftylab.com/blog/virtual-murder-mystery-companies",
+        "https://www.kraftylab.com/book-a-meeting",
+        "https://www.kraftylab.com/case-studies",
+        "https://www.kraftylab.com/collections",
+        "https://www.kraftylab.com/communities",
+        "https://www.kraftylab.com/compare/confetti-alternatives",
+        "https://www.kraftylab.com/compare/kraftylab-vs-confetti",
+        "https://www.kraftylab.com/contact-us",
+        "https://www.kraftylab.com/corporate-events",
+        "https://www.kraftylab.com/corporate-gifts",
+        "https://www.kraftylab.com/corporate-gifts/custom-logo-gifts",
+        "https://www.kraftylab.com/corporate-gifts/employee-anniversary",
+        "https://www.kraftylab.com/corporate-gifts/employee-appreciation",
+        "https://www.kraftylab.com/corporate-gifts/gift-boxes",
+        "https://www.kraftylab.com/culture-platform",
+        "https://www.kraftylab.com/discover",
+        "https://www.kraftylab.com/enterprise",
+        "https://www.kraftylab.com/enterprise/client-events",
+        "https://www.kraftylab.com/enterprise/custom-portal",
+        "https://www.kraftylab.com/enterprise/large-events",
+        "https://www.kraftylab.com/event-activities",
+        "https://www.kraftylab.com/faq",
+        "https://www.kraftylab.com/faq#can-i-connect-claude-or-another-ai-assistant-to-kraftylab",
+        "https://www.kraftylab.com/global-shipping",
+        "https://www.kraftylab.com/in-person",
+        "https://www.kraftylab.com/inquire?activity=clue-with-a-twist&utm_source=seo&utm_medium=cta&utm_campaign=1920s-murder-mystery",
+        "https://www.kraftylab.com/intelligence",
+        "https://www.kraftylab.com/lifestyle-managers",
+        "https://www.kraftylab.com/login",
+        "https://www.kraftylab.com/multi-event-programs",
+        "https://www.kraftylab.com/partners/apply",
+        "https://www.kraftylab.com/plans",
+        "https://www.kraftylab.com/remote-team-engagement-ai",
+        "https://www.kraftylab.com/team-building/global-teams",
+        "https://www.kraftylab.com/team-building/hybrid-teams",
+        "https://www.kraftylab.com/team-building/large-groups",
+        "https://www.kraftylab.com/team-building/new-hire-onboarding",
+        "https://www.kraftylab.com/team-building/sales-kickoff",
+        "https://www.kraftylab.com/testimonials",
+        "https://www.kraftylab.com/virtual",
+        "https://www.kraftylab.com/virtual/escape-room",
+        "https://www.kraftylab.com/virtual/holiday-party",
+        "https://www.kraftylab.com/virtual/murder-mystery",
+        "https://www.kraftylab.com/virtual/new-years",
+        "https://www.kraftylab.com/virtual/trivia",
+        "https://www.linkedin.com/company/kraftylab",
+        "https://x.com/kraftylab"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "candidates/kraftylab_1920s.txt",
+      "textCharacters": 30433,
+      "textSha256": "a309d8fbb57a27c7ae17c3e259257d8710011aafd824c773639a11a71f08a16f"
+    },
+    {
+      "id": "business_html",
+      "url": "https://www.darkshire.net/jhkim/rpg/murder/business.html",
+      "file": "business_of_murder/official.html",
+      "finalUrl": "https://www.darkshire.net/jhkim/rpg/murder/business.html",
+      "contentType": "text/html",
+      "retrievedAt": "2026-11-23T02:25:17.084306+00:00",
+      "bytes": 8115,
+      "sha256": "68bc98d6ecaf44c28f973ea053d216ccf2b04f3520982a0d89eb559c1621b02f",
+      "links": [
+        "https://www.darkshire.net/jhkim/rpg/murder/bmurder_txt.zip",
+        "https://www.darkshire.net/jhkim/rpg/murder/bmurder_var.zip"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "business_of_murder/official.txt",
+      "textCharacters": 6107,
+      "textSha256": "84616945b68f4b9890d933cd10a65ca6866ed536bfe4d316aaf18b303e633143"
+    },
+    {
+      "id": "business_zip",
+      "url": "https://www.darkshire.net/jhkim/rpg/murder/bmurder_txt.zip",
+      "file": "business_of_murder/original.zip",
+      "finalUrl": "https://www.darkshire.net/jhkim/rpg/murder/bmurder_txt.zip",
+      "contentType": "application/zip",
+      "retrievedAt": "2026-11-23T02:25:18.251422+00:00",
+      "bytes": 26265,
+      "sha256": "dd4922e2fcceb9b337f4480f2fe6d86e8526b27b865ec20e223dac985d75a035",
+      "members": [
+        {
+          "archiveMember": "business/Clue1.txt",
+          "file": "business_of_murder/original/members/business/Clue1.txt",
+          "bytes": 804,
+          "sha256": "53ee693b0e21e8f63d50c71b1a16139cbae3b85d23b66e7fee51b2e58340e7fe",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/Clue1.txt",
+          "textCharacters": 804
+        },
+        {
+          "archiveMember": "business/Clue2.txt",
+          "file": "business_of_murder/original/members/business/Clue2.txt",
+          "bytes": 333,
+          "sha256": "43edc1370ef2fd0f2672738822cb1c5a591000954bcb4b38ded2ee1a7158f882",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/Clue2.txt",
+          "textCharacters": 333
+        },
+        {
+          "archiveMember": "business/Clue3.txt",
+          "file": "business_of_murder/original/members/business/Clue3.txt",
+          "bytes": 218,
+          "sha256": "68cf40037b28772acc24d05164aad26b31a392c9a22a2358ca6fb9f941083f32",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/Clue3.txt",
+          "textCharacters": 218
+        },
+        {
+          "archiveMember": "business/Clue4.txt",
+          "file": "business_of_murder/original/members/business/Clue4.txt",
+          "bytes": 221,
+          "sha256": "2bd03c0c0c20f9ca74f9a2099231754878bf87ac5925136a7b0710577ea4af4d",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/Clue4.txt",
+          "textCharacters": 221
+        },
+        {
+          "archiveMember": "business/Invite.txt",
+          "file": "business_of_murder/original/members/business/Invite.txt",
+          "bytes": 1790,
+          "sha256": "baf0a24bfbb400ef5f51e04e895c946e04db43329ab10c33b01eda257cd8f812",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/Invite.txt",
+          "textCharacters": 1790
+        },
+        {
+          "archiveMember": "business/READ.ME.txt",
+          "file": "business_of_murder/original/members/business/READ.ME.txt",
+          "bytes": 5872,
+          "sha256": "9a220b92c29bf72e16bbdc83586a1b087d84e3c3b74b82cdccd51926bc12c362",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/READ.ME.txt",
+          "textCharacters": 5872
+        },
+        {
+          "archiveMember": "business/Start.txt",
+          "file": "business_of_murder/original/members/business/Start.txt",
+          "bytes": 1090,
+          "sha256": "381cb3f8ff9d8c82e66682eead193f9c1bb8948d6f26ee6fbeaad6bd31999814",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/Start.txt",
+          "textCharacters": 1090
+        },
+        {
+          "archiveMember": "business/bobby.invite.txt",
+          "file": "business_of_murder/original/members/business/bobby.invite.txt",
+          "bytes": 2500,
+          "sha256": "4e8eaebe77fc3ea410ded4b22e28dc09d3e9468e994c52d026827e42a1b742f7",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/bobby.invite.txt",
+          "textCharacters": 2500
+        },
+        {
+          "archiveMember": "business/bobby.start.txt",
+          "file": "business_of_murder/original/members/business/bobby.start.txt",
+          "bytes": 1746,
+          "sha256": "3a71c77395c5e86ab424af2a4f5845fe54c789f276985fa56f34d642340432fb",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/bobby.start.txt",
+          "textCharacters": 1746
+        },
+        {
+          "archiveMember": "business/fiona.invite.txt",
+          "file": "business_of_murder/original/members/business/fiona.invite.txt",
+          "bytes": 2452,
+          "sha256": "a703015847be4d7e6f681f58bdb1127c3b8211ceea6152008b2de444b5aa8c57",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/fiona.invite.txt",
+          "textCharacters": 2452
+        },
+        {
+          "archiveMember": "business/fiona.start.txt",
+          "file": "business_of_murder/original/members/business/fiona.start.txt",
+          "bytes": 1892,
+          "sha256": "c41c8f77203e0f1af36580e4b0dbc6d2e133399e47d15273b8aeefdae23328a3",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/fiona.start.txt",
+          "textCharacters": 1892
+        },
+        {
+          "archiveMember": "business/harold.invite.txt",
+          "file": "business_of_murder/original/members/business/harold.invite.txt",
+          "bytes": 2560,
+          "sha256": "02f0a7057e130f3ccd553c4c490b8cc58d183b480238947a47b0538fbbd5bbff",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/harold.invite.txt",
+          "textCharacters": 2560
+        },
+        {
+          "archiveMember": "business/harold.start.txt",
+          "file": "business_of_murder/original/members/business/harold.start.txt",
+          "bytes": 1692,
+          "sha256": "b821a2128f521b7768cd18a5663e17defbbc00f41d4f8a0222eae98e27d4e8fd",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/harold.start.txt",
+          "textCharacters": 1692
+        },
+        {
+          "archiveMember": "business/louis.invite.txt",
+          "file": "business_of_murder/original/members/business/louis.invite.txt",
+          "bytes": 3273,
+          "sha256": "bd1a0511d0995a41d6860b00c052fae73c3feb5edb63621f4793520306cbc561",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/louis.invite.txt",
+          "textCharacters": 3273
+        },
+        {
+          "archiveMember": "business/louis.start.txt",
+          "file": "business_of_murder/original/members/business/louis.start.txt",
+          "bytes": 1679,
+          "sha256": "6073e9e8272bb7bad2f20b188b619dc6213ba882169e1422e79cc9855fabca60",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/louis.start.txt",
+          "textCharacters": 1679
+        },
+        {
+          "archiveMember": "business/margaret.invite.txt",
+          "file": "business_of_murder/original/members/business/margaret.invite.txt",
+          "bytes": 2661,
+          "sha256": "e7fc288aa8eed199ff0bb3d6bc78576141bf399211c7a9d2e13f632125922c07",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/margaret.invite.txt",
+          "textCharacters": 2661
+        },
+        {
+          "archiveMember": "business/margaret.start.txt",
+          "file": "business_of_murder/original/members/business/margaret.start.txt",
+          "bytes": 2021,
+          "sha256": "e7d73c488d6f96412bdc787a0c5c317b2892577a2faf9fc96359b883d6c6d180",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/margaret.start.txt",
+          "textCharacters": 2021
+        },
+        {
+          "archiveMember": "business/pauline.invite.txt",
+          "file": "business_of_murder/original/members/business/pauline.invite.txt",
+          "bytes": 4970,
+          "sha256": "6f43ee81a03696da0c90ef99a3ad95d9f02fbc446dd99437a7ef1eecb86ec400",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/pauline.invite.txt",
+          "textCharacters": 4970
+        },
+        {
+          "archiveMember": "business/pauline.start.txt",
+          "file": "business_of_murder/original/members/business/pauline.start.txt",
+          "bytes": 1990,
+          "sha256": "04cf34375115cf0388206f645e24603e57271485bd99cac41f68b59af4636ada",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/pauline.start.txt",
+          "textCharacters": 1990
+        },
+        {
+          "archiveMember": "business/tim.invite.txt",
+          "file": "business_of_murder/original/members/business/tim.invite.txt",
+          "bytes": 6251,
+          "sha256": "7eb92fdfd1c15535699031e0f248147779278cf0bcc8e0651817e5f69e24bc91",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/tim.invite.txt",
+          "textCharacters": 6251
+        },
+        {
+          "archiveMember": "business/tim.start.txt",
+          "file": "business_of_murder/original/members/business/tim.start.txt",
+          "bytes": 1672,
+          "sha256": "b5f63fc0cf5feb6ac15eba856149cadf244fe0788de35d904c9216dd12733038",
+          "contentType": "text/plain",
+          "encoding": "utf-8",
+          "textFile": "business_of_murder/original/members/business/tim.start.txt",
+          "textCharacters": 1672
+        }
+      ],
+      "extraction": "zipfile; all raw members retained",
+      "textFile": "business_of_murder/original.txt",
+      "textCharacters": 48713,
+      "textSha256": "da72dca3dcecb2ac92003df109aa2618a6eab3ba25e21d6701461a0a2cf501fa"
+    },
+    {
+      "id": "corbin_ball",
+      "url": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-halloween.pdf",
+      "publisher": "https://www.idees-de-jeux.fr/occasions/murder-party-halloween",
+      "finalUrl": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-halloween.pdf",
+      "contentType": "application/pdf",
+      "file": "additional_sources/corbin_ball/game.pdf",
+      "bytes": 322884,
+      "sha256": "d3395c5234fcf5fbbe3a814a92a84bd9eddcd3a713b1fa927b9c1797e0dab605",
+      "textFile": "additional_sources/corbin_ball/game.txt",
+      "textCharacters": 29608,
+      "retrievedAt": "2026-11-23T02:28:48.625178+00:00",
+      "importedFromManifest": "additional_sources/manifest.json",
+      "textSha256": "52f77595fafc630b2bffa31e940bf2ef67e746455a77d7581d702a116d32af94",
+      "pageCount": 17,
+      "pages": [
+        {
+          "page": 1,
+          "textFile": "additional_sources/corbin_ball/pages/page_0001.txt",
+          "characters": 2302,
+          "sha256": "fbb6b37a7bc5dcfcfafed5cf93501ab3fefff5480a1a9cf2020580b0715bcec4"
+        },
+        {
+          "page": 2,
+          "textFile": "additional_sources/corbin_ball/pages/page_0002.txt",
+          "characters": 2412,
+          "sha256": "2fadd97f9b455fe8f532db72c70b936e30dc46a994abe4bcbe0309e5be595d3f"
+        },
+        {
+          "page": 3,
+          "textFile": "additional_sources/corbin_ball/pages/page_0003.txt",
+          "characters": 2211,
+          "sha256": "341bf6c5d0c3037c945b1d0dc1894b766b892c7bde5c72d74d6dab8e2309e013"
+        },
+        {
+          "page": 4,
+          "textFile": "additional_sources/corbin_ball/pages/page_0004.txt",
+          "characters": 1757,
+          "sha256": "8f750a98199e74a2e65622d30741b376a41564829bfbfe649079f53fae700125"
+        },
+        {
+          "page": 5,
+          "textFile": "additional_sources/corbin_ball/pages/page_0005.txt",
+          "characters": 1649,
+          "sha256": "268b042e34ed78288234eb92207f9cb5a8a1414234e7352ea8c3c401573ea120"
+        },
+        {
+          "page": 6,
+          "textFile": "additional_sources/corbin_ball/pages/page_0006.txt",
+          "characters": 1641,
+          "sha256": "b8b58c3a3ee6a8d7167024a0031f6fe7088ae2a21036cfbc92dcbac4a65355d5"
+        },
+        {
+          "page": 7,
+          "textFile": "additional_sources/corbin_ball/pages/page_0007.txt",
+          "characters": 1657,
+          "sha256": "a4c08b5c777dbaf486037e7f154e8e683bfde2550c14efd07e05ad5807b6af7d"
+        },
+        {
+          "page": 8,
+          "textFile": "additional_sources/corbin_ball/pages/page_0008.txt",
+          "characters": 1737,
+          "sha256": "39dd15963034a13535ac8205774afae9a5f5204f2883da1999e5585e1a829f73"
+        },
+        {
+          "page": 9,
+          "textFile": "additional_sources/corbin_ball/pages/page_0009.txt",
+          "characters": 2047,
+          "sha256": "c98cba1f9decda056f4be38d054f0ae63267097885d5371e148d1d655fa70396"
+        },
+        {
+          "page": 10,
+          "textFile": "additional_sources/corbin_ball/pages/page_0010.txt",
+          "characters": 1569,
+          "sha256": "f27fe81434f50948053f14298a2385ccd59b652d3aed55381472eaa048f6041f"
+        },
+        {
+          "page": 11,
+          "textFile": "additional_sources/corbin_ball/pages/page_0011.txt",
+          "characters": 1512,
+          "sha256": "6b65e9a40a51d556464367ed603099bd12129fe0458848b69180304e40774f95"
+        },
+        {
+          "page": 12,
+          "textFile": "additional_sources/corbin_ball/pages/page_0012.txt",
+          "characters": 1485,
+          "sha256": "b81cf0e8dd3e0ee14b0043b1c26c94a12585b0a66cde5d5d12e1ca51285154c9"
+        },
+        {
+          "page": 13,
+          "textFile": "additional_sources/corbin_ball/pages/page_0013.txt",
+          "characters": 1581,
+          "sha256": "7e4fca935bd8dbc78b6526950f6bd34509002df5ff1cbb817eddc86228af948a"
+        },
+        {
+          "page": 14,
+          "textFile": "additional_sources/corbin_ball/pages/page_0014.txt",
+          "characters": 663,
+          "sha256": "ea3563a699d75eef8f08e1bf60034bbea165c56e904271a62ef09c13d5b5590a"
+        },
+        {
+          "page": 15,
+          "textFile": "additional_sources/corbin_ball/pages/page_0015.txt",
+          "characters": 2320,
+          "sha256": "529001ab43bffe4038d461981fbd328d4eb8441bef81a49d710297a39c496f7b"
+        },
+        {
+          "page": 16,
+          "textFile": "additional_sources/corbin_ball/pages/page_0016.txt",
+          "characters": 1371,
+          "sha256": "2e89779274e773f58f3130d0487d0e8856dbdcfaddd542cef4349211161e8455"
+        },
+        {
+          "page": 17,
+          "textFile": "additional_sources/corbin_ball/pages/page_0017.txt",
+          "characters": 1346,
+          "sha256": "7dec91235718c780468d36441e3c5c4d17fa828e83edcb82975c89c48553e22b"
+        }
+      ],
+      "extraction": "Parent crawler: pypdf; imported read-only, checksums verified"
+    },
+    {
+      "id": "new_year_1999",
+      "url": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-nouvel-an.pdf",
+      "publisher": "https://www.idees-de-jeux.fr/occasions/murder-party-nouvel-an",
+      "finalUrl": "https://www.idees-de-jeux.fr/imprimer/murder-party/murder-party-nouvel-an.pdf",
+      "contentType": "application/pdf",
+      "file": "additional_sources/new_year_1999/game.pdf",
+      "bytes": 476873,
+      "sha256": "b2f25cd4df1e24aa61a7192fdc891008273e74ac87d2dee96483321dcbb3daa2",
+      "textFile": "additional_sources/new_year_1999/game.txt",
+      "textCharacters": 30409,
+      "retrievedAt": "2026-11-23T02:28:50.758231+00:00",
+      "importedFromManifest": "additional_sources/manifest.json",
+      "textSha256": "6ddb4a9784d5d9815dc8f1ca2a5d8bcc4c778c15735aa3ad15d0c9be0b1868f1",
+      "pageCount": 16,
+      "pages": [
+        {
+          "page": 1,
+          "textFile": "additional_sources/new_year_1999/pages/page_0001.txt",
+          "characters": 2552,
+          "sha256": "438bc059a7e54e3dc7d95cbd63b1edad8781b12b1ca7ef9ce504b3e852c5fcf1"
+        },
+        {
+          "page": 2,
+          "textFile": "additional_sources/new_year_1999/pages/page_0002.txt",
+          "characters": 2320,
+          "sha256": "5749259a2b85ff37a4d0d799b904fc5cc6be1e65bad6f93f09ead27167fe2640"
+        },
+        {
+          "page": 3,
+          "textFile": "additional_sources/new_year_1999/pages/page_0003.txt",
+          "characters": 2188,
+          "sha256": "9d1c4878a64a9155d7e50e069ff8be67c2bf2aef9206518c1675cf41bb70fef7"
+        },
+        {
+          "page": 4,
+          "textFile": "additional_sources/new_year_1999/pages/page_0004.txt",
+          "characters": 2043,
+          "sha256": "9300e99b583779991ff58dc4437aa509530b2c912276f0fa2b0f07487aea225b"
+        },
+        {
+          "page": 5,
+          "textFile": "additional_sources/new_year_1999/pages/page_0005.txt",
+          "characters": 2552,
+          "sha256": "a94a8c45fe0fada43df55eb685280b1bd573f2f702c6afd8c9c58b8c919ceb7c"
+        },
+        {
+          "page": 6,
+          "textFile": "additional_sources/new_year_1999/pages/page_0006.txt",
+          "characters": 2019,
+          "sha256": "5e8c9afed9326ba5af86ad07c8826a5ed7eb1ed2f18a9f6ab474ec302c155c5f"
+        },
+        {
+          "page": 7,
+          "textFile": "additional_sources/new_year_1999/pages/page_0007.txt",
+          "characters": 1717,
+          "sha256": "654ca9343c6754640a4c80c9e04ea58131b09a0e53994f96e9ad962937325c1f"
+        },
+        {
+          "page": 8,
+          "textFile": "additional_sources/new_year_1999/pages/page_0008.txt",
+          "characters": 1636,
+          "sha256": "660b6eaafbbe8271e5ad927c1b58ad8ba42113aa82c2a3664fe6ecda5f32abdd"
+        },
+        {
+          "page": 9,
+          "textFile": "additional_sources/new_year_1999/pages/page_0009.txt",
+          "characters": 1845,
+          "sha256": "a6e311aea5bdd6787df835d753c85afcf8806c24b54c2f40e7a5cfed3e2a68fe"
+        },
+        {
+          "page": 10,
+          "textFile": "additional_sources/new_year_1999/pages/page_0010.txt",
+          "characters": 1648,
+          "sha256": "0a195b28bc313679e74a1b4c42835f87d7c6c51ef7d2083d7d2fa3a11d28208c"
+        },
+        {
+          "page": 11,
+          "textFile": "additional_sources/new_year_1999/pages/page_0011.txt",
+          "characters": 1734,
+          "sha256": "0edcbd79c25f462ef8654c27e5bc65039d867d3a566cdabf1cb5da7bf09ea1ee"
+        },
+        {
+          "page": 12,
+          "textFile": "additional_sources/new_year_1999/pages/page_0012.txt",
+          "characters": 1629,
+          "sha256": "2f6794a1a1d39de15acdcd83829badcc99cd269c54cfe8f38cb177370c77a245"
+        },
+        {
+          "page": 13,
+          "textFile": "additional_sources/new_year_1999/pages/page_0013.txt",
+          "characters": 1830,
+          "sha256": "b81bdd7fe5dc74b835f4f49a5d99ad150128b5e88ff97f84e14e85517281e744"
+        },
+        {
+          "page": 14,
+          "textFile": "additional_sources/new_year_1999/pages/page_0014.txt",
+          "characters": 695,
+          "sha256": "2f7a8804a241533bc718c6afe69034259a2e2901161bcf22de922098c14bc6ef"
+        },
+        {
+          "page": 15,
+          "textFile": "additional_sources/new_year_1999/pages/page_0015.txt",
+          "characters": 2310,
+          "sha256": "3af588461a20f659267a27a9436f50d82a3c663398f77158ecf41d836c043bb5"
+        },
+        {
+          "page": 16,
+          "textFile": "additional_sources/new_year_1999/pages/page_0016.txt",
+          "characters": 1364,
+          "sha256": "38e6592da62d5e5621dd543a02a03b334e9f84f683eebd1fc26f344759817419"
+        }
+      ],
+      "extraction": "Parent crawler: pypdf; imported read-only, checksums verified"
+    },
+    {
+      "id": "game_of_scandal",
+      "url": "https://d3ddkgxe55ca6c.cloudfront.net/assets/t1738751666/a/8f/7b/murder-mystery-pack-game-of-scandal-2325629.pdf",
+      "publisher": "https://www.twinkl.co.uk/",
+      "finalUrl": "https://d3ddkgxe55ca6c.cloudfront.net/assets/t1738751666/a/8f/7b/murder-mystery-pack-game-of-scandal-2325629.pdf",
+      "contentType": "application/pdf",
+      "file": "additional_sources/game_of_scandal/game.pdf",
+      "bytes": 1094328,
+      "sha256": "e139c42263866301c941bd1ff00141f591eaeef442fcf84aa586365ae8ac046f",
+      "textFile": "additional_sources/game_of_scandal/game.txt",
+      "textCharacters": 42551,
+      "retrievedAt": "2026-11-23T02:28:54.647626+00:00",
+      "importedFromManifest": "additional_sources/manifest.json",
+      "textSha256": "03b2912488761c7890b0e1b6dabad844613049f19e38f550b9a67b149167c156",
+      "pageCount": 46,
+      "pages": [
+        {
+          "page": 1,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0001.txt",
+          "characters": 26,
+          "sha256": "b63556d25a203dee28f341be7e8a3c92f9b70533292b19ae10366f01d3a034c0"
+        },
+        {
+          "page": 2,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0002.txt",
+          "characters": 615,
+          "sha256": "0591a8476d86fdb760e5c7ebbd465926ae1e1a645e7a0ac578a98836597385bd"
+        },
+        {
+          "page": 3,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0003.txt",
+          "characters": 1023,
+          "sha256": "5aaf238105264e0e6954853cefc61f1a9f45daeaae556602c56f053ad1855d47"
+        },
+        {
+          "page": 4,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0004.txt",
+          "characters": 1307,
+          "sha256": "026b3f8149c298977c149f70915bdbe36ad88df2eb73831eedda289774369f24"
+        },
+        {
+          "page": 5,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0005.txt",
+          "characters": 795,
+          "sha256": "ec1058930a48d1d5ad3f4793ae2ee5410e6f443da8bfc37734935d263ba3c799"
+        },
+        {
+          "page": 6,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0006.txt",
+          "characters": 894,
+          "sha256": "b6d5779cc72deece00cc7b36589a98810808c74f4c5061df65e844b886ea06f5"
+        },
+        {
+          "page": 7,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0007.txt",
+          "characters": 1107,
+          "sha256": "40905caf3efcf53dd82774c60abd006863f4541ba33ec637dfc964681dfd2577"
+        },
+        {
+          "page": 8,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0008.txt",
+          "characters": 725,
+          "sha256": "a2ad7c2c0eb93b6f1ab6ab83a29ef89757143e4802ec6225d4dd453847d156a7"
+        },
+        {
+          "page": 9,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0009.txt",
+          "characters": 362,
+          "sha256": "c717050f7cd39f25a5970d9c7953b9e294bafabc8d4749498650b2382d525f94"
+        },
+        {
+          "page": 10,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0010.txt",
+          "characters": 997,
+          "sha256": "d5af2958b57da99e5fe64bd371185f153c238a4104a1c9c474a9acbf2c2ca90d"
+        },
+        {
+          "page": 11,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0011.txt",
+          "characters": 828,
+          "sha256": "fcd1bcc438471a00034d1f8b2f01742bd66347ccf3c7784f88725453ed3f7ce0"
+        },
+        {
+          "page": 12,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0012.txt",
+          "characters": 957,
+          "sha256": "a453670eba85df2c7333ad971608e4b8936a3ff18c2d86bd1a867707b4ac2498"
+        },
+        {
+          "page": 13,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0013.txt",
+          "characters": 1004,
+          "sha256": "86dd8c0c679e34dba916b4631191d9b19093148805cc9107c5fcd232fdcb2497"
+        },
+        {
+          "page": 14,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0014.txt",
+          "characters": 1018,
+          "sha256": "e8a0eed6ac64a5035430d7f08ff047108ecdf1255690b606d1beec156b2ab0d7"
+        },
+        {
+          "page": 15,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0015.txt",
+          "characters": 1071,
+          "sha256": "c32ab9fcc20fec0f872efd686003cb3b1bcdd1a644459d511c5a9bcf0c93aa19"
+        },
+        {
+          "page": 16,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0016.txt",
+          "characters": 1099,
+          "sha256": "73646abc607d0616e387285933b58e330dd0f13b89fa5105c3d4c45a8f06b397"
+        },
+        {
+          "page": 17,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0017.txt",
+          "characters": 1088,
+          "sha256": "9640da3516d4971baeec9659ef4a1a84de639602264aa5c1e8d909323ea42554"
+        },
+        {
+          "page": 18,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0018.txt",
+          "characters": 945,
+          "sha256": "c5ca3faa6c90ce2c27e66522f3a929f912d77ca0146ea435a8177499cb46b85f"
+        },
+        {
+          "page": 19,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0019.txt",
+          "characters": 1021,
+          "sha256": "d5a505a42ecd13e4512b6236681eba39c3f1620658801a907d79335dafdc6070"
+        },
+        {
+          "page": 20,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0020.txt",
+          "characters": 574,
+          "sha256": "29d16aff30beba191cb44f0b0c6d988228de95df2001a48dd033a10b1b5e8cea"
+        },
+        {
+          "page": 21,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0021.txt",
+          "characters": 815,
+          "sha256": "92bfae70cbd5b30bc38528a8ff580fcd282adc3585824c8bab1ac9e641999ecf"
+        },
+        {
+          "page": 22,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0022.txt",
+          "characters": 1140,
+          "sha256": "056b07ebdeb90a24de699f36905665e46c1f43b8eab18be4361668ee721402c1"
+        },
+        {
+          "page": 23,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0023.txt",
+          "characters": 479,
+          "sha256": "ca54a4d29dd4110002c839f497782c259dd1138289dec825958f221aa9eb8f25"
+        },
+        {
+          "page": 24,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0024.txt",
+          "characters": 831,
+          "sha256": "a15068600d56a1c70ff3e8fa095d979a24f3cfa58ebbf8187a61df7c7d8a53ef"
+        },
+        {
+          "page": 25,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0025.txt",
+          "characters": 1147,
+          "sha256": "6dffa0db5eb0c976023a4a33d6d94757fae5713b9c27aace9f5521dd0c19da6c"
+        },
+        {
+          "page": 26,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0026.txt",
+          "characters": 498,
+          "sha256": "0129dec4acd2060144cc6b1ae3ffc3a7518d71c2c6619a1cdb6c48b060e3fd38"
+        },
+        {
+          "page": 27,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0027.txt",
+          "characters": 1038,
+          "sha256": "52abe25fd3ea4e29a4ba3c466e947fa30f2c6e6b01dc1d3d0586c9e2900661fc"
+        },
+        {
+          "page": 28,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0028.txt",
+          "characters": 1099,
+          "sha256": "b278984d64648ae972d82091d7955259454582b2335d7c46058b62c0c380793c"
+        },
+        {
+          "page": 29,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0029.txt",
+          "characters": 1107,
+          "sha256": "f9b1c20e2816f83f9b2f91f336e7bd6095461db005e646d5e3b4155db012f701"
+        },
+        {
+          "page": 30,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0030.txt",
+          "characters": 976,
+          "sha256": "f9cd90ac38d4e928e48b03dbf72f8d8cd8e3800afb4c323f2408a9e7b855dce6"
+        },
+        {
+          "page": 31,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0031.txt",
+          "characters": 920,
+          "sha256": "0ec4f56e08d5c1294be7c3fbfba267ca396ae0c1e5546775ea7ce9a6bd037f64"
+        },
+        {
+          "page": 32,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0032.txt",
+          "characters": 1169,
+          "sha256": "6c8f254f31dcc5e22f21db1a9b159224761a8a89467c18213cb2f38777af355c"
+        },
+        {
+          "page": 33,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0033.txt",
+          "characters": 447,
+          "sha256": "05c317f4c2621fdc0568245e6ae535bb3b9b42ea4e06aff496c818ff3ba3ea8e"
+        },
+        {
+          "page": 34,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0034.txt",
+          "characters": 1119,
+          "sha256": "e6f279e6e2b9e8d291be606f47ca66b22bdf6a915ee367c9247edbdf643d67ce"
+        },
+        {
+          "page": 35,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0035.txt",
+          "characters": 1048,
+          "sha256": "975aaed7749f80032e27c4324b6558eeb674c6a5d453c5bd4e741590c3cc0772"
+        },
+        {
+          "page": 36,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0036.txt",
+          "characters": 856,
+          "sha256": "723906856b21c37b349529038bcad2fcfccf851c97031b12c7432b0e02b50752"
+        },
+        {
+          "page": 37,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0037.txt",
+          "characters": 1148,
+          "sha256": "453348cf9ab9edc680122c99f05ef0d15dc6c15576235e84ba44ac2f2636520f"
+        },
+        {
+          "page": 38,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0038.txt",
+          "characters": 1108,
+          "sha256": "aed5bb624f5b0b750a8cc97b2b6e249541fa12267c68fa9001d574ce4f67bd1b"
+        },
+        {
+          "page": 39,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0039.txt",
+          "characters": 767,
+          "sha256": "2550a1e764cbac31bec27429d03a495b3e24227f2954050eced3444184fb2da1"
+        },
+        {
+          "page": 40,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0040.txt",
+          "characters": 1156,
+          "sha256": "6296ee46f081709e42722921f13c76bbcbe61bae408f4817e705aa94fb6a0d4e"
+        },
+        {
+          "page": 41,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0041.txt",
+          "characters": 627,
+          "sha256": "d8304024183c0594fac03ed1ac50178e56e43da1257d3e699fd0dde09db8161e"
+        },
+        {
+          "page": 42,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0042.txt",
+          "characters": 1095,
+          "sha256": "e1b05f3abfeb4d8d91c5df52417f3a04f02d7c1ef5cd71c46b79bd0a338c5402"
+        },
+        {
+          "page": 43,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0043.txt",
+          "characters": 1071,
+          "sha256": "544e5ce50110d1bb4f84977b5544e76139c34e8826ae067880adc149554ef3c7"
+        },
+        {
+          "page": 44,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0044.txt",
+          "characters": 877,
+          "sha256": "f757989964f98963bd8fb49637981e65cbd4e26ec1169fa75f9b46cacf3887d4"
+        },
+        {
+          "page": 45,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0045.txt",
+          "characters": 1131,
+          "sha256": "5751a6734d26b36d71caebfdf886dbfd6aa42b728c5a6abedf6bdfd77316afeb"
+        },
+        {
+          "page": 46,
+          "textFile": "additional_sources/game_of_scandal/pages/page_0046.txt",
+          "characters": 469,
+          "sha256": "d040b46b1bb69c41d7213d42f37a075651079de90622bb44d6058d3c800fb815"
+        }
+      ],
+      "extraction": "Parent crawler: pypdf; imported read-only, checksums verified"
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "storyId": "ferdinand",
+      "title": "Le testament de l'oncle Ferdinand",
+      "publisher": "Your Scenario",
+      "language": "fr",
+      "assetIds": [
+        "your_scenario_fr_html",
+        "your_scenario_fr_pdf"
+      ],
+      "textFile": "levels/01_ferdinand.txt",
+      "roleCount": 7,
+      "recommendedRoleCount": 7,
+      "roles": [
+        "Camille Delatour",
+        "Blaise Ferrand",
+        "Maître Renaud",
+        "Hélène Delatour",
+        "Théo Delatour",
+        "Marguerite Aubin",
+        "Victor Lasalle"
+      ],
+      "supportedPlayerCounts": [
+        7
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "kit.pdf p2; official HTML lines 67-74",
+        "privateRoles": "kit.pdf p3-9; seven identity/secret/known facts/objectives/accusation-response sheets",
+        "hostSolution": "kit.pdf p10; culprit Maître Renaud, motive and full sequence",
+        "clues": "p10 four decisive clue groups plus four red-herring secrets; locations and release acts specified",
+        "timeline": "p10 six events from 20:15 through 21:00"
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [
+        "Renaud objective says recover the torn page still in the library, but his culprit section and host solution place it in his jacket lining. Preserve the conflict in adaptation notes and resolve explicitly."
+      ],
+      "rights": "Public download; private-party use is described. No commercial or redistribution permission inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 2,
+      "storyId": "grand_hotel",
+      "title": "Dernier service au Grand Hôtel",
+      "publisher": "Your Scenario",
+      "language": "fr",
+      "assetIds": [
+        "your_scenario_fr_html",
+        "your_scenario_fr_pdf"
+      ],
+      "textFile": "levels/02_grand_hotel.txt",
+      "roleCount": 6,
+      "recommendedRoleCount": 6,
+      "roles": [
+        "Lucien Marchand",
+        "Rose Villard",
+        "Edmond Pallier",
+        "Madame Berthe",
+        "Janek",
+        "Célestine Brun"
+      ],
+      "supportedPlayerCounts": [
+        6
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "kit.pdf p11; official HTML lines 240-247",
+        "privateRoles": "kit.pdf p12-17; all six five-section private sheets and Berthe's guilty sequence",
+        "hostSolution": "kit.pdf p18; culprit Madame Berthe, key-person insurance motive",
+        "clues": "p18 insurance policy, druggist ledger, witnesses in kitchen, chef notebook; five native red herrings",
+        "timeline": "p18 six events from 21:30 to 23:25"
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [],
+      "rights": "Public download; no commercial or redistribution permission inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 3,
+      "storyId": "ravenel",
+      "title": "La dernière séance du manoir Ravenel",
+      "publisher": "Your Scenario",
+      "language": "fr",
+      "assetIds": [
+        "your_scenario_fr_html",
+        "your_scenario_fr_pdf"
+      ],
+      "textFile": "levels/03_ravenel.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 8,
+      "roles": [
+        "Madame Irma Solovieff",
+        "Gaspard Ravenel",
+        "Éléonore Ravenel",
+        "Docteur Armand Lestrade",
+        "Basile Coste",
+        "Victoire Marchal",
+        "Ophélie Darcourt",
+        "Oscar Ravenel"
+      ],
+      "supportedPlayerCounts": [
+        6,
+        7,
+        8
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "kit.pdf p19; official HTML lines 394-401",
+        "privateRoles": "kit.pdf p20-27; eight complete five-section sheets, Lestrade guilty sequence",
+        "hostSolution": "kit.pdf p28",
+        "clues": "p28 poisoned cup, plague-doctor sightings/cane, attic prescription, premature diagnosis; native red herrings",
+        "timeline": "kit.pdf p29; nine events from 20:00 through 00:10",
+        "variants": "p28: remove Ophélie at seven, also Oscar at six. At six reveal the fuse with Oscar's note and departure; Irma's written message is a fallback clue."
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [
+        "The existing English Ravenel kit is the same story, not an additional level."
+      ],
+      "rights": "Public download; no commercial or redistribution permission inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 4,
+      "storyId": "golden_stapler",
+      "title": "The Golden Stapler Awards",
+      "publisher": "KraftyLab",
+      "language": "en",
+      "assetIds": [
+        "golden_stapler_html"
+      ],
+      "textFile": "levels/04_golden_stapler.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 6,
+      "roles": [
+        "Priya Shah",
+        "Derek Holt",
+        "Theo Quill",
+        "Rosa Delgado",
+        "Felix Brandt",
+        "Margaret Okafor",
+        "June Park",
+        "Sam Rivera"
+      ],
+      "supportedPlayerCounts": [
+        6,
+        7,
+        8
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "golden_stapler/game.txt lines 32-37",
+        "privateRoles": "lines 44-119; eight identity/secret/alibi/known facts/Play it cards",
+        "objectivesAndResponses": "Global innocent truthfulness, private-secret concealment, killer lie permission; role-specific Play it directions and Margaret cover story",
+        "hostSolution": "lines 120-128 host schedule; 146-162 scoring, solution and proof",
+        "clues": "lines 129-145; exactly nine clues in three rounds",
+        "timeline": "Source clock times embedded in opening, every alibi, badge logs and solution (8:15, 8:30, 8:35-8:55, 8:47-8:51, 9:05, 9:30)",
+        "variants": "six: omit June and Sam; seven: omit Sam",
+        "winRule": "Margaret wins outright if fewer than half the table names her. Accusation step says everyone except the killer writes. Do not silently substitute another vote rule."
+      },
+      "nativeFormatGaps": [
+        "No separate personal-objective or accusation-response heading for each innocent; use only source global rules, alibis and Play it instructions."
+      ],
+      "sourceIssues": [],
+      "rights": "Page explicitly offers free use by teams, office parties and classrooms; no general redistribution or commercial adaptation license inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 5,
+      "storyId": "corbin_ball",
+      "title": "Le dernier bal des Corbin",
+      "publisher": "Idées de Jeux",
+      "language": "fr",
+      "assetIds": [
+        "corbin_ball"
+      ],
+      "textFile": "additional_sources/corbin_ball/game.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 8,
+      "roles": [
+        "Hortense Corbin",
+        "Victor Lenoir",
+        "Agathe Corbin",
+        "Docteur Basile Fauré",
+        "Madame Irma / Solange Vidal",
+        "Colonel Achille Brun",
+        "Théo Garnier",
+        "Léonie Marchal"
+      ],
+      "supportedPlayerCounts": [
+        6,
+        7,
+        8
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "openingAndHost": "game.pdf p1-2",
+        "invitations": "p3",
+        "privateRoles": "p4-11; eight identity/secret/known facts/objectives cards and culprit cover responses",
+        "clues": "p12 six clue cards; p13 five timestamped photos and four office documents",
+        "hostSolution": "p15; Colonel Achille Brun, counterfeit mask motive, murder sequence and elimination of every innocent",
+        "timeline": "p12-13 evidence times and p15 complete sequence: vial stolen 22:15, poison 22:38, victim drinks 22:45",
+        "variants": "p1: six-player version removes Théo and Léonie; their useful facts remain in evidence cards",
+        "winRule": "p2: killer earns five points if the majority do not identify them; innocent objectives also score."
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [
+        "p16 advertises a separate paid Cabaret Lazare scenario; it is not acquired or counted.",
+        "p1 says only the culprit may lie, while p2 says players can lie about secrets but not facts. Preserve that source distinction or explicitly document the adopted rule."
+      ],
+      "rights": "Public official PDF, private-use context; no commercial redistribution permission inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 6,
+      "storyId": "new_year_1999",
+      "title": "31 décembre 1999",
+      "publisher": "Idées de Jeux",
+      "language": "fr",
+      "assetIds": [
+        "new_year_1999"
+      ],
+      "textFile": "additional_sources/new_year_1999/game.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 8,
+      "roles": [
+        "Clara Mendès",
+        "Thomas Kerbrat",
+        "Sandrine Lagarde",
+        "Nathalie Prévost",
+        "Kevin Morin",
+        "Fred Ollivier",
+        "Laetitia Roy",
+        "Gérard Lemoine"
+      ],
+      "supportedPlayerCounts": [
+        6,
+        7,
+        8
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "openingAndHost": "game.pdf p1-2; murder at Pixelune.com",
+        "invitations": "p3",
+        "privateRoles": "p4-11; eight identity/secret/facts/objectives cards, Thomas cover story",
+        "clues": "p12 six clue cards; p13 seven camcorder events and four computer/office records",
+        "hostSolution": "p15; Thomas Kerbrat, firing invalidates 2.4 MF stock options, four-step sequence and innocent eliminations",
+        "timeline": "p2 timed play phases 21:30/22:30/23:15/23:45/midnight; p13 evidence log; p15 actual murder 21:19",
+        "variants": "p1: six-player version removes Laetitia and Gérard; useful facts remain in evidence",
+        "winRule": "p2: killer earns five points if the majority do not identify them; personal objectives score."
+      },
+      "nativeFormatGaps": [],
+      "sourceIssues": [
+        "Video evidence says Sandrine hangs up at 21:28, solution clearing text says 21:27. This one-minute source discrepancy does not overlap the 21:19 murder; retain a correction note."
+      ],
+      "rights": "Public official PDF, private-use context; no commercial redistribution permission inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 7,
+      "storyId": "game_of_scandal",
+      "title": "Game of Scandal: Lockingham Manor",
+      "publisher": "Scholastic / Laura Wood; public PDF delivered by Twinkl CDN",
+      "language": "en",
+      "assetIds": [
+        "game_of_scandal"
+      ],
+      "textFile": "additional_sources/game_of_scandal/game.txt",
+      "roleCount": 13,
+      "suspectCount": 12,
+      "recommendedRoleCount": 8,
+      "roles": [
+        "Mrs Finch",
+        "Mrs Grimes",
+        "Rowan Peters",
+        "The Duchess of York",
+        "The Duke of York",
+        "Charles Lockingham",
+        "Samuel Danforth",
+        "Bryony Roberts",
+        "Mrs Roberts",
+        "Lord Harrington",
+        "Lady Harrington",
+        "Jude Moss",
+        "Penny French"
+      ],
+      "supportedPlayerRange": [
+        5,
+        13
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "physical PDF p5 (printed p4); Lily Roberts stabbed in pantry on 24 September 1894",
+        "host": "physical p3-4 organiser/step-by-step; p10-17 Mrs Finch questioning, vote and all twelve solution statements",
+        "privateRoles": "physical p18-45; every suspect has identity, relationship, disagreements, claimed whereabouts and separate guilty/innocent responses",
+        "hostSolution": "physical p12-17 twelve culprit/motive/method branches; each character also has a final guilty confession",
+        "clues": "All source clues are dialogue facts, motive contrasts and guilty/innocent script differences. No separate physical clue-card deck exists.",
+        "timeline": "Native event sequence: engagement dinner, discovery, three questioning rounds, vote, slip reveal, confession. No exact crime clock or standalone factual timeline is published.",
+        "variants": "physical p3-4 explicitly permits removing any suspects to fit 5-13 players; Mrs Finch must remain and cannot be guilty",
+        "winRule": "Exactly one guilty slip is drawn; characters write names on returned slips. Mrs Finch reads the guilty slip then the corresponding original ending; correct voters are congratulated."
+      },
+      "nativeFormatGaps": [
+        "No preselected canonical murderer: all twelve source-native endings form one distinct story, not twelve levels.",
+        "No exact clock timeline, separate evidence cards, or individual side-objective headings. Do not fabricate such materials and attribute them to the publisher.",
+        "The source is fully scripted, not a free-interrogation simulation. Any conversion into AI improvisation or a fixed culprit must be labelled an adaptation using the chosen original branch."
+      ],
+      "sourceIssues": [],
+      "rights": "Copyright Scholastic 2024 is present in the PDF; public download alone does not authorize commercial adaptation or redistribution.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 8,
+      "storyId": "snowglobe_frostwick",
+      "title": "The Snowglobe Murder at Frostwick Toys",
+      "publisher": "KraftyLab",
+      "language": "en",
+      "assetIds": [
+        "kraftylab_christmas_html"
+      ],
+      "textFile": "levels/08_snowglobe.txt",
+      "roleCount": 8,
+      "recommendedRoleCount": 6,
+      "roles": [
+        "Celeste Frostwick",
+        "Holly Ashford",
+        "Jasper Lin",
+        "Cal Moss",
+        "Noelle Baptiste",
+        "Marcus Webb",
+        "Ivy Lindqvist",
+        "Wren Castillo"
+      ],
+      "supportedPlayerCounts": [
+        6,
+        7,
+        8
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "candidates/kraftylab_christmas.txt: The opening story for the host",
+        "privateRoles": "The 8 suspect cards: eight full identity/secret/parade alibi/known facts/Play it cards",
+        "objectivesAndResponses": "House rules: innocents may dodge secrets but cannot lie about times/places; Celeste may lie except her name; each card has role-specific Play it directions",
+        "hostSolution": "Complete eight-step host schedule; Celeste Frostwick, canceled Gloworth sale motive and brass Snowglobe Award weapon",
+        "clues": "Exactly nine clues: stockroom 1.1-1.3, photo booth 2.1-2.3, motive 3.1-3.3",
+        "timeline": "Source clock embedded in text: 4:06 cancellation message; 7:45-8:10 discovery window; Holly 7:48-7:51; victim alive 7:52; Celeste upstairs 7:53-7:59; silver glitter disposal",
+        "variants": "Setup: seven omit Wren; six omit Wren and Ivy; Celeste always included",
+        "winRule": "3 points Celeste, 2 motive, 1 weapon. If most accusations miss Celeste, Celeste's player wins outright."
+      },
+      "nativeFormatGaps": [
+        "No separate personal-objective/accusation-response headings for each innocent; global rules and role Play it directions are the source-native instructions."
+      ],
+      "sourceIssues": [
+        "Setup allows Ivy at seven (omit Wren), but Ivy's card says leave out with six or seven. Preserve and explicitly resolve this source inconsistency. Six and eight are unambiguous.",
+        "This is a murder of Nick Frostwick, not a Christmas theft mystery."
+      ],
+      "rights": "Public free printable game; no commercial adaptation or redistribution license inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 9,
+      "storyId": "last_waltz_ambrose",
+      "title": "The Last Waltz at the Hotel Ambrose",
+      "publisher": "KraftyLab",
+      "language": "en",
+      "assetIds": [
+        "kraftylab_1920s_html"
+      ],
+      "textFile": "levels/09_ambrose.txt",
+      "roleCount": 20,
+      "suspectCount": 8,
+      "optionalWitnessCount": 12,
+      "recommendedRoleCount": 8,
+      "roles": [
+        "Vivian Ashcombe",
+        "Clement Faraday",
+        "Opal Whitfield",
+        "Rupert Sinclair",
+        "Edith Marchetti",
+        "Lionel Pryce",
+        "Harlan Booker",
+        "Dot Kingsley"
+      ],
+      "optionalWitnesses": [
+        "Hazel Brooks",
+        "Augie Lark",
+        "Frankie Doyle",
+        "Percy Hale",
+        "Mabel Quinn",
+        "Ruby Fontaine",
+        "Ozzie Kemp",
+        "Lottie Vance",
+        "Cosmo Reyes",
+        "Gus Moran",
+        "Beatrice Holloway",
+        "Bastien Roux"
+      ],
+      "supportedSuspectCounts": [
+        8
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "candidates/kraftylab_1920s.txt: The story the host reads aloud",
+        "privateRoles": "All eight suspect cards: identity, secret, last-waltz alibi, known facts, dance card and Play it; all twelve optional witness cards included",
+        "objectivesAndResponses": "House rules: innocents cannot lie about times/places; killer cannot lie about name or dance card; dance cards must be read exactly; Lionel cover story and redirection instructions included",
+        "hostSolution": "Eight-step host schedule; Lionel Pryce, $41,200 embezzlement, Walter's silver-topped cane; full elimination logic",
+        "clues": "Exactly nine clues in three rounds, including six dance-card claims and telegram",
+        "timeline": "9 pm telegram; Charleston 11:30-11:40; foxtrot 11:40-11:50; last waltz 11:50-midnight; victim call 11:51; photo 12:01; pen borrowed 12:03-12:05; discovery 12:08",
+        "variants": "All eight suspects always go out. Add optional witnesses in listed order; case remains solvable without witnesses. Do not remove suspects.",
+        "winRule": "3 points culprit, 2 motive, 1 weapon; Lionel wins outright if most accusations name someone else."
+      },
+      "nativeFormatGaps": [
+        "No separate individual objective headings; use global investigation rules and per-role Play it directions."
+      ],
+      "sourceIssues": [],
+      "rights": "Public free printable game; no commercial adaptation or redistribution license inferred.",
+      "missingMaterials": [],
+      "complete": true
+    },
+    {
+      "level": 10,
+      "storyId": "business_of_murder",
+      "title": "The Business of Murder",
+      "publisher": "J. Hanju Kim / Darkshire",
+      "language": "en",
+      "assetIds": [
+        "business_html",
+        "business_zip"
+      ],
+      "textFile": "business_of_murder/original.txt",
+      "roleCount": 7,
+      "recommendedRoleCount": 7,
+      "roles": [
+        "Louis Cagliostro",
+        "Harold Chun",
+        "Margaret Chun",
+        "Bobby Herrara",
+        "Tim Kane",
+        "Fiona McAllister",
+        "Pauline Thompson"
+      ],
+      "supportedPlayerCounts": [
+        7
+      ],
+      "reviewComplete": true,
+      "materials": {
+        "opening": "original/members/business/Start.txt; full murder discovery at Rick Martin's apartment",
+        "host": "READ.ME.txt plus official.html: casting, envelopes, clue release, concluding confession",
+        "privateRoles": "All seven .invite.txt backgrounds/secrets/advice plus all seven .start.txt recent events/relationships; fourteen private documents",
+        "objectivesAndResponses": "Advice sections and private history give motives, cooperation/pressure goals and concealment strategies; Tim.start requires inventing a cover story consistent with witnesses",
+        "hostSolution": "tim.invite.txt contains full murder account; tim.start.txt contains the true timing and cover-story guidance; official host instructions say murderer confesses from their background",
+        "clues": "All four original clue files: body/inventory, marble paperweight weapon, Pay up or die note, open fire escape",
+        "timeline": "Seven recent-event sheets reconstruct 7:00-9:15; Tim murder around 8:45, escape around 8:50, returns 9:07",
+        "variants": "No published reduced-role version; retain all seven. Rick Martin is the unplayed victim, not an eighth playable character."
+      },
+      "nativeFormatGaps": [
+        "No separate host solution file: source deliberately keeps full truth in the killer's private background and tells host to use it.",
+        "Personal objectives and responses are prose Advice sections, not a uniform five-heading template."
+      ],
+      "sourceIssues": [
+        "READ.ME refers to historical .doc names, but this original-format ZIP correctly contains all twenty-one .txt documents.",
+        "Bobby surname appears as Herrara/Herrera/Herrerra; Louis/Loius also varies. Canonicalize only with an explicit adaptation note.",
+        "Some witnesses give approximate or differing arrival times; do not silently replace all recollections with the killer's clock."
+      ],
+      "rights": "Author explicitly calls this freeware; no additional commercial redistribution license inferred.",
+      "missingMaterials": [],
+      "complete": true
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Way Out West",
+      "reason": "Only introduction/background publicly acquired; no complete character pack or solution. Not counted."
+    },
+    {
+      "title": "rain_lock / last_letter",
+      "reason": "Existing original practice stories, not crawled sources. Not counted."
+    },
+    {
+      "title": "The Last Cup at Pinecrest Lodge / Who Killed the All-Hands?",
+      "reason": "Full public detective puzzles on teambuilding page, but no complete private character packs. Not counted."
+    },
+    {
+      "title": "Jazz Age Jeopardy / Malachai Stout's Family Reunion",
+      "reason": "Public official product pages acquired, but only $0 checkout offered and no actual package acquired. Not counted."
+    },
+    {
+      "title": "The Detective Club Murder",
+      "reason": "WebFetch exposed historical links, but actual unauthenticated HTTP downloads for the page and all ten PDFs returned 404 on this retrieval. Not counted."
+    },
+    {
+      "title": "Sour Grapes of Wrath",
+      "reason": "Original 69-page PDF downloaded and retained. Its fonts extract as gibberish in pypdf and pdfplumber. OCR dependency installation failed under sandbox. Not counted as usable complete text."
+    },
+    {
+      "title": "Meurtre au MoonShine",
+      "reason": "Original 7-player DOCX and all embedded assets retained as a reserve. Not part of final ten. Bride named Elizabeth in intro and Eleonore on private card; no exact crime-clock timeline."
+    }
+  ],
+  "textViews": [
+    {
+      "id": "ferdinand_text",
+      "assetId": "your_scenario_fr_html",
+      "start": "Scénario\nLe testament de l'oncle Ferdinand",
+      "end": "Scénario\nDernier service au Grand Hôtel",
+      "file": "levels/01_ferdinand.txt",
+      "sourceTextFile": "your_scenario_fr/kit.txt",
+      "sourceSha256": "9b447eabeba7db1e635df2bcf975b3b1afd5e1a76580ef523cb7e837dc2a9d8c",
+      "sourceStartLine": 67,
+      "sourceEndLine": 240,
+      "sha256": "1ab3589b6ed4bc6ed91db8910a0014242e13c10fbacc712765e910e86d367f4a",
+      "characters": 13948
+    },
+    {
+      "id": "grand_hotel_text",
+      "assetId": "your_scenario_fr_html",
+      "start": "Scénario\nDernier service au Grand Hôtel",
+      "end": "Scénario\nLa dernière séance du manoir Ravenel",
+      "file": "levels/02_grand_hotel.txt",
+      "sourceTextFile": "your_scenario_fr/kit.txt",
+      "sourceSha256": "9b447eabeba7db1e635df2bcf975b3b1afd5e1a76580ef523cb7e837dc2a9d8c",
+      "sourceStartLine": 240,
+      "sourceEndLine": 394,
+      "sha256": "cf8bfd734ad5f36d7364743aa27ca218302a40ab6ba101b068a1bb1efe5acfef",
+      "characters": 11050
+    },
+    {
+      "id": "ravenel_text",
+      "assetId": "your_scenario_fr_html",
+      "start": "Scénario\nLa dernière séance du manoir Ravenel",
+      "end": "Pas de maître du jeu sous la main ?",
+      "file": "levels/03_ravenel.txt",
+      "sourceTextFile": "your_scenario_fr/kit.txt",
+      "sourceSha256": "9b447eabeba7db1e635df2bcf975b3b1afd5e1a76580ef523cb7e837dc2a9d8c",
+      "sourceStartLine": 394,
+      "sourceEndLine": 597,
+      "sha256": "f46febd352f52f49ac2f15894e47454a632852ca0e0ecf63bc88168d7dd26922",
+      "characters": 19926
+    },
+    {
+      "id": "golden_stapler_text",
+      "assetId": "golden_stapler_html",
+      "start": "An original office whodunit for 6 to 8 players",
+      "file": "levels/04_golden_stapler.txt",
+      "sourceTextFile": "golden_stapler/game.txt",
+      "sourceSha256": "7b31a5bc6a60b951707681ccc1fda117987f6aab1548be7855cfd2a4b7464951",
+      "sourceStartLine": 14,
+      "sourceEndLine": 255,
+      "sha256": "9f2ba66b3640ef227ac2c28ddc4a8beb84d9d96f46d12a730fd78e90a9407ad2",
+      "characters": 18093
+    },
+    {
+      "id": "snowglobe_text",
+      "assetId": "kraftylab_christmas_html",
+      "start": "A free Christmas murder mystery game for work",
+      "end": "More for the holiday party",
+      "file": "levels/08_snowglobe.txt",
+      "sourceTextFile": "candidates/kraftylab_christmas.txt",
+      "sourceSha256": "ad37827c0fa88f9afb75280bb453be156715d95211d8e312a8a8c7020b0e160c",
+      "sourceStartLine": 13,
+      "sourceEndLine": 190,
+      "sha256": "7ac69a485346ab07d90011e60f59fd6f19c59bf5da83256412e9dd46ea404778",
+      "characters": 17862
+    },
+    {
+      "id": "ambrose_text",
+      "assetId": "kraftylab_1920s_html",
+      "start": "A free 1920s murder mystery party game for work",
+      "end": "Make it a 1920s party",
+      "file": "levels/09_ambrose.txt",
+      "sourceTextFile": "candidates/kraftylab_1920s.txt",
+      "sourceSha256": "2d00a1513573f415a4ef8aeefab7e480dbf07f9045f59a11a259006a1c01fc6f",
+      "sourceStartLine": 13,
+      "sourceEndLine": 274,
+      "sha256": "62ad73683b15d3d901b641344a4dda197171934a609c2cf8ed9ceb713c2493bf",
+      "characters": 23332
+    }
+  ],
+  "candidateAssets": [
+    {
+      "id": "teambuilding_virtual_html",
+      "url": "https://teambuilding.com/blog/virtual-murder-mystery",
+      "file": "candidates/teambuilding_virtual.html",
+      "finalUrl": "https://teambuilding.com/blog/virtual-murder-mystery",
+      "contentType": "text/html; charset=utf-8",
+      "retrievedAt": "2026-11-23T02:23:34.948918+00:00",
+      "bytes": 111673,
+      "sha256": "906eca91d8ff0eb9b21daef63daa6ed7aae229940c775975e61af8127dadb34b",
+      "links": [
+        "https://jobs.teambuilding.com/",
+        "https://maplemysterygames.com/product/murder-in-the-swinging-sixties/",
+        "https://store.steampowered.com/app/1568590/Goose_Goose_Duck/",
+        "https://store.steampowered.com/app/794800/ClueCluedo_Classic_Edition/",
+        "https://teambuilding.com",
+        "https://teambuilding.com/",
+        "https://teambuilding.com/#find-my-match",
+        "https://teambuilding.com/about",
+        "https://teambuilding.com/activities",
+        "https://teambuilding.com/activities/austin",
+        "https://teambuilding.com/activities/boston",
+        "https://teambuilding.com/activities/chicago",
+        "https://teambuilding.com/activities/dallas",
+        "https://teambuilding.com/activities/denver",
+        "https://teambuilding.com/activities/houston",
+        "https://teambuilding.com/activities/in-person",
+        "https://teambuilding.com/activities/large-groups",
+        "https://teambuilding.com/activities/los-angeles",
+        "https://teambuilding.com/activities/new-york-city",
+        "https://teambuilding.com/activities/philadelphia",
+        "https://teambuilding.com/activities/san-francisco",
+        "https://teambuilding.com/activities/seattle",
+        "https://teambuilding.com/activities/virtual",
+        "https://teambuilding.com/activities/washington-dc",
+        "https://teambuilding.com/all-locations",
+        "https://teambuilding.com/all-reviews",
+        "https://teambuilding.com/auth/google",
+        "https://teambuilding.com/blog",
+        "https://teambuilding.com/blog/category/virtual-team-building-articles",
+        "https://teambuilding.com/blog/free-online-escape-rooms",
+        "https://teambuilding.com/blog/murder-mystery",
+        "https://teambuilding.com/blog/murder-mystery-party-kits",
+        "https://teambuilding.com/blog/virtual-crime-scene-investigation-games",
+        "https://teambuilding.com/blog/virtual-escape-rooms",
+        "https://teambuilding.com/blog/virtual-halloween-party",
+        "https://teambuilding.com/blog/virtual-holiday-party",
+        "https://teambuilding.com/blog/virtual-murder-mystery",
+        "https://teambuilding.com/blog/virtual-murder-mystery#at-a-glance",
+        "https://teambuilding.com/blog/virtual-murder-mystery#final-thoughts",
+        "https://teambuilding.com/blog/virtual-murder-mystery#free-30-minute-mystery",
+        "https://teambuilding.com/blog/virtual-murder-mystery#free-online-murder-mystery-games",
+        "https://teambuilding.com/blog/virtual-murder-mystery#free-virtual-murder-mystery-game",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-1",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-10",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-11",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-12",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-13",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-14",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-15",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-2",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-3",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-4",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-5",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-6",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-7",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-8",
+        "https://teambuilding.com/blog/virtual-murder-mystery#game-9",
+        "https://teambuilding.com/blog/virtual-murder-mystery#how-to-host",
+        "https://teambuilding.com/blog/virtual-murder-mystery#mistakes",
+        "https://teambuilding.com/blog/virtual-murder-mystery#multiplayer",
+        "https://teambuilding.com/blog/virtual-murder-mystery#party-kits",
+        "https://teambuilding.com/blog/virtual-murder-mystery#run-of-show",
+        "https://teambuilding.com/blog/virtual-murder-mystery#team-building-games",
+        "https://teambuilding.com/blog/virtual-murder-mystery#virtual-murder-mystery-scavenger-hunt",
+        "https://teambuilding.com/blog/virtual-murder-mystery#what-is",
+        "https://teambuilding.com/blog/virtual-murder-mystery#what-weve-learned",
+        "https://teambuilding.com/blog/virtual-murder-mystery#where-to-book",
+        "https://teambuilding.com/blog/virtual-murder-mystery#zoom-teams-meet",
+        "https://teambuilding.com/blog/virtual-party-games",
+        "https://teambuilding.com/blog/virtual-scavenger-hunt",
+        "https://teambuilding.com/blog/virtual-team-building-activities",
+        "https://teambuilding.com/blog/virtual-trivia",
+        "https://teambuilding.com/blog/werewolf-game-rules",
+        "https://teambuilding.com/blog/werewolf-websites",
+        "https://teambuilding.com/case-studies",
+        "https://teambuilding.com/contact",
+        "https://teambuilding.com/editorial-policy",
+        "https://teambuilding.com/en/videos",
+        "https://teambuilding.com/faq",
+        "https://teambuilding.com/google/preferred-source/blog_footer",
+        "https://teambuilding.com/google/preferred-source/blog_sidebar",
+        "https://teambuilding.com/login",
+        "https://teambuilding.com/login?return_to=%2Fblog%2Fvirtual-murder-mystery",
+        "https://teambuilding.com/meet-our-hosts",
+        "https://teambuilding.com/originals",
+        "https://teambuilding.com/originals/art-heist-the-vanishing-van-gogh",
+        "https://teambuilding.com/originals/espionage-",
+        "https://teambuilding.com/originals/murder-in-ancient-egypt",
+        "https://teambuilding.com/originals/murder-in-the-speakeasy",
+        "https://teambuilding.com/originals/true-crime-trivia-individual-vs-individual-45-min",
+        "https://teambuilding.com/people",
+        "https://teambuilding.com/people/angela-robinson",
+        "https://teambuilding.com/people/tasia-duske",
+        "https://teambuilding.com/press",
+        "https://teambuilding.com/privacy",
+        "https://teambuilding.com/referrals",
+        "https://teambuilding.com/team-building-score",
+        "https://teambuilding.com/terms",
+        "https://teambuilding.com/tools/pomodoro-timer",
+        "https://teambuilding.com/transparency",
+        "https://teambuilding.com/vendors/apply",
+        "https://watsonadventures.com/location/virtual/virtual-mystery-games/",
+        "https://www.darkshire.net/jhkim/rpg/murder/business.html",
+        "https://www.dennisspielman.com/games/the-movie-murder-mystery-party/",
+        "https://www.freeformgames.com/product/way-out-west-free/",
+        "https://www.innersloth.com/games/among-us/",
+        "https://www.letsroam.com/team-building/virtual-murder-mystery",
+        "https://www.murdermysteryco.com/zoom-parties/",
+        "https://www.nightofmystery.com/shop-mysteries/audience/virtual/",
+        "https://www.outbackteambuilding.com/team-building-activities/virtual/virtual-clue-murder-mystery/",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html",
+        "https://www.red-herring-games.com/product/the-great-british-bump-off/",
+        "https://www.townofsalem.io/",
+        "https://www.whodunitmysteries.com/sour.html",
+        "mailto:hello@teambuilding.com",
+        "tel:+18006838494"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "candidates/teambuilding_virtual.txt",
+      "textCharacters": 40164,
+      "textSha256": "cfb446d13ab2c1cc32d7e199db534397d905ce214d10d5e248302d5badb8dd54"
+    },
+    {
+      "id": "sour_grapes_html",
+      "url": "https://www.whodunitmysteries.com/sour.html",
+      "file": "candidates/sour_grapes.html",
+      "finalUrl": "https://www.whodunitmysteries.com/sour.html",
+      "contentType": "text/html",
+      "retrievedAt": "2026-11-23T02:25:21.615755+00:00",
+      "bytes": 7184,
+      "sha256": "d0a294dd55cb1f4cfab4c6ba2423146a63180646abdd109f70255532f7088f76",
+      "links": [
+        "http://www.whodunitmysteries.com/SourGrapesofWrath.pdf"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "candidates/sour_grapes.txt",
+      "textCharacters": 3561,
+      "textSha256": "151e34e350d5938c6255081e6f0485c38d421aed7a371ee99237eb6944b88309"
+    },
+    {
+      "id": "jazz_free_html",
+      "url": "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html",
+      "file": "candidates/jazz_free.html",
+      "finalUrl": "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html",
+      "contentType": "text/html; charset=UTF-8",
+      "retrievedAt": "2026-11-23T02:25:23.970253+00:00",
+      "bytes": 363164,
+      "sha256": "08766712abf424d8612832dfb61f5df58824473ec0de9ff611694dea0c81ad6e",
+      "links": [
+        "http://allrecipes.com/",
+        "http://www.buycostumes.com/",
+        "http://www.zazzle.com/murder+mystery+invitations",
+        "https://www.clickcease.com",
+        "https://www.cookieyes.com/",
+        "https://www.playingwithmurder.com/",
+        "https://www.playingwithmurder.com/10-or-fewer-guests-themes",
+        "https://www.playingwithmurder.com/11-to-29-guests-themes",
+        "https://www.playingwithmurder.com/30-minute-mysteries",
+        "https://www.playingwithmurder.com/30-or-more-guests-themes",
+        "https://www.playingwithmurder.com/adults-themes",
+        "https://www.playingwithmurder.com/ages",
+        "https://www.playingwithmurder.com/all-games",
+        "https://www.playingwithmurder.com/audience",
+        "https://www.playingwithmurder.com/blog",
+        "https://www.playingwithmurder.com/blog/free-murder-mystery-games",
+        "https://www.playingwithmurder.com/blog/host-murder-mystery-party",
+        "https://www.playingwithmurder.com/casino-dead-money-p-792.html",
+        "https://www.playingwithmurder.com/children-themes",
+        "https://www.playingwithmurder.com/christmas-themes",
+        "https://www.playingwithmurder.com/church-themes",
+        "https://www.playingwithmurder.com/clean-themes",
+        "https://www.playingwithmurder.com/commercial-license",
+        "https://www.playingwithmurder.com/commercial-license-single-game.html",
+        "https://www.playingwithmurder.com/contact-us",
+        "https://www.playingwithmurder.com/corporate-themes",
+        "https://www.playingwithmurder.com/don-carrasino-and-the-murdered-mobster-p-780.html",
+        "https://www.playingwithmurder.com/family-and-friends-themes",
+        "https://www.playingwithmurder.com/faq",
+        "https://www.playingwithmurder.com/faq#Q12",
+        "https://www.playingwithmurder.com/fundraiser-themes",
+        "https://www.playingwithmurder.com/great-canine-follicle-debacle-p-784.html",
+        "https://www.playingwithmurder.com/guest-count",
+        "https://www.playingwithmurder.com/halloween-themes",
+        "https://www.playingwithmurder.com/haunted-halloween-heist-p-22.html",
+        "https://www.playingwithmurder.com/holidays-themes",
+        "https://www.playingwithmurder.com/inquisition-of-vampires-p-783.html",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html#content",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html#respond",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html#review_form",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html#reviews",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html#tab-characters_tab",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html#tab-reviews",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html#tab-whats_included_tab",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-p-18.html",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy.html",
+        "https://www.playingwithmurder.com/last-stop-murder-p-788.html",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-p-781.html",
+        "https://www.playingwithmurder.com/mardi-gras-masks-murder-p-23.html",
+        "https://www.playingwithmurder.com/murder-at-the-nir-cantina-p-778.html",
+        "https://www.playingwithmurder.com/murder-in-manhattan-p-790.html",
+        "https://www.playingwithmurder.com/murder-of-the-high-wizard-p-789.html",
+        "https://www.playingwithmurder.com/murder-on-two-wheels-p-785.html",
+        "https://www.playingwithmurder.com/my-account",
+        "https://www.playingwithmurder.com/mystery-party-kits",
+        "https://www.playingwithmurder.com/non-murder-themes",
+        "https://www.playingwithmurder.com/organization-themes",
+        "https://www.playingwithmurder.com/other-resources",
+        "https://www.playingwithmurder.com/partners",
+        "https://www.playingwithmurder.com/press",
+        "https://www.playingwithmurder.com/privacy-policy",
+        "https://www.playingwithmurder.com/pryce-in-blood-p-786.html",
+        "https://www.playingwithmurder.com/school-themes",
+        "https://www.playingwithmurder.com/secret-agent-dead-is-forever-p-35.html",
+        "https://www.playingwithmurder.com/set-sail-for-disaster-p-777.html",
+        "https://www.playingwithmurder.com/sitemap-selection",
+        "https://www.playingwithmurder.com/summer-themes",
+        "https://www.playingwithmurder.com/teens-themes",
+        "https://www.playingwithmurder.com/terrible-castle-of-baron-castaign-p-776.html",
+        "https://www.playingwithmurder.com/the-easter-egg-mystery-hunt.html",
+        "https://www.playingwithmurder.com/themes",
+        "https://www.playingwithmurder.com/there-might-be-no-christmas-p-782.html",
+        "https://www.playingwithmurder.com/thing-in-the-cellar-p-787.html",
+        "https://www.playingwithmurder.com/toy-chest-trauma-p-779.html",
+        "https://www.playingwithmurder.com/user-agreement",
+        "https://www.playingwithmurder.com/virtual-party-kits",
+        "https://www.playingwithmurder.com/wp-content/uploads/2018/04/20240101_213237-1024x768.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2018/04/Calvin-768x1024.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2018/04/IMG-20240102-WA0015-1024x768.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2018/04/Raymond-Elliot-Judy-768x1024.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2018/04/Rodger-651x1024.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2018/04/the-ladies-1024x768.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2018/04/wise-guys-1024x717.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2023/06/5c05b1828f46c5ba116d6a4c3f41363487_10160923400655224_1695574619408302080_o-1024x768.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2023/06/5c05b18290cae5ba116d6a343d41324143_10160923402150224_9088897517055115264_o-1024x768.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2023/06/5c3eb42f7d76amurder_mystery_bw1-1024x669.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2023/06/600cac769d766murder_mystery_group_shot.png",
+        "https://www.playingwithmurder.com/wp-content/uploads/2024/05/Jazz_Age_Jeopardy_FE_500x_Murder_Mystery-1-1.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2024/05/jazz_age_jeopardy_fe_170_murder_mystery-1-1.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2024/05/jazz_age_jeopardy_fe_350_murder_mystery-1-1.jpg",
+        "https://www.playingwithmurder.com/zombie-cannibal-asylum-p-791.html",
+        "https://www.stumpsparty.com/search?type=products&q=murder%20mystery%20party*"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "candidates/jazz_free.txt",
+      "textCharacters": 24446,
+      "textSha256": "89417f80a65ea00b7796463ccd439ff4af2e40093f6d50e89b8f715e9b75608c"
+    },
+    {
+      "id": "malachai_free_html",
+      "url": "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html",
+      "file": "candidates/malachai_free.html",
+      "finalUrl": "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html",
+      "contentType": "text/html; charset=UTF-8",
+      "retrievedAt": "2026-11-23T02:25:26.209236+00:00",
+      "bytes": 296426,
+      "sha256": "66aa290efa07fe2a6e36426495062d37efc93d83a84be3c761f9d48e28fc0e0a",
+      "links": [
+        "http://allrecipes.com/",
+        "http://www.buycostumes.com/",
+        "http://www.zazzle.com/murder+mystery+invitations",
+        "https://www.clickcease.com",
+        "https://www.cookieyes.com/",
+        "https://www.playingwithmurder.com/",
+        "https://www.playingwithmurder.com/10-or-fewer-guests-themes",
+        "https://www.playingwithmurder.com/11-to-29-guests-themes",
+        "https://www.playingwithmurder.com/30-minute-mysteries",
+        "https://www.playingwithmurder.com/30-or-more-guests-themes",
+        "https://www.playingwithmurder.com/adults-themes",
+        "https://www.playingwithmurder.com/ages",
+        "https://www.playingwithmurder.com/all-games",
+        "https://www.playingwithmurder.com/audience",
+        "https://www.playingwithmurder.com/blog",
+        "https://www.playingwithmurder.com/blog/free-murder-mystery-games",
+        "https://www.playingwithmurder.com/blog/host-murder-mystery-party",
+        "https://www.playingwithmurder.com/casino-dead-money-p-792.html",
+        "https://www.playingwithmurder.com/children-themes",
+        "https://www.playingwithmurder.com/christmas-themes",
+        "https://www.playingwithmurder.com/church-themes",
+        "https://www.playingwithmurder.com/clean-themes",
+        "https://www.playingwithmurder.com/commercial-license",
+        "https://www.playingwithmurder.com/commercial-license-single-game.html",
+        "https://www.playingwithmurder.com/contact-us",
+        "https://www.playingwithmurder.com/corporate-themes",
+        "https://www.playingwithmurder.com/don-carrasino-and-the-murdered-mobster-p-780.html",
+        "https://www.playingwithmurder.com/family-and-friends-themes",
+        "https://www.playingwithmurder.com/faq",
+        "https://www.playingwithmurder.com/faq#Q12",
+        "https://www.playingwithmurder.com/fundraiser-themes",
+        "https://www.playingwithmurder.com/great-canine-follicle-debacle-p-784.html",
+        "https://www.playingwithmurder.com/guest-count",
+        "https://www.playingwithmurder.com/halloween-themes",
+        "https://www.playingwithmurder.com/haunted-halloween-heist-p-22.html",
+        "https://www.playingwithmurder.com/holidays-themes",
+        "https://www.playingwithmurder.com/inquisition-of-vampires-p-783.html",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-free-edition.html",
+        "https://www.playingwithmurder.com/jazz-age-jeopardy-p-18.html",
+        "https://www.playingwithmurder.com/last-stop-murder-p-788.html",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html#content",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html#respond",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html#review_form",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html#reviews",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html#tab-characters_tab",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html#tab-reviews",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-free-edition-p-26.html#tab-whats_included_tab",
+        "https://www.playingwithmurder.com/malachai-stouts-family-reunion-p-781.html",
+        "https://www.playingwithmurder.com/mardi-gras-masks-murder-p-23.html",
+        "https://www.playingwithmurder.com/murder-at-the-nir-cantina-p-778.html",
+        "https://www.playingwithmurder.com/murder-in-manhattan-p-790.html",
+        "https://www.playingwithmurder.com/murder-of-the-high-wizard-p-789.html",
+        "https://www.playingwithmurder.com/murder-on-two-wheels-p-785.html",
+        "https://www.playingwithmurder.com/my-account",
+        "https://www.playingwithmurder.com/mystery-party-kits",
+        "https://www.playingwithmurder.com/non-murder-themes",
+        "https://www.playingwithmurder.com/organization-themes",
+        "https://www.playingwithmurder.com/other-resources",
+        "https://www.playingwithmurder.com/partners",
+        "https://www.playingwithmurder.com/press",
+        "https://www.playingwithmurder.com/privacy-policy",
+        "https://www.playingwithmurder.com/pryce-in-blood-p-786.html",
+        "https://www.playingwithmurder.com/school-themes",
+        "https://www.playingwithmurder.com/secret-agent-dead-is-forever-p-35.html",
+        "https://www.playingwithmurder.com/set-sail-for-disaster-p-777.html",
+        "https://www.playingwithmurder.com/sitemap-selection",
+        "https://www.playingwithmurder.com/summer-themes",
+        "https://www.playingwithmurder.com/teens-themes",
+        "https://www.playingwithmurder.com/terrible-castle-of-baron-castaign-p-776.html",
+        "https://www.playingwithmurder.com/the-easter-egg-mystery-hunt.html",
+        "https://www.playingwithmurder.com/themes",
+        "https://www.playingwithmurder.com/there-might-be-no-christmas-p-782.html",
+        "https://www.playingwithmurder.com/thing-in-the-cellar-p-787.html",
+        "https://www.playingwithmurder.com/toy-chest-trauma-p-779.html",
+        "https://www.playingwithmurder.com/user-agreement",
+        "https://www.playingwithmurder.com/virtual-party-kits",
+        "https://www.playingwithmurder.com/wp-content/uploads/2023/06/6336472d812eb5a3348f2365a4d3d8becd852613c44ab-1024x768.jpeg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2023/07/64520c442632dsnout_family_murder.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2024/05/Malachai_Stout_FE_500x_Murder_Mystery-1-1-1-1.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2024/05/Malachai_Stout_FE_500x_Murder_Mystery-1-2-1.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2024/05/malachai_stout_fe_170-1-1.jpg",
+        "https://www.playingwithmurder.com/wp-content/uploads/2024/05/malachai_stout_fe_350-1-1.jpg",
+        "https://www.playingwithmurder.com/zombie-cannibal-asylum-p-791.html",
+        "https://www.stumpsparty.com/search?type=products&q=murder%20mystery%20party*"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "candidates/malachai_free.txt",
+      "textCharacters": 17532,
+      "textSha256": "dd484ee672f35bcf9a3cdded2f8c7ed981e49f99feb2e23a066615cfbdd8676f"
+    },
+    {
+      "id": "sour_grapes_pdf",
+      "url": "https://www.whodunitmysteries.com/SourGrapesofWrath.pdf",
+      "discoveredUrl": "http://www.whodunitmysteries.com/SourGrapesofWrath.pdf",
+      "discoveredFrom": "sour_grapes_html",
+      "file": "sour_grapes/full.pdf",
+      "finalUrl": "https://www.whodunitmysteries.com/SourGrapesofWrath.pdf",
+      "contentType": "application/pdf",
+      "retrievedAt": "2026-11-23T02:27:03.118195+00:00",
+      "bytes": 1137627,
+      "sha256": "2d489b40a40c3f6c8e81f7c0dfdfdcbf655834cfd159108a3721725fc92dbac2",
+      "pageCount": 69,
+      "pages": [
+        {
+          "page": 1,
+          "textFile": "sour_grapes/full/pages/page_0001.txt",
+          "sha256": "7c4ad11f8bddf9dfc1b25c9c2935f9175a43a7e5750cbc98be2c0851750ea2bc",
+          "characters": 2016
+        },
+        {
+          "page": 2,
+          "textFile": "sour_grapes/full/pages/page_0002.txt",
+          "sha256": "5daacefbeba7130d334d3639e995d8d3d49901b611c88ff0adebc6c332e506fc",
+          "characters": 2785
+        },
+        {
+          "page": 3,
+          "textFile": "sour_grapes/full/pages/page_0003.txt",
+          "sha256": "93b5ea40521339457784b1333df485e3715f3ca0da52fc92e6e07d500373d634",
+          "characters": 2525
+        },
+        {
+          "page": 4,
+          "textFile": "sour_grapes/full/pages/page_0004.txt",
+          "sha256": "9724ae926e6640b148127fb40cea437ca76de40f113a982545d7399fdc08b969",
+          "characters": 2589
+        },
+        {
+          "page": 5,
+          "textFile": "sour_grapes/full/pages/page_0005.txt",
+          "sha256": "6733b08d84b9def416b4391581968e3c0a4bcc43053cba8d23d8588dc2a63bd1",
+          "characters": 1928
+        },
+        {
+          "page": 6,
+          "textFile": "sour_grapes/full/pages/page_0006.txt",
+          "sha256": "66c49270f1a09daff4568fd7092084281b1d142423fbe0a8339428143795ed19",
+          "characters": 1736
+        },
+        {
+          "page": 7,
+          "textFile": "sour_grapes/full/pages/page_0007.txt",
+          "sha256": "6dff0c89530c68822441762c9e92cdca61861d9e6a39e33f161e1bf034862341",
+          "characters": 2218
+        },
+        {
+          "page": 8,
+          "textFile": "sour_grapes/full/pages/page_0008.txt",
+          "sha256": "8fede8b0b4d12176a9504889bf63b4ae545c569c247a0b767932f057a39e8d6f",
+          "characters": 530
+        },
+        {
+          "page": 9,
+          "textFile": "sour_grapes/full/pages/page_0009.txt",
+          "sha256": "ad300ef1d3a2012144ecec953f23329617bf1fab7e70f46f7956a8bbd3f30e40",
+          "characters": 242
+        },
+        {
+          "page": 10,
+          "textFile": "sour_grapes/full/pages/page_0010.txt",
+          "sha256": "030ffd79c882ccbdaa2f45937911028e0e9f1f9792140c2c10f8e8c70117828c",
+          "characters": 2363
+        },
+        {
+          "page": 11,
+          "textFile": "sour_grapes/full/pages/page_0011.txt",
+          "sha256": "04e658071deec06594217b57d612b249155519a56113cf758addca4c31749bbf",
+          "characters": 798
+        },
+        {
+          "page": 12,
+          "textFile": "sour_grapes/full/pages/page_0012.txt",
+          "sha256": "9b7f06ee03137a172b9deb3564cba72a1356a104b37c17fc6d4504cd2361b71d",
+          "characters": 188
+        },
+        {
+          "page": 13,
+          "textFile": "sour_grapes/full/pages/page_0013.txt",
+          "sha256": "a35e666bd984755492f8f5b81f998c5f282be6400d44e0548660aac97b88f260",
+          "characters": 1387
+        },
+        {
+          "page": 14,
+          "textFile": "sour_grapes/full/pages/page_0014.txt",
+          "sha256": "017d6a7af22232af0a541da0270445658694d541a88754950c79bd21eb02402f",
+          "characters": 1505
+        },
+        {
+          "page": 15,
+          "textFile": "sour_grapes/full/pages/page_0015.txt",
+          "sha256": "ae99f52f812288503cedd1e3c9f7534317cd39841e86500ea53608afb93df113",
+          "characters": 1054
+        },
+        {
+          "page": 16,
+          "textFile": "sour_grapes/full/pages/page_0016.txt",
+          "sha256": "dfc8fe0fe4f003925c83c93edfddf9eb047bb0d306642f61b0f4e1b7252c7d01",
+          "characters": 747
+        },
+        {
+          "page": 17,
+          "textFile": "sour_grapes/full/pages/page_0017.txt",
+          "sha256": "ed91b6a351bece20f5a0af4e590bafbd0317179dd791e22c31a4b3077338626b",
+          "characters": 392
+        },
+        {
+          "page": 18,
+          "textFile": "sour_grapes/full/pages/page_0018.txt",
+          "sha256": "998b91000a0ba650c541399d52b0d3fa486ec780c4111239e6f89c485609fd44",
+          "characters": 608
+        },
+        {
+          "page": 19,
+          "textFile": "sour_grapes/full/pages/page_0019.txt",
+          "sha256": "6e6b38bfa74efccfbf4fc2a8d84972e2ae7db3586e6a80e38ba2e873b41a8656",
+          "characters": 610
+        },
+        {
+          "page": 20,
+          "textFile": "sour_grapes/full/pages/page_0020.txt",
+          "sha256": "832182833d7d06bd2f9345c1deaca5a395588bfcbfe30226344aab10d818a3c4",
+          "characters": 878
+        },
+        {
+          "page": 21,
+          "textFile": "sour_grapes/full/pages/page_0021.txt",
+          "sha256": "d1741d63cde492e927202984ee9c27a3882d5770e328ee4c6e90177408f9a9be",
+          "characters": 1584
+        },
+        {
+          "page": 22,
+          "textFile": "sour_grapes/full/pages/page_0022.txt",
+          "sha256": "2ceba4dd74e92da0ba39d43047366a5f5a5dfadb310791f17b0f0b20d30e9fdd",
+          "characters": 2458
+        },
+        {
+          "page": 23,
+          "textFile": "sour_grapes/full/pages/page_0023.txt",
+          "sha256": "415f040a4ddd980c3f3f9a77284e0c5ad211deb643ba8f422635b02d168c9843",
+          "characters": 1682
+        },
+        {
+          "page": 24,
+          "textFile": "sour_grapes/full/pages/page_0024.txt",
+          "sha256": "93cabab99d04519680738c1f2c5dfd71fbf84645e3d9b9bee6567d4aa4cd4b88",
+          "characters": 2277
+        },
+        {
+          "page": 25,
+          "textFile": "sour_grapes/full/pages/page_0025.txt",
+          "sha256": "a3de230424110ea52dfe9b9ce87f8181292ec89b7cba6f0149949ead6b27ca93",
+          "characters": 1674
+        },
+        {
+          "page": 26,
+          "textFile": "sour_grapes/full/pages/page_0026.txt",
+          "sha256": "c8daec0ce22245c35e9133aa197689790d1e88e9efdd1bcde1dca0dce9203d9d",
+          "characters": 2554
+        },
+        {
+          "page": 27,
+          "textFile": "sour_grapes/full/pages/page_0027.txt",
+          "sha256": "a09039b31b24fa6ff72c9e8fbaf976bdb25434366e259f90177ad49270fa0d48",
+          "characters": 1024
+        },
+        {
+          "page": 28,
+          "textFile": "sour_grapes/full/pages/page_0028.txt",
+          "sha256": "81e0eed7bcaeb13daf599de0c6627a53bacef92d5b53e5ac068ff0e3919b09f6",
+          "characters": 210
+        },
+        {
+          "page": 29,
+          "textFile": "sour_grapes/full/pages/page_0029.txt",
+          "sha256": "cf4aba1142e478464ea64d7f86703e1e60cf1063a5d04d47b509ad8a07462721",
+          "characters": 2858
+        },
+        {
+          "page": 30,
+          "textFile": "sour_grapes/full/pages/page_0030.txt",
+          "sha256": "f98504bea15d5eea2286c8dcc75acce0dd95e4539bf7219f293438b3a502e716",
+          "characters": 2958
+        },
+        {
+          "page": 31,
+          "textFile": "sour_grapes/full/pages/page_0031.txt",
+          "sha256": "b7684797e4ab2be26bcaa86c68e0df102c43a0b58284345a5223063ecbc5e098",
+          "characters": 2116
+        },
+        {
+          "page": 32,
+          "textFile": "sour_grapes/full/pages/page_0032.txt",
+          "sha256": "bbce9a848a516406da6fcd251a74c375d139b9a390337a97cbd2acdb614d31a0",
+          "characters": 2276
+        },
+        {
+          "page": 33,
+          "textFile": "sour_grapes/full/pages/page_0033.txt",
+          "sha256": "f9563815cbc40ccfe12ac7fb258bf5318deb35d638039041eb2197855443fe0e",
+          "characters": 1024
+        },
+        {
+          "page": 34,
+          "textFile": "sour_grapes/full/pages/page_0034.txt",
+          "sha256": "02672f0cedf850d8e56c62a5fe4b8415ec22135d0fa179568f1e6783ca396ebc",
+          "characters": 606
+        },
+        {
+          "page": 35,
+          "textFile": "sour_grapes/full/pages/page_0035.txt",
+          "sha256": "a4cfe564f3b400d9765dad377b9c86bd38ac7e8b99358aed33a75862bacb7ed5",
+          "characters": 204
+        },
+        {
+          "page": 36,
+          "textFile": "sour_grapes/full/pages/page_0036.txt",
+          "sha256": "7c2599b365963ba6a9ef78347bc766bbae81b23babbdad9f5e18abc8d10f2ee5",
+          "characters": 2969
+        },
+        {
+          "page": 37,
+          "textFile": "sour_grapes/full/pages/page_0037.txt",
+          "sha256": "c9fe1a62f2fb887bbd95c7b6e693967ba331febe82fef5e580e9e6c68843ccfe",
+          "characters": 2600
+        },
+        {
+          "page": 38,
+          "textFile": "sour_grapes/full/pages/page_0038.txt",
+          "sha256": "97bb4ef0205b400db84b5e78f82732b7921c1f334a3ba8a83102221c51888563",
+          "characters": 2050
+        },
+        {
+          "page": 39,
+          "textFile": "sour_grapes/full/pages/page_0039.txt",
+          "sha256": "c1f7a1fa5fc1a651c9b65a5602eada9639a39c94d46ca8152b561a034b00273a",
+          "characters": 1896
+        },
+        {
+          "page": 40,
+          "textFile": "sour_grapes/full/pages/page_0040.txt",
+          "sha256": "ab56a9e6bbb00f3e97e4cc6fbd665c14919c9f50349360588bc6f61dd6613149",
+          "characters": 1159
+        },
+        {
+          "page": 41,
+          "textFile": "sour_grapes/full/pages/page_0041.txt",
+          "sha256": "6dd4a2059d74119853a1182f317a62d750d4ca57ea664a053023ef407344cd04",
+          "characters": 603
+        },
+        {
+          "page": 42,
+          "textFile": "sour_grapes/full/pages/page_0042.txt",
+          "sha256": "a51b34f7116f315bf98c4787a121c422517d21c3199d8ec4e021f44dc983acce",
+          "characters": 205
+        },
+        {
+          "page": 43,
+          "textFile": "sour_grapes/full/pages/page_0043.txt",
+          "sha256": "c7cd561696946a790a234448fb462208d8a76e5390540becbe9957675717fbef",
+          "characters": 2739
+        },
+        {
+          "page": 44,
+          "textFile": "sour_grapes/full/pages/page_0044.txt",
+          "sha256": "a8960e40fa2930db2553e0a574292450d4a4979499294b7eefb16238eaf63448",
+          "characters": 2795
+        },
+        {
+          "page": 45,
+          "textFile": "sour_grapes/full/pages/page_0045.txt",
+          "sha256": "07b33cd4c1060b5facf6a1cf11a7f836867a6bcb859508bccfcac1784de2084e",
+          "characters": 2652
+        },
+        {
+          "page": 46,
+          "textFile": "sour_grapes/full/pages/page_0046.txt",
+          "sha256": "516f5924da9356c69417cc2bc64eadf1884eee6228033f3b5d601ecf50575b1f",
+          "characters": 1783
+        },
+        {
+          "page": 47,
+          "textFile": "sour_grapes/full/pages/page_0047.txt",
+          "sha256": "36cd88811b7a3df4e506fb3c76ac23ea33925ffa93b5b20045f31fed7a62edf3",
+          "characters": 953
+        },
+        {
+          "page": 48,
+          "textFile": "sour_grapes/full/pages/page_0048.txt",
+          "sha256": "0c5510a6a257ece390941b1b2a422992b1a880c1a230934018743380318977c8",
+          "characters": 606
+        },
+        {
+          "page": 49,
+          "textFile": "sour_grapes/full/pages/page_0049.txt",
+          "sha256": "50e946525e0b13751cbc970ab0fb9b17860450cdf4a2a7ed6fa7b3e4df84714a",
+          "characters": 208
+        },
+        {
+          "page": 50,
+          "textFile": "sour_grapes/full/pages/page_0050.txt",
+          "sha256": "381e717e888a1caded942353ee2e9b04bfa823c52b2aed476865478665176f43",
+          "characters": 2904
+        },
+        {
+          "page": 51,
+          "textFile": "sour_grapes/full/pages/page_0051.txt",
+          "sha256": "d2b28b3d83710aeeeb9dd6245423a0ff308a0a9825645c016b2de2fbfeee2ad8",
+          "characters": 2793
+        },
+        {
+          "page": 52,
+          "textFile": "sour_grapes/full/pages/page_0052.txt",
+          "sha256": "f6943c000cc30966cb6f14085c7a5b4c16f2112f07c4a57d82ac9c116d484a0b",
+          "characters": 2436
+        },
+        {
+          "page": 53,
+          "textFile": "sour_grapes/full/pages/page_0053.txt",
+          "sha256": "93700396d7f3e3cd3f50dad3d0c88490b0848e543d091cee42e1e67b51a436dc",
+          "characters": 2282
+        },
+        {
+          "page": 54,
+          "textFile": "sour_grapes/full/pages/page_0054.txt",
+          "sha256": "818854d23c3a056f70125a58c24ef14c7e16a4d23216e6ba094f67a43e9dd093",
+          "characters": 1186
+        },
+        {
+          "page": 55,
+          "textFile": "sour_grapes/full/pages/page_0055.txt",
+          "sha256": "48bece0030d510e54ca6324071a98e6746e0ef40159b0ee6085c51fc91b9e34b",
+          "characters": 607
+        },
+        {
+          "page": 56,
+          "textFile": "sour_grapes/full/pages/page_0056.txt",
+          "sha256": "dac4c79c605c3859d046662b1d22e5ad087d51f6cc9af9e28cacae2130418c06",
+          "characters": 203
+        },
+        {
+          "page": 57,
+          "textFile": "sour_grapes/full/pages/page_0057.txt",
+          "sha256": "af9d380828191261780ce5e084fe7b5d0e3a5f87c95a3e822edb116033eddd9c",
+          "characters": 3226
+        },
+        {
+          "page": 58,
+          "textFile": "sour_grapes/full/pages/page_0058.txt",
+          "sha256": "840173a13b40b89401be06ae89572285dc1a6d2c7bd00732d5390a6b348bf652",
+          "characters": 2461
+        },
+        {
+          "page": 59,
+          "textFile": "sour_grapes/full/pages/page_0059.txt",
+          "sha256": "314202f058741e1d3e3255c68ab9c9cb544bb24ae5216f4a35376f95e2660146",
+          "characters": 2255
+        },
+        {
+          "page": 60,
+          "textFile": "sour_grapes/full/pages/page_0060.txt",
+          "sha256": "a2ab7b2147b24c7649e8b8a35a6e8dfe73a24f66da859bda18ad1e81ecef34e1",
+          "characters": 2243
+        },
+        {
+          "page": 61,
+          "textFile": "sour_grapes/full/pages/page_0061.txt",
+          "sha256": "6fb7e6f44a4eb82b9254ee5734efcbce86c27cc672c12519f6d18da7f25cb800",
+          "characters": 966
+        },
+        {
+          "page": 62,
+          "textFile": "sour_grapes/full/pages/page_0062.txt",
+          "sha256": "6cb0a99ebdd57d7caeb2b66a34547ba4567d751f79e4467bd26a07e0abf77bda",
+          "characters": 604
+        },
+        {
+          "page": 63,
+          "textFile": "sour_grapes/full/pages/page_0063.txt",
+          "sha256": "b4eca124553defb5ce53fc9d364f632b4d31421a800a01f36454988672d04e16",
+          "characters": 202
+        },
+        {
+          "page": 64,
+          "textFile": "sour_grapes/full/pages/page_0064.txt",
+          "sha256": "5291d8029fa533e4f767f526a9cdd87186df1030dd4a27690de66c4349900c47",
+          "characters": 2801
+        },
+        {
+          "page": 65,
+          "textFile": "sour_grapes/full/pages/page_0065.txt",
+          "sha256": "d6e63d33b31bac118673c9382e8cce719c72be488389bf93be6c6a215ba95385",
+          "characters": 2326
+        },
+        {
+          "page": 66,
+          "textFile": "sour_grapes/full/pages/page_0066.txt",
+          "sha256": "715c71702a81d3d8596bf2100191c7bed8f330002937ab1cf0d9422102614b78",
+          "characters": 2623
+        },
+        {
+          "page": 67,
+          "textFile": "sour_grapes/full/pages/page_0067.txt",
+          "sha256": "d43891892acb43bf028377b843b8fc63eef4648f2dc73e27e4cd6c25c0a5b930",
+          "characters": 2501
+        },
+        {
+          "page": 68,
+          "textFile": "sour_grapes/full/pages/page_0068.txt",
+          "sha256": "b6f1c3d5ebe9a964628a018e7481cf3bd9352e650e5750c7e6415b35d50714a1",
+          "characters": 1089
+        },
+        {
+          "page": 69,
+          "textFile": "sour_grapes/full/pages/page_0069.txt",
+          "sha256": "6512434caafd015f4d837e44131244c9395e26eeeec2d24883eed69bd7a03f6a",
+          "characters": 610
+        }
+      ],
+      "extraction": "pypdf.page.extract_text; all pages",
+      "textFile": "sour_grapes/full.pdf.txt",
+      "textCharacters": 113649,
+      "textSha256": "150af6df0248e5e3939039c76838e4f2e9b2b94dd58daa7e33b698519ac800e4"
+    },
+    {
+      "id": "ruth_ware_html",
+      "url": "https://ruthware.com/murdermysterypartygame/",
+      "file": "detective_club/official.html",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:07.070452+00:00"
+    },
+    {
+      "id": "ruth_host_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware_Murder-Mystery-Pack_v2.pdf",
+      "file": "detective_club/host.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:07.651202+00:00"
+    },
+    {
+      "id": "ruth_valerie_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Valerie-Chime-Character-Booklet_v1.pdf",
+      "file": "detective_club/valerie.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:08.390534+00:00"
+    },
+    {
+      "id": "ruth_alex_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Alex-Masters-Character-Booklet_v1.pdf",
+      "file": "detective_club/alex.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:09.071786+00:00"
+    },
+    {
+      "id": "ruth_dolores_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Dolores-de-lAmour-Character-Booklet_v1.pdf",
+      "file": "detective_club/dolores.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:09.848639+00:00"
+    },
+    {
+      "id": "ruth_andrews_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_A.-N.-Andrews-Character-Booklet_v1.pdf",
+      "file": "detective_club/andrews.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:10.486670+00:00"
+    },
+    {
+      "id": "ruth_kick_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Kick-Carmichael-Character-Booklet_v1.pdf",
+      "file": "detective_club/kick.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:11.069548+00:00"
+    },
+    {
+      "id": "ruth_clive_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_Clive-Barking-Character-Booklet_v1.pdf",
+      "file": "detective_club/clive.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:11.744863+00:00"
+    },
+    {
+      "id": "ruth_rowan_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_Dr-Rowan-McTaggart-Character-Booklet_v1.pdf",
+      "file": "detective_club/rowan.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:12.464358+00:00"
+    },
+    {
+      "id": "ruth_tuffy_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware-Murder-Mystery_-Tuffy-Farqueson-Character-Booklet_v1.pdf",
+      "file": "detective_club/tuffy.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:13.047593+00:00"
+    },
+    {
+      "id": "ruth_badges_pdf",
+      "url": "https://ruthware.com/wp-content/uploads/2020/11/Ruth-Ware_Murder-Mystery_Badges_v1.pdf",
+      "file": "detective_club/badges.pdf",
+      "error": "HTTP Error 404: Not Found",
+      "attemptedAt": "2026-11-23T02:27:13.627653+00:00"
+    },
+    {
+      "id": "moonshine_html",
+      "url": "https://www.murder-party.org/meurtre-au-moonshine/",
+      "file": "moonshine/official.html",
+      "finalUrl": "https://www.murder-party.org/meurtre-au-moonshine/",
+      "contentType": "text/html; charset=UTF-8",
+      "retrievedAt": "2026-11-23T02:27:17.282069+00:00",
+      "bytes": 78790,
+      "sha256": "aea83443e62b85e1c3753b4fb6efcf82660c98b388fdca5a60728603bf4dc735",
+      "links": [
+        "http://www.lesescrimousses.fr/",
+        "https://cookiedatabase.org/tcf/purposes/",
+        "https://wordpress.org/",
+        "https://www.murder-party.org/",
+        "https://www.murder-party.org/articles-critiques/",
+        "https://www.murder-party.org/bloody-christmas-gn/#comment-69100",
+        "https://www.murder-party.org/contact/",
+        "https://www.murder-party.org/decouverte/",
+        "https://www.murder-party.org/decouverte/decouverte-joueur/",
+        "https://www.murder-party.org/decouverte/decouverte-orga/",
+        "https://www.murder-party.org/disco-murder/#comment-69072",
+        "https://www.murder-party.org/enfer-et-contre-tous-le-retour-du-male/",
+        "https://www.murder-party.org/forum/",
+        "https://www.murder-party.org/homere-ma-tuer/#comment-69259",
+        "https://www.murder-party.org/le-cercle-dinfluence-de-don/",
+        "https://www.murder-party.org/le-monstre-du-la-de-la-louviere/",
+        "https://www.murder-party.org/les-veilleurs-de-lombre/#comment-69233",
+        "https://www.murder-party.org/liens/",
+        "https://www.murder-party.org/meurtre-a-manchester/",
+        "https://www.murder-party.org/meurtre-au-cartel/",
+        "https://www.murder-party.org/meurtre-au-cartel/#more-28603",
+        "https://www.murder-party.org/meurtre-au-moonshine/",
+        "https://www.murder-party.org/meurtre-au-moonshine/#content",
+        "https://www.murder-party.org/negociations/",
+        "https://www.murder-party.org/phpBB3/viewtopic.php?f=5&t=8092",
+        "https://www.murder-party.org/politique-de-cookies-ue/",
+        "https://www.murder-party.org/professionnels/",
+        "https://www.murder-party.org/qui-sommes-nous/",
+        "https://www.murder-party.org/scenariotheque/",
+        "https://www.murder-party.org/shadow-island/#comment-68874",
+        "https://www.murder-party.org/storage/Meurtre-au-MoonShine.docx",
+        "https://www.murder-party.org/tag/2e-guerre-mondiale/",
+        "https://www.murder-party.org/tag/annees-20-30/",
+        "https://www.murder-party.org/tag/annees-20/",
+        "https://www.murder-party.org/tag/annees-50-60/",
+        "https://www.murder-party.org/tag/annees-70-80/",
+        "https://www.murder-party.org/tag/anticipation/",
+        "https://www.murder-party.org/tag/antiquite/",
+        "https://www.murder-party.org/tag/aristocratie/",
+        "https://www.murder-party.org/tag/contemporain/",
+        "https://www.murder-party.org/tag/corporate/",
+        "https://www.murder-party.org/tag/diplomatie/",
+        "https://www.murder-party.org/tag/drame/",
+        "https://www.murder-party.org/tag/ecole/",
+        "https://www.murder-party.org/tag/enquete/",
+        "https://www.murder-party.org/tag/espionnage/",
+        "https://www.murder-party.org/tag/fantastique/",
+        "https://www.murder-party.org/tag/fantasy/",
+        "https://www.murder-party.org/tag/humour/",
+        "https://www.murder-party.org/tag/intimiste/",
+        "https://www.murder-party.org/tag/japon/",
+        "https://www.murder-party.org/tag/mafia/",
+        "https://www.murder-party.org/tag/magie/",
+        "https://www.murder-party.org/tag/medical/",
+        "https://www.murder-party.org/tag/medieval/",
+        "https://www.murder-party.org/tag/musique/",
+        "https://www.murder-party.org/tag/mysterieux/",
+        "https://www.murder-party.org/tag/pegre/",
+        "https://www.murder-party.org/tag/pirate/",
+        "https://www.murder-party.org/tag/policier/",
+        "https://www.murder-party.org/tag/politique/",
+        "https://www.murder-party.org/tag/post-apo/",
+        "https://www.murder-party.org/tag/pour-enfants/",
+        "https://www.murder-party.org/tag/prohibition/",
+        "https://www.murder-party.org/tag/psychologique/",
+        "https://www.murder-party.org/tag/queer/",
+        "https://www.murder-party.org/tag/religion/",
+        "https://www.murder-party.org/tag/rome/",
+        "https://www.murder-party.org/tag/sans-orga/",
+        "https://www.murder-party.org/tag/sentiments/",
+        "https://www.murder-party.org/tag/societal/",
+        "https://www.murder-party.org/tag/space-opera/",
+        "https://www.murder-party.org/tag/stress/",
+        "https://www.murder-party.org/tag/tranche-de-vie/",
+        "https://www.murder-party.org/tag/victorien/",
+        "https://www.murder-party.org/tag/vie-de-couple/"
+      ],
+      "extraction": "HTMLParser visible text; scripts/styles/noscript excluded",
+      "textFile": "moonshine/official.txt",
+      "textCharacters": 4716,
+      "textSha256": "66602cf318fced00bf0f7ca2e635c9f8d811cab37902abe3cfaa33817198767b"
+    },
+    {
+      "id": "moonshine_docx",
+      "url": "https://www.murder-party.org/storage/Meurtre-au-MoonShine.docx",
+      "file": "moonshine/full.docx",
+      "finalUrl": "https://www.murder-party.org/storage/Meurtre-au-MoonShine.docx",
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "retrievedAt": "2026-11-23T02:27:19.254416+00:00",
+      "bytes": 1000548,
+      "sha256": "2f08f7b564bbc76c5a208fdbd9b1825d083c296aec7f616098c1486062d5cc96",
+      "members": [
+        {
+          "archiveMember": "[Content_Types].xml",
+          "file": "moonshine/full/members/[Content_Types].xml",
+          "bytes": 1547,
+          "sha256": "10701cc0b1748d286224af5f75e9f97d369a9307695314ba0a69b5d67868ac33",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "_rels/.rels",
+          "file": "moonshine/full/members/_rels/.rels",
+          "bytes": 734,
+          "sha256": "0fd3d935399dc6c4f2b1bfaf1bb6662bf42a7c54efee9a19da73644a7998d505",
+          "contentType": "application/octet-stream"
+        },
+        {
+          "archiveMember": "word/document.xml",
+          "file": "moonshine/full/members/word/document.xml",
+          "bytes": 104598,
+          "sha256": "fe9c97f66f893f3f23e52c3e6679971d478a083d079ae3cde12aa03c06c32fa0",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "word/_rels/document.xml.rels",
+          "file": "moonshine/full/members/word/_rels/document.xml.rels",
+          "bytes": 1082,
+          "sha256": "befa8ff09261b50018432b44c50cc5689d27b6d9cc3edfdad836304f23ac69f0",
+          "contentType": "application/octet-stream"
+        },
+        {
+          "archiveMember": "word/media/image1.png",
+          "file": "moonshine/full/members/word/media/image1.png",
+          "bytes": 948849,
+          "sha256": "5fb2416f557c5849781c3035a3f2f8a93556ef67626e1e1fe37bc57e76ee42af",
+          "contentType": "image/png"
+        },
+        {
+          "archiveMember": "word/theme/theme1.xml",
+          "file": "moonshine/full/members/word/theme/theme1.xml",
+          "bytes": 8394,
+          "sha256": "1b6a2c1d4d0c4b153096c30de17022de273656501d6d3cca91970f632e7f6623",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "docProps/thumbnail.emf",
+          "file": "moonshine/full/members/docProps/thumbnail.emf",
+          "bytes": 61472,
+          "sha256": "fd7ae8f56093733682dc9d64d6dbb0c2d412f311450a271a3cb9bf18d7288274",
+          "contentType": "application/x-msmetafile"
+        },
+        {
+          "archiveMember": "word/settings.xml",
+          "file": "moonshine/full/members/word/settings.xml",
+          "bytes": 25739,
+          "sha256": "5bbe8bd147092ab81c24de8c64c2ccaf57d556b0536035ac4ec2a2f5c12d1b7e",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "word/numbering.xml",
+          "file": "moonshine/full/members/word/numbering.xml",
+          "bytes": 9827,
+          "sha256": "67d6d0a85dfa563b77e6bc3516e5c964edb2ed344a9ed2871f296bab3c8f4fc7",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "word/styles.xml",
+          "file": "moonshine/full/members/word/styles.xml",
+          "bytes": 33280,
+          "sha256": "08702e36b13fc0f9e2a609525e16f9faac56f481a2218504858ef8a72b41ba3b",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "word/webSettings.xml",
+          "file": "moonshine/full/members/word/webSettings.xml",
+          "bytes": 1793,
+          "sha256": "6bbf7f7ee261d55d536fd3beb431a4301b86a76aecea20b55ef86ab275471e80",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "word/fontTable.xml",
+          "file": "moonshine/full/members/word/fontTable.xml",
+          "bytes": 4191,
+          "sha256": "25057ecbdca62b63faf9150856ac6018c7f86b43067b8173cd3d982ea313259c",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "docProps/core.xml",
+          "file": "moonshine/full/members/docProps/core.xml",
+          "bytes": 805,
+          "sha256": "19a5f97df4019b4bd4dc322fadd08c672c4b092ebe04c6c272948b7bc640af81",
+          "contentType": "application/xml"
+        },
+        {
+          "archiveMember": "docProps/app.xml",
+          "file": "moonshine/full/members/docProps/app.xml",
+          "bytes": 2150,
+          "sha256": "77f96aae07dfb9ad258deae336f73cb81eff90e62e742c167b14ba637d6c2ca9",
+          "contentType": "application/xml"
+        }
+      ],
+      "extraction": "OOXML ElementTree; all body/table/textbox paragraphs and support parts",
+      "paragraphs": [
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 1,
+          "text": "Meurtre au MoonShine"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 2,
+          "text": "Contexte à lire aux participants :"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 3,
+          "text": "\"Bienvenue pour cette soirée de nouvel an 1925, dans le meilleur bar de New-York, le MoonShine. Le seul et unique de la famille Johnson. Vous y trouverez les plus fins Whisky, Vodka, Tequila, Vermouth & Rhum ! Le maitre des lieux Maitre James Johnson vous présente ses excuses, il a dû s'absenter à son bureau, pour résoudre des affaires urgentes.\""
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 5,
+          "text": "Puis présentez les différents participants/suspects : "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 6,
+          "text": "Elizabeth Williams : la future mariée de Maitre James, qui gère d'une main de fer dans un gant de velours, le plus grand cabaret de New-York, le Roses'Queen."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 7,
+          "text": "Charles Johnson : le père, qui a pris sa retraite des affaires"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 8,
+          "text": "Anthony Johnson : le frère cadet et bras droit de James"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 9,
+          "text": "Alex Johnson : le benjamin revenant tout juste de France"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 10,
+          "text": "Cécile Roy : la conseillère de la famille, qui l'aide à se fournir avec les alcools les plus fins."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 11,
+          "text": "Sherryl Davis : la journaliste du New-York Times qui a toujours été proche de la famille, grâce à elle, la famille a su garder une belle notoriété au près du public."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 12,
+          "text": "Ashley Fairchild : l'inspectrice du NYPD qui a toujours su apporter son soutien à la famille, lors de moments délicats dirons-nous."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 13,
+          "text": "Alfred Smith : moi-même le majordome de la famille et votre obligé ce soir. Je suis à votre entière disposition pour rendre cette soirée, la plus agréable possible."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 15,
+          "text": "Après avoir distribué les rôles, sortez de la pièce en prétextant retourner voir James. Laissez les participants lire leurs rôles."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 16,
+          "text": "Lorsque vous revenez, vous êtes en état de choc. Vous annoncez à tous que vous venez de retrouver James assassiné dans son bureau."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 17,
+          "text": "Vous conviez l'inspectrice à vous suivre."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 18,
+          "text": "Vous lui expliquez qu'un couteau de cuisine est planté dans le cœur de James. Aucun autre indice dans la pièce, excepté une lettre en boule dans sa main. Remettez à l'inspectrice la lettre. "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 22,
+          "text": "Non mais sérieusement James ? Je n’arrive pas à croire que tu n’écoutes pas ta famille. C’est insensé !  Le risque n’en vaut pas la chandelle."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 23,
+          "text": "Je te préviens ! Ne viens pas pleurer vers moi, quand tout s’écroulera. Si tu persistes, je prendrais les choses en main que tu sois d’accord ou non. Tiens-toi prêt !"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 24,
+          "text": "Alfred Smith, le majordome (Maître du Jeu)"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 26,
+          "text": "Vous n’êtes pas le meurtrier étant donné que vous êtes celui qui va guider les autres suspects. Votre rôle est plutôt en retrait par rapport aux autres afin de faciliter la fluidité du jeu. Afin d’assurer votre innocence, le majordome était parti à ce moment-là acheter des cigares. Tous les suspects peuvent témoigner de son alibi."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 28,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 29,
+          "text": "Introduire au mieux toutes les personnes présentes à la murder party"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 30,
+          "text": "Fidèle à votre maître, vous donnerez toujours des indices pour aider à trouver qui est le coupable de ce meurtre."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 31,
+          "text": "Partager des éléments sur les participants pour aider à découvrir le meurtrier."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 33,
+          "text": "Dans l’ensemble, le majordome reste tout de même un rôle mais il sera davantage un « support ». Votre personnage connaît la quasi-totalité des invités donc il est normal d’avoir des informations sur tout le monde."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 35,
+          "text": "Timeline des évènements spéciaux"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 36,
+          "text": "0h00 : Début de la partie, donnez la lettre de menace à l'inspectrice."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 37,
+          "text": "0h30 : Donnez la photo à la journaliste."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 38,
+          "text": "1h00 : Le père du marié convoque ces 2 enfants pour décider de l'avenir du cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 40,
+          "text": "La fin de la murder :"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 41,
+          "text": "Après 1h30 de jeu, rassemblez les participants. Demandez à l’inspectrice de prendre une décision. Elle devra déclarer :"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 42,
+          "text": "Qui est l’auteur des faits (Le frère cadet)"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 43,
+          "text": "Quel est son motif (évincer son frère trop borné)"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 44,
+          "text": "Quelles sont les preuves qui l’accablent"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 45,
+          "text": "Vous pouvez proposer aux autres participants de voter en pointant du doigt le tueur."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 46,
+          "text": "Vous pouvez aussi conclure en demandant au père ce qu'ils comptent faire du cartel. Ce qui permettra de faire un épilogue à l'histoire."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 48,
+          "text": "Qui était James ?"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 50,
+          "text": "Il a toujours été un enfant-roi. Dès son plus jeune âge, le pouvoir qu'il avait en tant qu'ainé, le rendait hautin et égoïste. Même si son père et son frère lui rappelaient toujours qu'il était trop imprudent en affaire. "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 52,
+          "text": "Il vous avait demandé de garder secret : "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 53,
+          "text": "Son histoire d'amour avec l'inspectrice. L'arrangement de ce mariage : la création d'un bar au Roses'Queen. La rente qu'il envoyait à sa sœur en France. Vous pouvez partager ces éléments pour aider les participants à découvrir qui est le meurtrier de maitre James."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 58,
+          "text": "Anthony Johnson, le frère cadet"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 60,
+          "text": "Dès son plus jeune âge, le pouvoir qu'il a eu en tant qu'ainé, l'a rendu hautin et égoïste. Votre père lui rappelle toujours qu'il est trop imprudent. Vous œuvrez dans l'ombre pour garder la famille à l'abri des problèmes. Il s'est entouré d'une nouvelle famille peu recommandable, qui l'aide dans son ascension. "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 61,
+          "text": "Depuis qu'il a rencontré Elizabeth, il ne vous écoute plus vraiment."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 63,
+          "text": "Lorsqu'il vous a annoncé son futur mariage avec elle, il vous a expliqué vouloir créer un bar clandestin au sein du Roses'Queen."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 64,
+          "text": "Vous lui avez envoyé une lettre lui demandant des explications."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 65,
+          "text": "« Non mais sérieusement James ? Je n’arrive pas à croire que tu n’écoutes pas ta famille. C’est insensé !  Le risque n’en vaut pas la chandelle."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 66,
+          "text": "Je te préviens ! Ne viens pas pleurer vers moi, quand tout s'écroulera. Si tu persistes, je prendrais les choses en main que tu sois d’accord ou non. Tiens-toi prêt ! »"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 67,
+          "text": "Vous saviez que votre père était lui aussi contre ce mariage."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 69,
+          "text": "Cette nuit, la tension entre vous deux a atteint un point de non-retour, lorsque vous avez compris qu'il allait créer un nouveau bar clandestin au Roses'Queen. Cela allait mettre votre famille sous les projecteurs et vous attirez les foudres d'autres cartels. Vous avez voulu raisonner votre frère. Votre peur de perdre votre famille s'est transformée en haine envers James. Vous avez profité qu'il soit seul dans le bureau, pour prendre un couteau de cuisine et le tuer."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 71,
+          "text": "Ce fratricide vous permettra de devenir le nouveau chef du cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 73,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 74,
+          "text": "Ne pas vous faire prendre en tant que meurtrier"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 75,
+          "text": "Convaincre votre père et votre benjamin de vous choisir comme chef du cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 76,
+          "text": "Brouiller les pistes et faire accuser les autres. Écouter les conversations des autres pourrait se révéler utile et donner les informations à l’inspectrice afin de l’éloigner de vous."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 82,
+          "text": "J’ai peur que ce mariage, conduise à un tournant sans retour du cartel. Je pense qu’il est préférable de tout arrêter. J’essayerai de parler à James, mais il risque de m’ignorer."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 83,
+          "text": "C’est pourquoi je compte sur toi. Nous devons tous en parler de vive voix. "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 84,
+          "text": "Cette mascarade a trop duré…  Alex"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 86,
+          "text": "Ashley Fairchild, l’inspectrice"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 88,
+          "text": "Lorsque James a pris les rênes du cartel, il s'est montré agressif dans les affaires, pour gagner toujours plus d'influence dans le milieu."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 89,
+          "text": "En tant que femme, il est compliqué d'évoluer dans la police. Il vous a proposé il y a plusieurs années, de vous aider à gravir les échelons en échange de votre aide pour classer sans suite certains délits de son cartel. Mais ce meurtre apporterait trop de lumière sur la famille Johnson, vous devez résoudre cette enquête avant d'impliquer le commissariat."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 91,
+          "text": "Vous savez que le mariage avec Elizabeth est arrangé, car vous êtes l'amante de James depuis de nombreuses années. Cet amour caché, qui vous fait vivre tous les deux dangereusement est le ciment de votre relation."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 93,
+          "text": "Lorsque vous apprenez sa mort, vous êtes chamboulée."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 94,
+          "text": "Seul vous avez accès au bureau, où se trouve son corps et l'arme du crime."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 96,
+          "text": "Vous découvrez une note dans le veston de James."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 98,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 99,
+          "text": "Élucider le mystère derrière le meurtre"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 102,
+          "text": "Alex Johnson, le benjamin"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 104,
+          "text": "Votre frère aîné a toujours été une figure dominante, voir écrasante de votre enfance. Vous le respectiez pour son sens des affaires, mais n’appréciez pas ses actions à la tête du cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 105,
+          "text": "Même si vous avez toujours été le préféré de votre père, vous vous êtes écartés de l'affaire familiale. James vous a proposé une rente très généreuse pour vivre en France, loin du cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 107,
+          "text": "Avec l'annonce du mariage de James, vous sentez que quelque chose se trame dans l'ombre."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 109,
+          "text": "Vous vous dîtes que cette histoire de cartel dure depuis bien trop longtemps. Votre famille risque d'éclater. Quelques semaines avant Noël vous décidez d’en parler à Cécile, la conseillère de James, via une lettre :"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 110,
+          "text": "\"J’ai peur que ce mariage, conduise à un tournant sans retour du cartel. Je pense qu’il est préférable de tout arrêter. J’essayerai de parler à James, mais il risque de m’ignorer. "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 111,
+          "text": "C’est pourquoi je compte sur toi. Nous devons tous en parler de vive voix. "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 112,
+          "text": "Cette mascarade a trop duré…\""
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 114,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 115,
+          "text": "Découvrir qui a tué votre frère ainé."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 116,
+          "text": "Eventuellement récupérer le pouvoir sur le cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 118,
+          "text": "James pour vous c’est…"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 120,
+          "text": "Eleonore Williams, la mariée"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 122,
+          "text": "Vous gérez le plus grand cabaret de New-York, où viennent les plus fortunées et les plus influentes personnalités de la Pomme."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 123,
+          "text": "Vous avez connu James lors d'une soirée de gala donné dans votre cabaret le Roses'Queen. Vous avez été intrigué par cet homme qui semblait flambé énormément d'argent. Au début, vous avez vu en lui un pigeon à plumer, mais il vous a partagé ses rêves de grandeur et comment vous pourriez vivre en tant que Roi et Reine d'un Royaume. Le mariage a été pour vous, le moyen d'officialiser votre pouvoir sur le cartel et pour lui d'utiliser votre cabaret, comme nouveau bar clandestin et ainsi se rapprocher des puissants de New-York."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 125,
+          "text": "Votre instinct féminin, vous a permis de voir que Cécile, la conseillère de la famille, en pinçait pour Anthony le frère cadet. "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 126,
+          "text": "Charles, le père de James ne voyait pas d'un bon œil votre future mariage."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 128,
+          "text": "Cette nuit, vous avez remarqué une tension palpable dans l'air entre Anthony et James."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 130,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 131,
+          "text": "Participer activement à l'enquête pour résoudre le mystère du meurtre."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 133,
+          "text": "Cécile Roy, la conseillère"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 135,
+          "text": "Vous avez grandi au Canada, dans une famille de distilleur. Vous avez vu dans l'annonce de la Prohibition, une opportunité de faire fortune aux Etats-Unis. La famille Johnson vous a choisi comme intermédiaire pour se fournir en alcool de qualité."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 136,
+          "text": "Vous n'êtes pas au courant de tous ce qui passe dans le cartel. Vous savez qu'il y a des risques à travailleur pour James Johnson. Malgré cela, vous avez toujours été loyal envers la famille."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 137,
+          "text": "Cela est lié à Anthony, le frère cadet, pour qui vous avez des sentiments. Peut-être que cette soirée, serait l'occasion de vous rapprocher et voir si cela est réciproque."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 139,
+          "text": "Pour vous, le mariage n'est pas anodin, car James vous a annoncé vouloir toujours plus d'alcool. Il veut donner un nouveau tournant au cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 140,
+          "text": "Vous savez qu’il y a des grosses tensions dans la fratrie. James était plus enclin à prendre des risques que le reste de la famille. Ce qui a conduit Alex a se retiré complètement du cartel en partant en France."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 141,
+          "text": "Après l'annonce du mariage, il vous envoie une lettre, et espère vous en parler de vive voix lors du Nouvel An."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 143,
+          "text": "Une chose que vous avez remarqué est qu'Anthony avait l’air particulièrement agité ce soir, plus que d’habitude. Aurait-il quelque chose à cacher ?"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 145,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 146,
+          "text": "Protéger vos intérêts"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 147,
+          "text": "Protéger Anthony, pour qui vous avez des sentiments."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 149,
+          "text": "Charles Johnson, le père du marié"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 151,
+          "text": "Vous étiez à la tête du cartel, mais depuis quelques années des problèmes au cœur, vous ont poussé à vous retirer. James a alors repris les rênes. Vous le conseillez, même s'il ne vous écoute que rarement. Dernier exemple en date, ce mariage que vous ne cautionnez pas. Une diva, une femme de la nuit, cela ne va pas aider à calmer James, qui prend des risques toujours plus grands. Il y a un risque pour vous et votre famille de finir en prison, voir tuer par une bande rivale."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 152,
+          "text": "Alors qu'Anthony était resté proche du cartel, essayant de calmer les ardeurs de James ; Alex votre plus jeune, votre enfant chéri, est parti loin de tout cela en France."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 153,
+          "text": "James vous a remplacé par : "
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 154,
+          "text": "- Cécile qui l'aidait à se fournir en alcool au Canada."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 155,
+          "text": "- Ashley, qui évitait que les employés du cartel finissent en prison."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 156,
+          "text": "- Sherryl qui mettait en avant la (fausse) philanthropie de la famille."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 158,
+          "text": "Personne ne sait que vous êtes malade, mais vous êtes ce soir affaibli."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 160,
+          "text": "Alors que vous étiez en train de revenir des toilettes, vous avez entraperçu Anthony, votre fils cadet, dans la cuisine en train de ruminer. Vous ne savez pas à quoi il pensait exactement mais il avait l’air de fulminer. Vous n’avez pas cherché plus loin et êtes retourné au salon avec les autres."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 162,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 163,
+          "text": "Protéger votre famille et le cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 164,
+          "text": "Éloigner la famille de la mariée de votre propre famille"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 165,
+          "text": "Élucider le mystère autour du meurtre"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 168,
+          "text": "Évènements spéciaux du personnage"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 169,
+          "text": "1h00 après le début de la murder : Vous convoquez vos enfants, pour connaître leurs avis concernant le futur du cartel."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 170,
+          "text": "Sherryl Davis, reporter pour le NY Times"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 172,
+          "text": "Vous êtes née dans un quartier modeste de la ville. Votre mère a travaillé comme gouvernante pour la famille Johnson pendant de nombreuses années. Vous avez toujours été conscientes de leurs activités illégales. Les infos croustillantes que vous obtenez à ces soirées, vous ont aidé dans votre carrière."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 174,
+          "text": "Lorsque le mariage de James avec Elizabeth a été annoncé vous avez investiguez pour les tabloïds. Vous avez alors appris que James se voyait bien vendre ses services (d'alcool) au cabaret le Roses'Queen."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 176,
+          "text": "Pendant la soirée, alors que vous capturiez des moments joyeux et festifs, votre objectif a soudainement été attiré par une scène troublante : quelqu'un tenant un couteau à la main, semblant agité. Vous avez déclenché votre appareil photo instinctivement. Vous avez confié le négatif au majordome pour qu'il la fasse développer en urgence."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 178,
+          "text": "Vous voyez dans le meurtre de James, une opportunité de faire les gros titres. Mais pour cela vous devez découvrir qui est le meurtrier."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 179,
+          "text": "Et pourquoi pas le faire chanter."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 181,
+          "text": "Votre rôle"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 182,
+          "text": "Récupérer le plus d'informations possibles pour votre article."
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 184,
+          "text": "Évènements spéciaux du personnage"
+        },
+        {
+          "xmlPart": "word/document.xml",
+          "paragraph": 185,
+          "text": "0h30 : demandez au majordome la photo que vous avez prise."
+        }
+      ],
+      "textFile": "moonshine/full.txt",
+      "textCharacters": 13764,
+      "textSha256": "11ef481cc51bc3859da6a8c7fb3fa9886e2f6d09d69c08c2c99e0c632a2f53b0"
+    }
+  ],
+  "summary": {
+    "distinctStories": 10,
+    "completeLevels": 10,
+    "definition": "All published play materials acquired and manually reviewed. Native format gaps are disclosed, never filled with invented source content."
+  }
+}
