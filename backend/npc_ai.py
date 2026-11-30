@@ -11,12 +11,17 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 if __package__:
-    from .traex_session import TraexSession, TraexSessionError
+    from .agent_session import AgentSessionError, SessionPool
+    from .traex_session import TraexSession
+    from .qwen_session import QwenWorker
 else:
-    from traex_session import TraexSession, TraexSessionError
+    from agent_session import AgentSessionError, SessionPool
+    from traex_session import TraexSession
+    from qwen_session import QwenWorker
 
-TRAEX = TraexSession()
-atexit.register(TRAEX.close)
+AGENTS = {"traex": TraexSession(), "qwen": SessionPool(QwenWorker, "cli")}
+for pool in AGENTS.values():
+    atexit.register(pool.close)
 
 
 class AIError(Exception):
@@ -123,22 +128,44 @@ mode=private且privateInitiative存在时，玩家刚接受你的邀约：由你
 """
 
 
-def ai_configuration() -> dict[str, str]:
-    return {
-        "provider": os.getenv("NPC_AI_PROVIDER", "traex").strip().lower(),
-        "traex_command": os.getenv("NPC_AI_TRAEX_COMMAND", "traex"),
-        "traex_model": os.getenv("NPC_AI_MODEL", "Doubao-Seed-2.1-Turbo"),
-        "traex_timeout": os.getenv("NPC_AI_TIMEOUT", "120"),
+def ai_configuration(context: dict[str, Any] | None = None) -> dict[str, str]:
+    override = {}
+    if context and os.getenv("NPC_AI_AGENTS"):
+        try:
+            agents = json.loads(os.environ["NPC_AI_AGENTS"])
+            if not isinstance(agents, dict):
+                raise ValueError()
+            override = agents.get(f'{context["scriptId"]}/{context["yourCharacter"]["id"]}', {})
+            if (not isinstance(override, dict)
+                    or override.keys() - {"provider", "command", "model", "base_url", "key", "timeout"}
+                    or any(not isinstance(v, str) for v in override.values())):
+                raise ValueError()
+        except (ValueError, TypeError) as exc:
+            raise AIError("NPC_AI_AGENTS 必须是按 剧本ID/角色ID 配置的 JSON 对象，值为字符串配置项。", 503) from exc
+    provider = override.get("provider", os.getenv("NPC_AI_PROVIDER", "traex")).strip().lower()
+    config = {
+        "provider": provider,
+        "command": os.getenv(f"NPC_AI_{provider.upper()}_COMMAND", provider),
+        "timeout": os.getenv("NPC_AI_TIMEOUT", "120"),
         "key": os.getenv("NPC_AI_API_KEY") or os.getenv("OPENAI_API_KEY", ""),
         "base_url": (os.getenv("NPC_AI_BASE_URL") or os.getenv("OPENAI_BASE_URL")
                      or "https://api.openai.com/v1").rstrip("/"),
-        "model": os.getenv("NPC_AI_MODEL") or os.getenv("OPENAI_MODEL", ""),
+        "model": os.getenv("NPC_AI_MODEL") or (
+            "Doubao-Seed-2.1-Turbo" if provider == "traex" else os.getenv("OPENAI_MODEL", "")),
     }
+    config.update(override)
+    config["provider"] = provider
+    config["base_url"] = config["base_url"].rstrip("/")
+    return config
 
 
 def generate_reply(context: dict[str, Any], history: list[dict[str, str]],
                    question: str) -> dict[str, Any]:
-    config = ai_configuration()
+    config = ai_configuration(context)
+    if config["provider"] in AGENTS:
+        return generate_agent_reply(config, context, history, question)
+    if config["provider"] != "openai":
+        raise AIError("NPC_AI_PROVIDER 必须为 traex、qwen 或 openai。", 503)
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "system", "content": json.dumps(context, ensure_ascii=False)},
@@ -148,19 +175,14 @@ def generate_reply(context: dict[str, Any], history: list[dict[str, str]],
             messages.append({"role": "user", "content": turn["question"]})
         messages.append({"role": "assistant", "content": turn["response"]})
     messages.append({"role": "user", "content": question})
-    if config["provider"] == "traex":
-        return generate_traex_reply(config, context, history, question)
-    elif config["provider"] == "openai":
-        result = generate_openai_reply(config, messages)
-    else:
-        raise AIError("NPC_AI_PROVIDER 必须为 traex 或 openai。", 503)
-    return validate_reply(result, context)
+    return validate_reply(generate_openai_reply(config, messages), context)
 
 
-def generate_traex_reply(config: dict[str, str], context: dict[str, Any],
-                         history: list[dict[str, str]], question: str) -> dict[str, Any]:
+def generate_agent_reply(config: dict[str, str], context: dict[str, Any],
+                         history: list[dict[str, str]], question: str,
+                         prompt: str = SYSTEM_PROMPT) -> dict[str, Any]:
     try:
-        timeout = float(config["traex_timeout"])
+        timeout = float(config["timeout"])
         if not 0 < timeout <= 600:
             raise ValueError()
     except ValueError as exc:
@@ -170,22 +192,22 @@ def generate_traex_reply(config: dict[str, str], context: dict[str, Any],
     correction = None
     # Keep generation, validation and the optional correction together so that
     # another request cannot insert a turn between the failed answer and repair.
-    worker = TRAEX.for_character(context)
+    worker = AGENTS[config["provider"]].for_character(context)
     with worker.lock:
         try:
             for attempt in range(2):
                 remaining = deadline - time.monotonic()
                 if remaining <= 0:
-                    raise AIError("traex 回答超时，本轮未保存，请重试。", 504)
+                    raise AIError("角色 Agent 回答超时，本轮未保存，请重试。", 504)
                 if attempt:
                     worker.format_retries += 1
                 text, response_id = worker.reply(
-                    {**config, "traex_timeout": str(remaining)}, SYSTEM_PROMPT,
+                    {**config, "timeout": str(remaining)}, prompt,
                     current_context, history, question, format_correction=correction,
                 )
                 stage = "json"
                 try:
-                    parsed = parse_traex_output(text)
+                    parsed = parse_agent_output(text)
                     stage = "validation"
                     result = validate_reply(parsed, context)
                 except AIError as exc:
@@ -206,7 +228,8 @@ def generate_traex_reply(config: dict[str, str], context: dict[str, Any],
                     if attempt:
                         raise
                     logging.getLogger(__name__).warning(
-                        "traex retrying response format once: %s", worker.last_format_error)
+                        "%s retrying response format once: %s",
+                        config["provider"], worker.last_format_error)
                     correction = str(exc)
                     # The failed turn belongs to this request and has not been
                     # committed. Reuse it only for this single correction turn.
@@ -214,7 +237,7 @@ def generate_traex_reply(config: dict[str, str], context: dict[str, Any],
                     continue
                 result["_responseId"] = response_id
                 return result
-        except TraexSessionError as exc:
+        except AgentSessionError as exc:
             raise AIError(str(exc), exc.status) from exc
         except AIError as exc:
             worker.invalidate(context["yourCharacter"]["id"], str(exc))
@@ -222,22 +245,27 @@ def generate_traex_reply(config: dict[str, str], context: dict[str, Any],
 
 
 def start_ai() -> None:
-    if ai_configuration()["provider"] == "traex":
+    config = ai_configuration()
+    if config["provider"] in AGENTS:
         try:
-            TRAEX.start(ai_configuration())
-        except TraexSessionError as exc:
+            AGENTS[config["provider"]].start(config)
+        except AgentSessionError as exc:
             raise AIError(str(exc), exc.status) from exc
 
 
 def stop_ai() -> None:
-    TRAEX.close()
+    for pool in AGENTS.values():
+        pool.close()
 
 
 def ai_status() -> dict[str, Any]:
-    return {"provider": ai_configuration()["provider"], **TRAEX.status()}
+    provider = ai_configuration()["provider"]
+    statuses = {name: pool.status() for name, pool in AGENTS.items()}
+    return {"provider": provider, **statuses.get(provider, {"transport": "http"}),
+            "agents": statuses}
 
 
-def parse_traex_output(text: str) -> Any:
+def parse_agent_output(text: str) -> Any:
     text = text.strip().lstrip("\ufeff").strip()
     # Some compatible models wrap the final JSON in a Markdown code block
     # even when the CLI was given a response schema.
@@ -254,12 +282,12 @@ def parse_traex_output(text: str) -> Any:
     except ValueError as exc:
         # Record format metadata only, never role secrets or model reasoning.
         logging.getLogger(__name__).warning(
-            "traex final JSON rejected: chars=%d, code_blocks=%d, "
+            "agent final JSON rejected: chars=%d, code_blocks=%d, "
             "starts_object=%s, ends_object=%s, line=%s, column=%s",
             len(text), len(blocks), text.startswith("{"), text.endswith("}"),
             getattr(exc, "lineno", None), getattr(exc, "colno", None),
         )
-        raise AIError("traex 返回了无效 JSON，本轮未保存，请重新发问。") from exc
+        raise AIError("角色 Agent 返回了无效 JSON，本轮未保存，请重新发问。") from exc
 
 
 def generate_openai_reply(config: dict[str, str], messages: list[dict[str, str]]) -> Any:
