@@ -397,6 +397,7 @@ class Game:
         return {
             "sessionId": data["sessionId"],
             "scriptId": self.case["id"],
+            **({"ownerId": self.owner_id} if hasattr(self, "owner_id") else {}),
             "lastResponseId": data["responses"].get(npc_id),
             "mode": mode,
             "caseBackground": {"title": self.case["title"],

@@ -1,9 +1,14 @@
 export async function request(path, body, options = {}) {
-  const response = await fetch(`/api/${path}`, body === undefined ? options : {
-    ...options,
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
+  const { userId, ...fetchOptions } = options;
+  const response = await fetch(`/api/${path}`, {
+    ...fetchOptions,
+    credentials: "same-origin",
+    headers: {
+      ...(body === undefined ? {} : { "Content-Type": "application/json" }),
+      ...(userId ? { "X-Player-Id": userId } : {}),
+      ...fetchOptions.headers,
+    },
+    ...(body === undefined ? {} : { method: "POST", body: JSON.stringify(body) }),
   });
   let data;
   try { data = await response.json(); }
@@ -11,6 +16,10 @@ export async function request(path, body, options = {}) {
   if (!response.ok) {
     const error = new Error(data.error || "本轮请求失败，请重试。");
     error.status = response.status;
+    error.code = data.code;
+    if (["LOGIN_REQUIRED", "ACCOUNT_CHANGED"].includes(data.code)) {
+      window.dispatchEvent(new Event("npc-session-changed"));
+    }
     throw error;
   }
   return data;
@@ -31,6 +40,6 @@ export function friendlyError(error) {
   return "暂时无法确认服务回应。请检查连接后重试。";
 }
 
-export function getState(scriptId) {
-  return request(`state?${new URLSearchParams({ scriptId })}`);
+export function getState(scriptId, options) {
+  return request(`state?${new URLSearchParams({ scriptId })}`, undefined, options);
 }

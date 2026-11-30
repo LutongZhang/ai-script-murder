@@ -63,6 +63,6 @@ export function ScriptLibrary({ scripts, busy, onSelect, paused }) {
       <div className="library-heading"><h2 id="materials-title">资料待补齐</h2><span>暂不能开局 · 不计入正式 10 关</span></div>
       <ScriptCards scripts={materials} materials {...props} />
     </section>}
-    <p className="library-footnote">各剧本独立保留本次服务运行期间的进度。离开一个故事，不会结束另一张桌。</p>
+    <p className="library-footnote">各剧本的进度自动保存在你的账号中。离开故事或退出登录，都可以回来继续。</p>
   </main>;
 }

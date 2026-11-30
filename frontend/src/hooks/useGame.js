@@ -1,10 +1,18 @@
 import { useEffect, useRef, useState } from "react";
-import { friendlyError, getState, request } from "../api.js";
+import { friendlyError, getState as apiGetState, request as apiRequest } from "../api.js";
 import { useAiStatus } from "./useAiStatus.js";
 
 const STORAGE_KEY = "script-kill.selected-script";
 
-export function useGame(onReply) {
+export function useGame(onReply, userId) {
+  const storageKey = `${STORAGE_KEY}:${userId}`;
+  const controller = useRef(new AbortController());
+  function request(path, body) {
+    return apiRequest(path, body, { userId, signal: controller.current.signal });
+  }
+  function getState(scriptId) {
+    return apiGetState(scriptId, { userId, signal: controller.current.signal });
+  }
   const [state, setState] = useState(null);
   const [scripts, setScripts] = useState([]);
   const [screen, setScreen] = useState("library");
@@ -14,7 +22,7 @@ export function useGame(onReply) {
   const [privateDrafts, setPrivateDrafts] = useState({});
   const [initiativeError, setInitiativeError] = useState("");
   const busyRef = useRef(false);
-  const aiService = useAiStatus();
+  const aiService = useAiStatus(userId);
 
   function updatePrivateDraft(npcId, value, sentDraft) {
     const key = `${state.case.id}:${state.player.id}:${npcId}`;
@@ -24,11 +32,12 @@ export function useGame(onReply) {
 
   useEffect(() => {
     let cancelled = false;
+    controller.current = new AbortController();
     async function load() {
       try {
         const catalog = await request("scripts");
         let saved;
-        try { saved = localStorage.getItem(STORAGE_KEY); } catch { /* Storage is optional. */ }
+        try { saved = localStorage.getItem(storageKey); } catch { /* Storage is optional. */ }
         const id = catalog.scripts.some((script) => script.id === saved) ? saved : catalog.defaultScriptId;
         const data = await getState(id);
         if (cancelled) return;
@@ -38,8 +47,8 @@ export function useGame(onReply) {
       } catch (err) { if (!cancelled) setError(err.message); }
     }
     load();
-    return () => { cancelled = true; };
-  }, []);
+    return () => { cancelled = true; controller.current.abort(); };
+  }, [userId]);
 
   function saveState(data) {
     setState(data);
@@ -60,7 +69,7 @@ export function useGame(onReply) {
       const data = await getState(id);
       saveState(data);
       setInitiativeError("");
-      try { localStorage.setItem(STORAGE_KEY, id); } catch { /* Storage is optional. */ }
+      try { localStorage.setItem(storageKey, id); } catch { /* Storage is optional. */ }
       setScreen(data.player ? "game" : "lobby");
       aiService.refresh();
     } catch (err) { setError(err.message); }

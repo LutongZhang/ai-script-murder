@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { friendlyError, request } from "../api.js";
 
-export function useAiStatus() {
+export function useAiStatus(userId) {
   const [status, setStatus] = useState(null);
   const [checking, setChecking] = useState(false);
   const [error, setError] = useState("");
@@ -14,7 +14,7 @@ export function useAiStatus() {
     setChecking(true);
     const timeout = window.setTimeout(() => controller.abort(), 5000);
     try {
-      const data = await request("ai-status", undefined, { signal: controller.signal });
+      const data = await request("ai-status", undefined, { signal: controller.signal, userId });
       if (controllerRef.current !== controller) return;
       setStatus(data);
       setError("");
@@ -27,7 +27,7 @@ export function useAiStatus() {
         setChecking(false);
       }
     }
-  }, []);
+  }, [userId]);
 
   useEffect(() => {
     refresh();

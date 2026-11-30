@@ -93,6 +93,11 @@ class QwenWorker:
     def reply(self, config: dict[str, str], system_prompt: str, context: dict[str, Any],
               history: list[dict[str, str]], question: str,
               format_correction: str | None = None) -> tuple[str, str]:
+        system_prompt += (
+            "\n提交方式：以上JSON字段是structured_output工具的参数。"
+            "必须调用structured_output工具提交完整回答；不要在普通文本中输出JSON，"
+            "不要在调用工具前后另写发言或说明。"
+        )
         with self.lock:
             try:
                 self.start(config)

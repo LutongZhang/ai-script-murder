@@ -1,4 +1,28 @@
 :root{font-family:"PingFang SC","Microsoft YaHei",sans-serif;color:#e7e0d5;background:#111615;font-synthesis:none;--muted:#9baba5;--gold:#d4b17b;--line:#ffffff14;--panel:#19201edb}
+.account-page { max-width: 1060px; margin: auto; min-height: calc(100vh - 180px); padding: 60px 5vw; display: grid; grid-template-columns: 1fr 420px; gap: 70px; align-items: center; }
+.account-intro h1 { font-size: clamp(38px, 5vw, 60px); line-height: 1.35; letter-spacing: 4px; }
+.account-intro p { color: var(--muted); font-size: 14px; }
+.account-card { padding: 30px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+.account-card h2 { font-size: 26px; margin: 26px 0 12px; }
+.account-card p { font-size: 12px; }
+.account-tabs { display: flex; gap: 10px; }
+.account-tabs button { flex: 1; }
+.account-tabs button[aria-pressed="true"] { color: var(--gold); border-color: var(--gold); background: #d4b17b10; }
+.account-card label { display: block; font-size: 12px; margin: 22px 0 8px; }
+.account-card input { display: block; width: 100%; font: inherit; font-size: 13px; color: inherit; background: #101713; border: 1px solid var(--line); border-radius: 8px; padding: 13px; }
+.account-card input:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
+.account-card form > button { width: 100%; margin-top: 26px; }
+.account-card .account-error { color: #e6b6a7; margin-top: 16px; }
+.account-note { color: var(--muted); margin-top: 22px; }
+.guest-entry { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 24px; }
+.guest-entry button { width: 100%; color: var(--gold); }
+.guest-entry p { color: var(--muted); }
+.guest-notice { margin: 20px 5vw; padding: 12px 18px; border: 1px solid #d4b17b40; border-radius: 8px; background: #d4b17b0a; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 20px; }
+.guest-notice p { flex: 1 1 260px; font-size: 12px; color: var(--muted); margin: 0; }
+.guest-notice button { font-size: 12px; }
+.guest-register { width: min(460px, 100%); max-height: 90vh; overflow: auto; padding: 20px; background: #19201e; border: 1px solid var(--line); border-radius: 14px; }
+.header-actions .account-name { color: var(--gold); font-size: 12px; }
+@media(max-width:800px) { .account-page { grid-template-columns: 1fr; gap: 28px; max-width: 480px; padding: 36px 20px; } .account-intro h1 { font-size: 36px; } .account-card { padding: 24px; } }
 .app.theme-manor,.script-card.theme-manor{--gold:#c4a8d4;--panel:#201b27eb}
 .app.theme-western,.script-card.theme-western{--gold:#d7ae78;--panel:#30261feb}
 .theme-manor .ambient{background:radial-gradient(ellipse at 20% 20%,#78608240,transparent 65%),#17121c}

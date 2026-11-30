@@ -1,0 +1,27 @@
+[Unit]
+Description=AI script murder game
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/ai-script-murder
+ExecStart=/usr/local/bin/python3.13 -u %h/ai-script-murder/backend/server.py
+Environment="PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin"
+Environment=NPC_HOST=0.0.0.0
+Environment=NPC_PORT=8000
+Environment=NPC_AI_PROVIDER=traex
+Environment=NPC_AI_MODEL=Doubao-Seed-2.1-Turbo
+Environment=NPC_AI_TIMEOUT=120
+Environment=NPC_AI_TRAEX_COMMAND=%h/.local/bin/traex
+Environment=NPC_DATA_DIR=%h/ai-script-murder/backend/runtime
+EnvironmentFile=-%h/ai-script-murder/.deploy/service.env
+UMask=0077
+Restart=on-failure
+RestartSec=3
+KillSignal=SIGINT
+KillMode=mixed
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target

@@ -51,13 +51,13 @@ def dialogue_payload(context: dict[str, Any], history: list[dict[str, str]],
 
 
 class SessionPool:
-    """Independent workers per story and role; each worker owns its turn lock."""
+    """Independent workers per account, story and role; each owns its turn lock."""
 
     def __init__(self, factory: Callable[[], Any], transport: str) -> None:
         self.lock = RLock()
         self.factory = factory
         self.transport = transport
-        self.workers: dict[tuple[str, str], Any] = {}
+        self.workers: dict[tuple[str, str, str], Any] = {}
         self.warm: Any = None
 
     def start(self, config: dict[str, str]) -> None:
@@ -69,7 +69,7 @@ class SessionPool:
             worker.start(config)
 
     def for_character(self, context: dict[str, Any]) -> Any:
-        key = (context["scriptId"], context["yourCharacter"]["id"])
+        key = (context.get("ownerId", ""), context["scriptId"], context["yourCharacter"]["id"])
         with self.lock:
             if key not in self.workers:
                 self.workers[key] = self.warm or self.factory()
