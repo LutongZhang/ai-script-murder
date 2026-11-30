@@ -7,16 +7,17 @@ import shutil
 import signal
 import subprocess
 import time
-from pathlib import Path
 from tempfile import TemporaryDirectory, TemporaryFile
 from threading import RLock
 from typing import Any
 
 
-class TraexSessionError(Exception):
-    def __init__(self, message: str, status: int = 502) -> None:
-        super().__init__(message)
-        self.status = status
+if __package__:
+    from .agent_session import AgentSessionError, SessionPool, dialogue_payload, response_schema
+else:
+    from agent_session import AgentSessionError, SessionPool, dialogue_payload, response_schema
+
+TraexSessionError = AgentSessionError
 
 
 class TraexWorker:
@@ -185,11 +186,11 @@ class TraexWorker:
                 self.notifications.append(event)
 
     def _start(self, config: dict[str, str], deadline: float) -> None:
-        configuration = (config["traex_command"], config["traex_model"])
+        configuration = (config["command"], config["model"])
         if self.ready and self.process and self.process.poll() is None and self.configuration == configuration:
             return
         self._stop()
-        executable = shutil.which(config["traex_command"])
+        executable = shutil.which(config["command"])
         if not executable:
             raise TraexSessionError("找不到 traex，请设置 NPC_AI_TRAEX_COMMAND 为 CLI 路径。", 503)
         self.workdir = TemporaryDirectory(prefix="npc-traex-session-")
@@ -239,7 +240,7 @@ class TraexWorker:
               history: list[dict[str, str]], question: str,
               format_correction: str | None = None) -> tuple[str, str]:
         try:
-            timeout = float(config["traex_timeout"])
+            timeout = float(config["timeout"])
             if not 0 < timeout <= 600:
                 raise ValueError()
         except ValueError as exc:
@@ -253,17 +254,7 @@ class TraexWorker:
                     self._stop()
                 self._start(config, deadline)
                 self.game_id = game_id
-                schema = json.loads(Path(__file__).with_name("npc_response.schema.json").read_text())
-                if context.get("mode") == "intent":
-                    schema = {"type": "object", "additionalProperties": False,
-                              "properties": {
-                                  "intentId": {"type": "string", "enum": [a["id"] for a in context["availableIntents"]]},
-                                  "reply": {"type": "string"}},
-                              "required": ["intentId", "reply"]}
-                if context.get("mode") == "dungeon":
-                    schema["properties"]["npcActionId"] = {
-                        "type": "string", "enum": [a["id"] for a in context["availableNpcActions"]]}
-                    schema["required"].append("npcActionId")
+                schema = response_schema(context)
                 session = self.sessions.get(role_id)
                 # A thread may include a response that the game rejected after generation.
                 # Reuse it only when its last turn was actually committed by the game.
@@ -272,7 +263,7 @@ class TraexWorker:
                     session = None
                 if not session:
                     result = self._request("thread/start", {
-                        "model": config["traex_model"], "cwd": self.workdir.name,
+                        "model": config["model"], "cwd": self.workdir.name,
                         "sandbox": "read-only", "approvalPolicy": "never", "ephemeral": True,
                         "baseInstructions": system_prompt,
                         "developerInstructions": (
@@ -285,22 +276,10 @@ class TraexWorker:
                     }, deadline)
                     session = {"threadId": result["thread"]["id"], "lastResponseId": ""}
                     self.sessions[role_id] = session
-                    payload = {"context": context, "confirmedPrivateHistory": history[-20:],
-                               "question": question}
+                    resumed = False
                 else:
-                    # The app-server thread already contains previous turns.
-                    payload = {"context": context, "question": question}
-                if format_correction:
-                    payload["formatCorrection"] = {
-                        "previousOutputAccepted": False,
-                        "error": format_correction,
-                        "instruction": (
-                            "上一轮输出未通过校验，未向玩家展示或保存。请重新生成本轮question的完整回答，"
-                            "只输出符合Schema的JSON对象。格式说明不是游戏内的新发言。"
-                            "遵守context中的事实、已保存记忆及线索归属，不编造事实；"
-                            "evidenceIds只能选context允许的线索，voteId按mode和voteOptions填写。"
-                        ),
-                    }
+                    resumed = True
+                payload = dialogue_payload(context, history, question, resumed, format_correction)
                 result = self._request("turn/start", {
                     "threadId": session["threadId"],
                     "input": [{"type": "text", "text": json.dumps(payload, ensure_ascii=False)}],
@@ -339,50 +318,7 @@ class TraexWorker:
                 raise error from exc
 
 
-class TraexSession:
-    """Independent connections per story and role, allowing concurrent turns."""
+class TraexSession(SessionPool):
 
     def __init__(self) -> None:
-        self.lock = RLock()
-        self.workers: dict[tuple[str, str], TraexWorker] = {}
-        self.warm: TraexWorker | None = None
-
-    def start(self, config: dict[str, str]) -> None:
-        with self.lock:
-            if self.warm is None and not self.workers:
-                self.warm = TraexWorker()
-            worker = self.warm
-        if worker:
-            worker.start(config)
-
-    def for_character(self, context: dict[str, Any]) -> TraexWorker:
-        key = (context["scriptId"], context["yourCharacter"]["id"])
-        with self.lock:
-            if key not in self.workers:
-                self.workers[key] = self.warm or TraexWorker()
-                self.warm = None
-            return self.workers[key]
-
-    def status(self) -> dict[str, Any]:
-        with self.lock:
-            workers = list(self.workers.values()) + ([self.warm] if self.warm else [])
-        statuses = [worker.status() for worker in workers]
-        running = [item for item in statuses if item["running"]]
-        return {
-            "transport": "stdio", "running": bool(running),
-            "ready": any(item["ready"] for item in statuses),
-            "pid": running[0]["pid"] if running else None,
-            "pids": [item["pid"] for item in running],
-            "processStarts": sum(item["processStarts"] for item in statuses),
-            "sessionCount": sum(item["sessionCount"] for item in statuses),
-            "lastError": next((item["lastError"] for item in statuses if item["lastError"]), ""),
-            "formatRetries": sum(item["formatRetries"] for item in statuses),
-            "lastFormatError": next((item["lastFormatError"] for item in statuses
-                                     if item["lastFormatError"]), None),
-        }
-
-    def close(self) -> None:
-        with self.lock:
-            workers = list(self.workers.values()) + ([self.warm] if self.warm else [])
-        for worker in workers:
-            worker.close()
+        super().__init__(TraexWorker, "stdio")

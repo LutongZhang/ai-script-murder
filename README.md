@@ -1,6 +1,6 @@
 # 局中人：AI 叙事副本与剧本杀
 
-先在剧本库选择故事，再扮演其中一名角色，其余角色由 AI 陪玩。你也拥有秘密、人际关系、私人线索和个人目标，可以选择凶手角色，隐瞒经历、寻找盟友或引导讨论。角色私聊、公聊和投票理由都通过本机 traex 调用真实模型实时生成，没有预设角色台词。
+先在剧本库选择故事，再扮演其中一名角色，其余角色由 AI 陪玩。你也拥有秘密、人际关系、私人线索和个人目标，可以选择凶手角色，隐瞒经历、寻找盟友或引导讨论。角色私聊、公聊和投票理由通过 traex、Qwen Code 或 OpenAI 兼容接口调用真实模型实时生成，没有预设角色台词。
 
 目前收录五个故事，其中四个可以开局：
 
@@ -139,6 +139,50 @@ finally:
 最终回答优先取协议标记为 `final_answer` 的消息。解析兼容纯 JSON、BOM 和单个 JSON Markdown 代码块（可带说明文字）；截断或多代码块回答仍会拒绝保存。解析失败时，后端终端记录字符数、代码块数量及 JSON 错误行列，不打印角色秘密或模型思考内容；`/api/ai-status` 的 `lastError` 保留本次错误。修改后端代码后，需要在启动它的终端按 Ctrl+C，再执行启动命令加载修改。
 
 JSON 或结构校验失败时，在同一个角色线程中最多让模型重新生成一次，仍须通过全部线索归属和投票校验才保存。两次调用共用 `NPC_AI_TIMEOUT` 时限，权限、网络和超时失败不触发格式重试。`/api/ai-status` 的 `formatRetries` 记录格式重试次数，`lastFormatError` 保存最近错误的角色 ID、阶段、字符数和解析位置，不包含回答原文；重试后成功时这些诊断仍保留。
+
+### Qwen Code Agent：千问、DeepSeek、豆包等模型
+
+Qwen Code 是 Agent 运行时，使用其 OpenAI 兼容 API 模式接入不同模型。需要 Node.js 22 或更新版本；当前接入验证版本为 `@qwen-code/qwen-code@0.29.1`：
+
+```sh
+npm install -g @qwen-code/qwen-code@0.29.1
+export NPC_AI_PROVIDER=qwen
+export NPC_AI_QWEN_COMMAND=qwen
+export NPC_AI_BASE_URL="https://dashscope.aliyuncs.com/compatible-mode/v1"
+export NPC_AI_MODEL="qwen-plus"
+read -s "NPC_AI_API_KEY?请输入模型 API Key: "
+export NPC_AI_API_KEY
+python3 backend/server.py
+```
+
+切换服务只需修改基础地址、模型 ID 和 Key，后端共用同一套 Agent 适配：
+
+| 服务 | `NPC_AI_BASE_URL` 示例 | `NPC_AI_MODEL` |
+| --- | --- | --- |
+| 阿里云百炼 / 千问 | `https://dashscope.aliyuncs.com/compatible-mode/v1` | 如 `qwen-plus`，以账号可用模型为准 |
+| DeepSeek | `https://api.deepseek.com/v1` | 如 `deepseek-chat`，以账号可用模型为准 |
+| 火山方舟 / 豆包 | `https://ark.cn-beijing.volces.com/api/v3` | 账号开通的模型 ID 或推理接入点 ID |
+| 自建兼容服务 | 服务提供的 API 基础地址 | 服务提供的模型 ID |
+
+模型需要支持流式 Chat Completions 和工具调用；Qwen Code 通过 `structured_output` 提交 Schema 约束的回答。这里只使用 API Key 模式，不复用个人 Qwen OAuth 登录。真实服务的权限、兼容性、人物表现和延迟需用自己的 Key 验证。
+
+不同 NPC 也可以选不同模型。可选的 `NPC_AI_AGENTS` 是 JSON 对象，以 `剧本ID/角色ID` 为键；角色 ID 见剧本 JSON 的 `characters`。例如同一千问服务下：
+
+```sh
+export NPC_AI_AGENTS='{"night_ward/head_nurse":{"model":"qwen-plus"},"night_ward/sister":{"model":"qwen-flash"}}'
+```
+
+每项可覆盖 `provider`、`command`、`model`、`base_url`、`key`、`timeout`，值均为字符串；未覆盖的项继承全局配置。跨服务时一起覆盖地址、模型和 Key；Key 仅在服务端配置。`provider` 可选 `traex`、`qwen`、`openai`，因此也能混用不同运行时。配置不会写入游戏存档或 AI 状态接口。
+
+Qwen Code 每轮启动进程，通过明确的 session ID 恢复该角色会话；它与 traex 的常驻连接共用角色池、上下文拼装、回答校验和一次格式修复。不同剧本、角色使用独立临时工作目录和会话缓存。重开、更换模型/服务/Key、上一轮回答未保存时重建会话，并补入该角色已保存的最近20轮历史；后端重启也从游戏存档恢复上下文。每轮回答另有唯一响应 ID，避免把同一个 session ID 误当作已保存轮次。
+
+运行时启用 safe mode、隔离用户配置并排除文件、Shell、MCP、子 Agent 等工具；普通工具调用预算为零，仅允许结构化回答。NPC 能看到的剧本信息仍由后端控制。失败和超时会丢弃该角色缓存，超时终止进程组；停止后端会清理临时目录。后端日志仅记录错误元信息，不输出回答、秘密或模型思考；Qwen 临时会话缓存包含该角色对话，随临时目录清理。`/api/ai-status` 的 `agents` 分别报告各运行时状态；Qwen 的 `running=false` 可以表示两轮之间的正常空闲，`ready=true` 表示配置检查通过，不能证明模型推理成功。
+
+可运行不需要厂商 Key 的真实 CLI 集成检查（本地模拟模型 API，不评价模型质量）：
+
+```sh
+python3 scripts/check_qwen_agent.py --command qwen
+```
 
 ### OpenAI 兼容 HTTP 服务
 
